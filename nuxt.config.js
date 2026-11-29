@@ -21,5 +21,9 @@ export default defineNuxtConfig({
       link: [{ rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }]
     }
   },
+  // Guide absorbé par sa rubrique (décision du 29/11/2026) : redirection permanente.
+  routeRules: {
+    '/guides/quel-chauffage-d-appoint-choisir': { redirect: { to: '/chauffages-d-appoint', statusCode: 301 } }
+  },
   nitro: { compressPublicAssets: true }
 })

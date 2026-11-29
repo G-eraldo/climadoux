@@ -1,21 +1,23 @@
-<script setup>
-import { site } from '#shared/data/site.js'
-</script>
 <template>
-  <SimplePage title="Notre méthode" meta-title="Notre méthode : sélection, sources et mises à jour" updated-at="2026-11-28" path="/methode" lead="Comment les modèles sont choisis, décrits et mis à jour, et ce que nous ne faisons pas." :description="`Comment ${site.name} sélectionne les appareils, vérifie leurs caractéristiques et signale ses limites.`">
-    <h2>1. Partir du besoin</h2>
-    <p>Chaque rubrique commence par les questions qui changent le choix : taille de la pièce, usage ponctuel ou continu, sensibilité au bruit, budget d’entretien. La sélection couvre plusieurs profils plutôt qu’un « meilleur » unique.</p>
-    <h2>2. Vérifier les chiffres à la source</h2>
-    <p>Puissance, débit, surface conseillée, CADR, niveau sonore : chaque valeur vient de la fiche du fabricant ou, à défaut, de la fiche produit du marchand. La source et la date de vérification sont affichées sur chaque fiche. Une donnée non publiée reste vide plutôt que d’être estimée.</p>
-    <h2>3. Dire ce qui a été testé, et ce qui ne l’a pas été</h2>
-    <p>Les fiches actuelles sont <strong>documentaires</strong> : elles s’appuient sur les données publiées, pas sur un essai. Si un appareil est un jour utilisé par l’auteur, la fiche le précisera avec le contexte (pièce, durée, conditions) et ses limites.</p>
-    <h2>4. Mettre à jour</h2>
-    <p>Les modèles et leurs références changent souvent. Les fiches sont revues régulièrement ; un modèle retiré de la vente est remplacé ou supprimé.</p>
-    <h2>5. Signaler l’affiliation</h2>
-    <p>Les boutons vers Amazon sont des liens partenaires. Ils ne modifient ni le classement ni le prix payé. Détails dans la page <NuxtLink to="/affiliation">Affiliation</NuxtLink>.</p>
-    <h2>6. Quand les sources se contredisent</h2>
-    <p>La fiche Amazon et la page du fabricant ne disent pas toujours la même chose : surface, contenu de la boîte, compatibilité. Dans ce cas, nous retenons en priorité la source du fabricant, nous signalons l’écart sur la fiche et, si la valeur reste douteuse, nous la laissons vide plutôt que de choisir au hasard. Un modèle dont la fiche marchande mélange plusieurs variantes est écarté.</p>
-    <h2>Qui écrit ?</h2>
-    <p>Toutes les fiches et tous les guides sont rédigés et vérifiés par {{ site.publisher.name }}, éditeur du site. Une erreur repérée ? <NuxtLink to="/contact">Signalez-la</NuxtLink> : la correction est datée sur la page.</p>
+  <SimplePage title="Notre méthode : la pièce d&#x27;abord, l&#x27;appareil ensuite" meta-title="Notre méthode : la pièce d&#x27;abord" updated-at="2026-11-29" path="/methode" description="Comment Le Climat Idéal choisit et documente un chauffage d&#x27;appoint, un humidificateur ou un purificateur : pièce mesurée, chiffres datés, limites écrites.">
+    <p>Un appareil de confort ne se choisit pas comme un téléphone : il est installé dans une pièce précise, pour un problème précis, et il y reste des années. Le Climat Idéal part donc de la pièce — volume, humidité, bruit de fond, occupants — avant de regarder ce que les fabricants proposent.</p>
+    <p><strong>Transparence :</strong> ce site est financé par des liens partenaires Amazon. En tant que Partenaire Amazon, Le Climat Idéal réalise un bénéfice sur les achats remplissant les conditions requises. Les pages qui contiennent un lien marchand le signalent avant le premier bouton. Le détail du financement est sur la page <NuxtLink to="/affiliation">Affiliation</NuxtLink>.</p>
+    <h2>1. Décrire la pièce avant de comparer</h2>
+    <p>Une chambre de 12 m² et un séjour de 30 m² ne posent pas la même question. Nous demandons donc, pour chaque guide : la surface et la hauteur sous plafond, l'usage (ponctuel le matin, continu la nuit), le nombre d'occupants, et surtout ce qui se mesure — un taux d'humidité relevé avec un hygromètre, un bruit de fond ressenti, une facture d'électricité existante.</p>
+    <p>Sans ces éléments, la comparaison se réduit à un classement de puissances, ce qui ne dit rien du confort obtenu.</p>
+    <h2>2. Un problème, un appareil</h2>
+    <p>Chauffer, humidifier et purifier sont trois métiers différents. Un appareil qui promet les trois en fait généralement un mal : le soufflant qui chauffe assèche l'air, l'humidificateur ne filtre pas, le purificateur ne chauffe pas. Nous comparons donc uniquement à l'intérieur d'une famille, et nous écrivons quand un besoin relève d'un autre appareil — ou d'aucun.</p>
+    <h2>3. Des chiffres, mais avec leur condition de mesure</h2>
+    <p>Une puissance en watts, un débit en mL/h, un CADR en m³/h, un niveau sonore en dB(A) : chacun de ces chiffres n'a de sens qu'avec la façon dont il a été obtenu. Un bruit annoncé à 29 dB(A) est souvent mesuré au régime le plus bas, à une distance précise. Un CADR ne dit rien de l'efficacité sur les odeurs.</p>
+    <p>Nous reprenons la valeur du fabricant, nous indiquons la source et la date de vérification, et nous signalons dans le texte quand la condition de mesure n'est pas publiée. Une donnée absente reste absente : nous ne la complétons pas par une estimation.</p>
+    <h2>4. Le coût complet, pas le prix d'achat</h2>
+    <p>Un appareil de confort coûte aussi en électricité et en consommables : filtre HEPA, cartouche de déminéralisation, eau distillée pour un humidificateur à ultrasons, résistance qui s'entartre. Nous calculons le coût d'usage quand les données le permettent (puissance × durée × prix du kWh) et nous listons les consommables avant l'achat, pas après.</p>
+    <h2>5. Ce qu'une fiche constructeur ne dit pas</h2>
+    <p>Trois angles morts reviennent : la surface annoncée, presque toujours optimiste pour une pièce mal isolée ; le bruit à puissance maximale, rarement publié ; la disponibilité des pièces et des filtres dans le temps. Nous les traitons comme des limites, dans une rubrique dédiée de chaque fiche.</p>
+    <h2>6. Ce que nous ne publions pas</h2>
+    <p>Pas de test que personne n'a réalisé, pas de note chiffrée sans protocole, pas de prix figé — il change trop souvent pour être affiché honnêtement. Pas de conseil médical non plus : pour l'asthme, une allergie ou un nourrisson, un professionnel de santé prime sur une fiche produit.</p>
+    <h2>7. Corrections et mise à jour</h2>
+    <p>Une référence commerciale change, un filtre disparaît du catalogue, une valeur constructeur est corrigée. Chaque correction est datée sur la page concernée et signalée par le même canal que le reste : la <NuxtLink to="/contact">page Contact</NuxtLink>. Un modèle retiré de la vente est signalé comme tel plutôt que laissé en ligne comme s'il était disponible.</p>
+    <p><em>Méthode applicable aux trois rubriques du site : chauffages d'appoint, humidificateurs, purificateurs d'air. Dernière révision : 29 novembre 2026.</em></p>
   </SimplePage>
 </template>

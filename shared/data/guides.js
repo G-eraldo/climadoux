@@ -255,48 +255,11 @@ export const guides = [
         "p": "*Le Climat Idéal n'a pas testé ces appareils. Aucune mesure de bruit, de consommation ou de température n'a été réalisée pour ce guide ; les chiffres cités sont ceux des fabricants, datés à la source.*"
       },
       {
-        "p": "Pour le choix par famille d'appareil plutôt que par pièce : [quel chauffage d'appoint électrique choisir](/guides/quel-chauffage-d-appoint-choisir)."
+        "p": "Pour le choix par famille d'appareil plutôt que par pièce : [quel chauffage d'appoint électrique choisir](/chauffages-d-appoint)."
       }
     ]
   },
   // ——— Chauffage ———
-  {
-    slug: 'quel-chauffage-d-appoint-choisir', category: 'chauffage', featured: true,
-    kicker: 'Guide d’achat', short: 'Quel chauffage d’appoint ?',
-    title: 'Quel chauffage d’appoint électrique choisir ?',
-    metaTitle: 'Quel chauffage d’appoint électrique choisir ?',
-    description: 'Soufflant, bain d’huile, convecteur, inertie ou infrarouge : quel type pour quelle pièce et quel usage, et les sécurités à vérifier.',
-    publishedAt: '2026-11-27', updatedAt: '2026-11-27',
-    answer: 'Pour chauffer vite et peu de temps (salle de bain, bureau le matin), prenez un soufflant céramique. Pour chauffer une pièce plusieurs heures, prenez un bain d’huile ou un radiateur à inertie : plus lents, mais plus stables et silencieux. Dans tous les cas, exigez un thermostat et une coupure de sécurité.',
-    products: ['rowenta-intense-comfort-aqua', 'delonghi-radia-s-easytronic', 'taurus-nepal-1500', 'klarstein-heatpal'],
-    sources: [],
-    body: [
-      { h2: 'Quels sont les types de chauffage d’appoint ?' },
-      { table: { head: ['Type', 'Comment il chauffe', 'Idéal pour', 'À savoir'], rows: [
-        ['Soufflant céramique', 'Un ventilateur pousse l’air sur une résistance', 'Chauffer vite une petite pièce, peu de temps', 'Bruit de ventilation ; la chaleur retombe dès l’arrêt'],
-        ['Convecteur', 'L’air chauffé monte et circule naturellement', 'Une pièce d’appoint, usage régulier', 'Air chaud en hauteur, sol qui reste frais'],
-        ['Bain d’huile', 'L’huile chauffe puis restitue lentement la chaleur', 'Séjour, chambre, usage de plusieurs heures', 'Lourd, lent à démarrer, silencieux'],
-        ['Inertie', 'Un corps (aluminium, céramique, fonte) stocke la chaleur', 'Pièce chauffée tous les jours, souvent fixé au mur', 'Plus il est lourd, plus l’inertie est forte'],
-        ['Infrarouge / rayonnant', 'Chauffe les surfaces et les personnes en face', 'Zone occupée précise (bureau, canapé)', 'Moins efficace pour réchauffer tout le volume']
-      ] } },
-      { h2: 'Comment choisir selon l’usage ?' },
-      { p: 'La question qui tranche : **combien de temps l’appareil va-t-il tourner ?** Pour un quart d’heure dans la salle de bain, la réactivité d’un soufflant compte plus que tout. Pour une soirée entière, un appareil qui stocke la chaleur évite les cycles marche/arrêt et le souffle d’air.' },
-      { p: 'La puissance se lit ensuite : les fabricants annoncent une surface, mais elle suppose une pièce correctement isolée. Dans une pièce ancienne, sous les toits ou très vitrée, visez plus large que la surface réelle.' },
-      { h2: 'Quelles sécurités exiger ?' },
-      { ul: [
-        '**Protection contre la surchauffe** avec coupure automatique.',
-        '**Coupure en cas de basculement** pour tout appareil posé au sol, surtout avec enfants ou animaux.',
-        '**Thermostat** : sans lui, l’appareil chauffe à pleine puissance en continu.',
-        'Branchement **direct sur une prise murale**, sans multiprise : un appareil de 2 000 W et plus sollicite fortement le circuit.',
-        'Garder les distances indiquées dans la notice, ne jamais couvrir l’appareil ni y faire sécher du linge.'
-      ] },
-      { callout: 'Les chauffages d’appoint à combustion (pétrole, gaz) ne sont pas traités ici. Ils dégagent des gaz dans la pièce et imposent une aération et des précautions propres.', title: 'Électrique uniquement' },
-      { h2: 'Peut-on l’utiliser dans une salle de bain ?' },
-      { p: 'Dans une salle de bain, la prise doit se trouver loin de la baignoire et de la douche, et l’appareil doit être prévu pour un local humide (indice de protection contre les projections d’eau, indiqué « IPX4 » ou plus, et mention explicite dans la notice). En cas de doute sur l’installation, faites vérifier par un électricien.' },
-      { h2: 'Lequel consomme le moins ?' },
-      { p: 'Tous les chauffages électriques transforment l’électricité en chaleur avec le même rendement : un appareil de 1 000 W qui tourne une heure consomme 1 kWh, quel que soit son type. Ce qui change la facture, c’est **la durée de fonctionnement** et la qualité de la régulation. Le calcul détaillé est dans [combien consomme un chauffage d’appoint](/guides/consommation-chauffage-d-appoint).' }
-    ]
-  },
   {
     slug: 'consommation-chauffage-d-appoint', category: 'chauffage', featured: true,
     kicker: 'Budget', short: 'Consommation',
@@ -468,8 +431,8 @@ export const guides = [
 // Pages rubriques (hubs).
 export const hubs = {
   chauffage: {
-    h1: 'Chauffages d’appoint électriques',
-    metaTitle: 'Chauffage d’appoint électrique : comparatif et guide',
+    h1: 'Chauffage d’appoint : lequel choisir pour votre pièce',
+    metaTitle: 'Chauffage d’appoint : lequel choisir pour votre pièce',
     description: 'Soufflant, bain d’huile, convecteur, inertie, infrarouge : six chauffages d’appoint comparés sur leurs caractéristiques officielles, avec leurs limites.',
     lead: 'Six appareils, cinq technologies. Le bon choix dépend surtout de la durée pendant laquelle vous allez chauffer.',
     updatedAt: '2026-11-28',
@@ -481,9 +444,34 @@ export const hubs = {
     selectionNote: 'Caractéristiques relevées sur les fiches officielles le 27 novembre 2026. Fiches documentaires : appareils non testés par l’éditeur.',
     compare: [{ key: 'type', label: 'Type' }, { key: 'power', label: 'Puissance max' }, { key: 'surface', label: 'Surface annoncée' }, { key: 'thermostat', label: 'Thermostat' }],
     body: [
+      { p: 'Pour chauffer vite et peu de temps (salle de bain, bureau le matin), prenez un soufflant céramique. Pour chauffer une pièce plusieurs heures, prenez un bain d’huile ou un radiateur à inertie : plus lents, mais plus stables et silencieux. Dans tous les cas, exigez un thermostat et une coupure de sécurité.' },
       { p: 'Trois questions suffisent dans la plupart des cas : **combien de temps** l’appareil va tourner, **quelle taille** fait la pièce (et est-elle bien isolée), et **qui** l’occupe (enfants, animaux, sommeil).' },
       { ul: ['Moins d’une heure : soufflant céramique.', 'Plusieurs heures : bain d’huile ou inertie.', 'Un poste fixe (bureau, canapé) : infrarouge orienté vers vous.', 'Toujours : thermostat, sécurité surchauffe, coupure antibasculement.'] },
-      { p: 'Le détail des technologies, la salle de bain et les sécurités sont dans le [guide complet](/guides/quel-chauffage-d-appoint-choisir) ; le calcul de la facture dans [combien consomme un chauffage d’appoint](/guides/consommation-chauffage-d-appoint).' }
+      { p: 'Le détail des technologies, la salle de bain et les sécurités suit ci-dessous ; le calcul de la facture est dans [combien consomme un chauffage d’appoint](/guides/consommation-chauffage-d-appoint).' },
+      { h3: 'Quels sont les types de chauffage d’appoint ?' },
+      { table: { head: ['Type', 'Comment il chauffe', 'Idéal pour', 'À savoir'], rows: [
+        ['Soufflant céramique', 'Un ventilateur pousse l’air sur une résistance', 'Chauffer vite une petite pièce, peu de temps', 'Bruit de ventilation ; la chaleur retombe dès l’arrêt'],
+        ['Convecteur', 'L’air chauffé monte et circule naturellement', 'Une pièce d’appoint, usage régulier', 'Air chaud en hauteur, sol qui reste frais'],
+        ['Bain d’huile', 'L’huile chauffe puis restitue lentement la chaleur', 'Séjour, chambre, usage de plusieurs heures', 'Lourd, lent à démarrer, silencieux'],
+        ['Inertie', 'Un corps (aluminium, céramique, fonte) stocke la chaleur', 'Pièce chauffée tous les jours, souvent fixé au mur', 'Plus il est lourd, plus l’inertie est forte'],
+        ['Infrarouge / rayonnant', 'Chauffe les surfaces et les personnes en face', 'Zone occupée précise (bureau, canapé)', 'Moins efficace pour réchauffer tout le volume']
+      ] } },
+      { h3: 'Comment choisir selon l’usage ?' },
+      { p: 'La question qui tranche : **combien de temps l’appareil va-t-il tourner ?** Pour un quart d’heure dans la salle de bain, la réactivité d’un soufflant compte plus que tout. Pour une soirée entière, un appareil qui stocke la chaleur évite les cycles marche/arrêt et le souffle d’air.' },
+      { p: 'La puissance se lit ensuite : les fabricants annoncent une surface, mais elle suppose une pièce correctement isolée. Dans une pièce ancienne, sous les toits ou très vitrée, visez plus large que la surface réelle.' },
+      { h3: 'Quelles sécurités exiger ?' },
+      { ul: [
+        '**Protection contre la surchauffe** avec coupure automatique.',
+        '**Coupure en cas de basculement** pour tout appareil posé au sol, surtout avec enfants ou animaux.',
+        '**Thermostat** : sans lui, l’appareil chauffe à pleine puissance en continu.',
+        'Branchement **direct sur une prise murale**, sans multiprise : un appareil de 2 000 W et plus sollicite fortement le circuit.',
+        'Garder les distances indiquées dans la notice, ne jamais couvrir l’appareil ni y faire sécher du linge.'
+      ] },
+      { callout: 'Les chauffages d’appoint à combustion (pétrole, gaz) ne sont pas traités ici. Ils dégagent des gaz dans la pièce et imposent une aération et des précautions propres.', title: 'Électrique uniquement' },
+      { h3: 'Peut-on l’utiliser dans une salle de bain ?' },
+      { p: 'Dans une salle de bain, la prise doit se trouver loin de la baignoire et de la douche, et l’appareil doit être prévu pour un local humide (indice de protection contre les projections d’eau, indiqué « IPX4 » ou plus, et mention explicite dans la notice). En cas de doute sur l’installation, faites vérifier par un électricien.' },
+      { h3: 'Lequel consomme le moins ?' },
+      { p: 'Tous les chauffages électriques transforment l’électricité en chaleur avec le même rendement : un appareil de 1 000 W qui tourne une heure consomme 1 kWh, quel que soit son type. Ce qui change la facture, c’est **la durée de fonctionnement** et la qualité de la régulation. Le calcul détaillé est dans [combien consomme un chauffage d’appoint](/guides/consommation-chauffage-d-appoint).' }
     ],
     faq: [
       { q: 'Quel est le chauffage d’appoint le plus économique ?', a: 'À puissance égale, tous les chauffages électriques consomment la même énergie par heure de chauffe. Le plus économique est celui qui chauffe le moins longtemps pour votre confort : thermostat précis, programmation, et type adapté à la durée d’usage.' },

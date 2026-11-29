@@ -30,7 +30,6 @@ export const categories = [
     label: 'Chauffages d’appoint',
     singular: 'chauffage d’appoint',
     short: 'Chauffer',
-    pillarGuide: 'quel-chauffage-d-appoint-choisir',
     color: '#c8553d',
     tint: '#fbe9e3',
     pitch: 'Une pièce froide, une salle de bain à réchauffer vite, un bureau d’hiver.'
