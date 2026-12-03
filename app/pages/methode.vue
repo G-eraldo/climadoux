@@ -2,7 +2,8 @@
 import { categories } from '#shared/data/site.js'
 import { products } from '#shared/data/products.js'
 // Dates lues sur les fiches : le tableau suit les revérifications sans retouche manuelle.
-const fmt = d => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })
+// UTC : checkedAt est une date civile, elle doit rester la même quel que soit le fuseau.
+const fmt = d => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
 const checks = categories.map(c => {
   const list = products.filter(p => p.category === c.key)
   const counts = {}

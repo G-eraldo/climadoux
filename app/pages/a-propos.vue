@@ -13,7 +13,7 @@
     </ul>
     <p>Aucune de ces pages ne prétend avoir testé l'appareil. La mention « non testé » figure sur les fiches, et les valeurs sont attribuées à leur source.</p>
     <h2>Ce que le site ne fait pas</h2>
-    <p>Il ne reçoit aucun appareil d'un fabricant, aucun paiement pour figurer, et aucune fiche n'est relue par la marque avant publication. Le financement vient uniquement des liens partenaires signalés.</p>
+    <p>Aucun fabricant ne paie pour y figurer ni ne fournit d'appareil en échange d'une fiche, et aucune fiche n'est relue par la marque avant publication. Le financement vient des liens partenaires signalés.</p>
     <p>Il n'attribue pas de note chiffrée sans protocole. Il n'affiche pas de prix, qui change trop vite pour être honnête. Il ne donne pas de conseil médical : pour une pathologie respiratoire ou un nourrisson, l'avis d'un professionnel de santé passe avant une fiche produit.</p>
     <h2>Une erreur, une référence douteuse ?</h2>
     <p>La <NuxtLink to="/contact">page Contact</NuxtLink> est le canal prévu. Une correction est datée sur la page modifiée, y compris quand elle porte sur une valeur constructeur qui a changé.</p>
