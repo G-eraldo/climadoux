@@ -11,7 +11,7 @@ if (!cat || product?.category !== cat.key) throw createError({ statusCode: 404, 
 
 const alternatives = productsByCategory(cat.key).filter(p => p.slug !== product.slug).slice(0, 3)
 const guide = guideBySlug(product.guide || cat.pillarGuide)
-const checked = new Date(product.checkedAt).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })
+const checked = new Date(product.checkedAt).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
 const path = `/${cat.slug}/${product.slug}`
 // La source Amazon passe aussi par le lien partenaire (et donc rel=sponsored).
 const isAmazonSource = product.sourceUrl.startsWith('https://www.amazon.fr/')

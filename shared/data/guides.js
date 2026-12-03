@@ -435,7 +435,7 @@ export const hubs = {
     metaTitle: 'Chauffage d’appoint : lequel choisir pour votre pièce',
     description: 'Soufflant, bain d’huile, convecteur, inertie, infrarouge : six chauffages d’appoint comparés sur leurs caractéristiques officielles, avec leurs limites.',
     lead: 'Six appareils, cinq technologies. Le bon choix dépend surtout de la durée pendant laquelle vous allez chauffer.',
-    updatedAt: '2026-11-28',
+    updatedAt: '2026-12-03',
     picks: [
       { label: 'Salle de bain, usage court', slug: 'rowenta-intense-comfort-aqua', why: 'Soufflant céramique 1 000 / 2 000 W : chaleur immédiate, léger (2 kg).' },
       { label: 'Séjour, toute la soirée', slug: 'delonghi-radia-s-easytronic', why: 'Bain d’huile 2 500 W, thermostat électronique : chaleur douce, stable et silencieuse.' },
@@ -447,7 +447,7 @@ export const hubs = {
       { p: 'Pour chauffer vite et peu de temps (salle de bain, bureau le matin), prenez un soufflant céramique. Pour chauffer une pièce plusieurs heures, prenez un bain d’huile ou un radiateur à inertie : plus lents, mais plus stables et silencieux. Dans tous les cas, exigez un thermostat et une coupure de sécurité.' },
       { p: 'Trois questions suffisent dans la plupart des cas : **combien de temps** l’appareil va tourner, **quelle taille** fait la pièce (et est-elle bien isolée), et **qui** l’occupe (enfants, animaux, sommeil).' },
       { ul: ['Moins d’une heure : soufflant céramique.', 'Plusieurs heures : bain d’huile ou inertie.', 'Un poste fixe (bureau, canapé) : infrarouge orienté vers vous.', 'Toujours : thermostat, sécurité surchauffe, coupure antibasculement.'] },
-      { p: 'Le détail des technologies, la salle de bain et les sécurités suit ci-dessous ; le calcul de la facture est dans [combien consomme un chauffage d’appoint](/guides/consommation-chauffage-d-appoint).' },
+      { p: 'Le détail des technologies, de la salle de bain, des sécurités et de la consommation suit ci-dessous.' },
       { h3: 'Quels sont les types de chauffage d’appoint ?' },
       { table: { head: ['Type', 'Comment il chauffe', 'Idéal pour', 'À savoir'], rows: [
         ['Soufflant céramique', 'Un ventilateur pousse l’air sur une résistance', 'Chauffer vite une petite pièce, peu de temps', 'Bruit de ventilation ; la chaleur retombe dès l’arrêt'],
