@@ -25,8 +25,7 @@ export default defineNuxtConfig({
   routeRules: {
     '/guides/quel-chauffage-d-appoint-choisir': { redirect: { to: '/chauffages-d-appoint', statusCode: 301 } }
   },
-  // Un fichier JS qui échoue au chargement (incident Search Console du 03/12) : recharger la page tout de suite.
-  // reloadNuxtApp ignore un second rechargement identique pendant 10 s (sessionStorage) : une seule tentative, pas de boucle.
-  experimental: { emitRouteChunkError: 'automatic-immediate' },
+  // Échec de chargement d'un fichier JS : rechargement géré par app/plugins/chunk-retry.client.js (une tentative par URL).
+  experimental: { emitRouteChunkError: 'manual' },
   nitro: { compressPublicAssets: true }
 })
