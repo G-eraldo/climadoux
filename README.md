@@ -36,6 +36,10 @@ NUXT_PUBLIC_AMAZON_TAG=xxxxx-21   # identifiant de suivi propre à ce site
 
 Sans `NUXT_PUBLIC_AMAZON_TAG`, les boutons Amazon ne s’affichent pas en production.
 
+### Mesure d’audience GA4 (inactive par défaut)
+
+`NUXT_PUBLIC_GA4_ID=G-XXXXXXXXXX` (Vercel) active le bandeau de consentement ; sans cette variable, ni bandeau ni script Google. **Prérequis d’activation**, réglages GA4 non pilotables par le code : dans « Mesure améliorée » du flux, désactiver **« Clics sortants »** (sinon GA4 envoie `link_url`, l’URL Amazon complète avec le tag) et **« Pages vues basées sur l’historique du navigateur »** (le site envoie ses pages vues avec une URL et un référent sans paramètres). Vérification dans DebugView après accord : un clic Amazon ne produit que `affiliate_click`, une navigation un seul `page_view` sans paramètres ; sinon, ne pas laisser la mesure active. Recette automatique : `pnpm check:tracking`.
+
 ## Déploiement Dokploy
 
 1. Créer un dépôt GitHub et pousser `main`.

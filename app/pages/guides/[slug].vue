@@ -8,7 +8,7 @@ const guide = guideBySlug(route.params.slug)
 if (!guide) throw createError({ statusCode: 404, statusMessage: 'Guide introuvable', fatal: true })
 const cat = categoryByKey(guide.category)
 const related = (guide.products || []).map(productBySlug).filter(Boolean)
-const fmt = d => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })
+const fmt = d => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
 const toc = guide.body.filter(b => b.h2).map(b => b.h2)
 const anchor = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 const path = `/guides/${guide.slug}`
