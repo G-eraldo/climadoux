@@ -8,7 +8,8 @@ const amazon = asin => ({ sourceUrl: `https://www.amazon.fr/dp/${asin}`, sourceL
 const raw = [
   // ——— Chauffages d'appoint ———
   {
-    slug: 'rowenta-intense-comfort-aqua', category: 'chauffage', brand: 'Rowenta', model: 'Intense Comfort Aqua SO9350F0', name: 'Rowenta Intense Comfort Aqua', asin: 'B0FGXXCJHM',
+    // updatedAt : dernière modification éditoriale (verdict retouché le 03/12) ; checkedAt reste la vérification des données.
+    slug: 'rowenta-intense-comfort-aqua', updatedAt: '2026-12-03', category: 'chauffage', brand: 'Rowenta', model: 'Intense Comfort Aqua SO9350F0', name: 'Rowenta Intense Comfort Aqua', asin: 'B0FGXXCJHM',
     type: 'Soufflant céramique',
     bestFor: 'Pour chauffer vite une pièce d’appoint ou une salle de bain le matin, avec un mode éco à 1 000 W.',
     keySpecs: [['Puissance', '1 000 / 2 000 W'], ['Surface annoncée', '35 m²'], ['Bruit annoncé', '29 dB(A)'], ['Poids', '2 kg']],

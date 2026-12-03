@@ -69,3 +69,7 @@ export const legalLinks = [
   { to: '/mentions-legales', label: 'Mentions légales' },
   { to: '/confidentialite', label: 'Confidentialité' }
 ]
+
+// Date affichée (attribut updated-at) des pages institutionnelles, reprise comme lastmod du sitemap.
+// check-content.mjs vérifie que chaque page affiche bien cette date : pas de copie qui diverge.
+export const pageUpdatedAt = { '/a-propos': '2026-11-29', '/methode': '2026-11-29', '/affiliation': '2026-11-29' }
