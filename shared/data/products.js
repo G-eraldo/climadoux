@@ -103,7 +103,12 @@ const raw = [
     specs: [['Technologie', 'Ultrasons, brume froide'], ['Réservoir', '3 L'], ['Surface annoncée', '10 à 27 m²'], ['Autonomie', '12 à 25 h'], ['Niveau sonore annoncé', '19 dB'], ['Puissance', '24 W'], ['Hygrostat', 'Capteur intégré, mode automatique'], ['Connectivité', 'Appli VeSync, Alexa'], ['Consommables', 'Éponges-filtres (2 fournies)']],
     strengths: ['Mode automatique qui régule selon l’humidité mesurée', 'Très discret selon la fiche', 'Pilotage à distance'],
     limits: ['Éponges-filtres à remplacer', 'Ultrasons : préférer une eau peu calcaire', 'Débit non communiqué'],
-    verdict: [{ p: 'Le meilleur compromis de la sélection pour une chambre si vous voulez un appareil qui s’arrête seul au bon taux d’humidité.' }]
+    seoTitle: 'Levoit Dual 200S : pour une chambre, pas un salon', checkedAt: '2026-12-03',
+    verdict: [
+      { p: 'Notre avis : c’est un humidificateur de chambre, et c’est là qu’il faut le mettre. Son capteur coupe la brume dès que le taux choisi est atteint, donc la chambre ne finit pas la nuit à 70 % d’humidité avec de la buée sur les vitres. C’est le meilleur compromis de la sélection pour cet usage.' },
+      { p: 'Pour un séjour, on ne le conseille pas. Levoit annonce jusqu’à 27 m² avec 3 litres, mais ne publie aucun débit en ml/h : impossible de vérifier qu’il suit dans une grande pièce. Le [Philips HU2510](/humidificateurs/philips-humidificateur-2000-hu2510), lui, publie le sien (190 ml/h).' },
+      { p: 'Ce qui peut décevoir : comme tout appareil à ultrasons, il pulvérise ce que contient l’eau. Avec une eau du robinet calcaire, une fine poussière blanche finit sur les meubles autour. Prévoyez de l’eau déminéralisée ou filtrée, et le remplacement des éponges-filtres. Le rythme de nettoyage est dans notre guide [entretenir un humidificateur](/guides/entretenir-humidificateur).' }
+    ]
   },
   {
     slug: 'philips-humidificateur-2000-hu2510', category: 'humidificateur', brand: 'Philips', model: 'HU2510/10 (Série 2000)', name: 'Philips HU2510', asin: 'B09ZBJ4HWL',
