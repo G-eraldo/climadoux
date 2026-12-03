@@ -3,7 +3,7 @@ import { site } from '#shared/data/site.js'
 const consent = useAnalyticsConsent()
 </script>
 <template>
-  <SimplePage title="Confidentialité" path="/confidentialite" noindex :description="`Données personnelles et cookies sur ${site.name} : aucun traceur, journaux techniques et liens partenaires Amazon.`">
+  <SimplePage title="Confidentialité" path="/confidentialite" noindex :description="`Données personnelles et cookies sur ${site.name} : mesure d’audience seulement avec votre accord, journaux techniques et liens partenaires Amazon.`">
     <template v-if="consent.enabled">
       <h2>Mesure d’audience, avec votre accord</h2>
       <p>{{ site.name }} n’affiche pas de publicité. Avec votre accord seulement, le site utilise Google Analytics 4 (Google Ireland Limited) pour compter les pages vues et les clics vers Amazon. Les signaux Google et la personnalisation publicitaire sont désactivés ; l’événement de clic transmet le marchand, l’emplacement du lien et la page, sans donnée d’identification saisie par vous.</p>

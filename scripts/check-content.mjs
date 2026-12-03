@@ -1,7 +1,8 @@
 // Cohérence du catalogue : slugs uniques, ASIN au bon format, références croisées valides.
 import { products } from '../shared/data/products.js'
 import { guides, hubs } from '../shared/data/guides.js'
-import { categories } from '../shared/data/site.js'
+import { readFileSync } from 'node:fs'
+import { categories, pageUpdatedAt } from '../shared/data/site.js'
 
 const errors = []
 const slugs = new Set()
@@ -17,6 +18,10 @@ for (const g of guides) for (const s of g.products || []) if (!slugs.has(s)) err
 for (const c of categories) {
   if (!hubs[c.key]) errors.push(`hub manquant : ${c.key}`)
   if (c.pillarGuide && !guides.some(g => g.slug === c.pillarGuide)) errors.push(`guide pilier introuvable : ${c.pillarGuide}`)
+}
+for (const [path, date] of Object.entries(pageUpdatedAt)) {
+  const shown = readFileSync(new URL(`../app/pages${path}.vue`, import.meta.url), 'utf8').match(/updated-at="([^"]+)"/)?.[1]
+  if (shown !== date) errors.push(`${path} : date affichée ${shown} ≠ lastmod ${date} (shared/data/site.js)`)
 }
 if (errors.length) { console.error(errors.join('\n')); process.exit(1) }
 console.log(`Contenu : OK (${products.length} produits, ${guides.length} guides)`)

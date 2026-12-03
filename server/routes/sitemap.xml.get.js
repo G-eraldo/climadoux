@@ -1,4 +1,4 @@
-import { categories, categoryByKey } from '#shared/data/site.js'
+import { categories, categoryByKey, pageUpdatedAt } from '#shared/data/site.js'
 import { products } from '#shared/data/products.js'
 import { guides, hubs } from '#shared/data/guides.js'
 
@@ -11,12 +11,12 @@ export default defineEventHandler(event => {
   setResponseHeader(event, 'Content-Type', 'application/xml; charset=utf-8')
   if (!live) return '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"/>'
 
-  // shortcut: dates recopiées de l’attribut updated-at des pages, à reporter ici quand elles changent.
   // Accueil, /guides et /contact n’ont pas de date de modification connue : pas de lastmod inventé.
-  const entries = [['/'], ['/guides'], ['/a-propos', '2026-12-03'], ['/methode', '2026-12-03'], ['/affiliation', '2026-11-29'], ['/contact']]
+  const entries = [['/'], ['/guides'], ['/a-propos', pageUpdatedAt['/a-propos']], ['/methode', pageUpdatedAt['/methode']], ['/affiliation', pageUpdatedAt['/affiliation']], ['/contact']]
   for (const c of categories) entries.push([`/${c.slug}`, hubs[c.key].updatedAt])
   for (const g of guides) entries.push([`/guides/${g.slug}`, g.updatedAt])
-  for (const p of products) entries.push([`/${categoryByKey(p.category).slug}/${p.slug}`, p.checkedAt])
+  // lastmod = plus récente des deux dates : vérification des données ou modification éditoriale.
+  for (const p of products) entries.push([`/${categoryByKey(p.category).slug}/${p.slug}`, p.updatedAt > p.checkedAt ? p.updatedAt : p.checkedAt])
   const urls = entries.map(([p, d]) => `<url><loc>${xml(base + p)}</loc>${d ? `<lastmod>${xml(d)}</lastmod>` : ''}</url>`).join('')
   return `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls}</urlset>`
 })

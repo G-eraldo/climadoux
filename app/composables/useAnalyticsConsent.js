@@ -8,7 +8,9 @@ export function readStoredConsent() {
   if (!import.meta.client) return null
   try {
     const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null')
-    if (!saved || typeof saved.analytics !== 'boolean' || Date.now() - Number(saved.at) > MAX_AGE_MS) return null
+    // Horodatage obligatoire : nombre fini, ni futur, ni plus vieux que 6 mois. Sinon, choix à refaire.
+    const at = saved?.at
+    if (!saved || typeof saved.analytics !== 'boolean' || typeof at !== 'number' || !Number.isFinite(at) || at > Date.now() || Date.now() - at > MAX_AGE_MS) return null
     return saved.analytics
   } catch { return null }
 }
@@ -34,6 +36,12 @@ export function useAnalyticsConsent() {
   function save(analytics) {
     choice.value = analytics
     bannerOpen.value = false
+    if (!analytics) {
+      // Collecte coupée tout de suite, et ancien accord effacé AVANT d’écrire le refus :
+      // si l’écriture échoue (stockage plein), aucun accord ne peut revenir au rechargement.
+      if (typeof window.gtag === 'function') window.gtag('consent', 'update', { analytics_storage: 'denied' })
+      try { localStorage.removeItem(STORAGE_KEY) } catch { /* rien à effacer */ }
+    }
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ analytics, at: Date.now() })) } catch { /* stockage indisponible : choix valable pour la page */ }
     if (!analytics) {
       clearAnalyticsCookies()
