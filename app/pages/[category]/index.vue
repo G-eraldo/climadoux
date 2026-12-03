@@ -14,7 +14,7 @@ const path = `/${cat.slug}`
 // Le libellé n'accompagne que les boutons réellement affichés (AmazonButton ne rend rien sans tag).
 const affiliateLinks = Boolean(useRuntimeConfig().public.amazonTag)
 const picks = (hub.picks || []).map(p => ({ ...p, product: productBySlug(p.slug) })).filter(p => p.product)
-const updated = new Date(hub.updatedAt).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })
+const updated = new Date(hub.updatedAt).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
 
 usePageSeo({
   title: hub.metaTitle,
