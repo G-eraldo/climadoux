@@ -23,11 +23,9 @@ jobs:
       - run: pnpm check:content
       - run: pnpm build
       - run: pnpm check:seo
-      - name: Installer Chromium pour le contrôle de mesure
-        timeout-minutes: 8
-        run: |
-          npm install --prefix "$RUNNER_TEMP/pw" playwright@1.65.2
-          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Installer Playwright pour le contrôle de mesure (Chrome du runner)
+        timeout-minutes: 5
+        run: npm install --prefix "$RUNNER_TEMP/pw" playwright@1.65.2
       - name: Vérifier la mesure des clics Amazon (consentement, un clic = un événement)
         timeout-minutes: 5
-        run: PLAYWRIGHT_PREFIX="$RUNNER_TEMP/pw" pnpm check:tracking
+        run: PLAYWRIGHT_PREFIX="$RUNNER_TEMP/pw" PLAYWRIGHT_CHANNEL=chrome pnpm check:tracking
