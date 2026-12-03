@@ -2,9 +2,7 @@
 import { site } from '#shared/data/site.js'
 const props = defineProps({ error: Object })
 const notFound = props.error?.statusCode === 404
-// noindex seulement si le serveur a rendu l’erreur (vrai code HTTP) ou pour une 404 : un import de
-// fichier JS raté dans le navigateur ne doit pas désindexer une page servie en 200 (incident Search Console du 03/12).
-useSeoMeta({ title: notFound ? `Page introuvable · ${site.name}` : `Erreur · ${site.name}`, robots: import.meta.server || notFound ? 'noindex,follow' : undefined })
+useSeoMeta({ title: notFound ? `Page introuvable · ${site.name}` : `Erreur · ${site.name}`, robots: 'noindex,follow' })
 </script>
 <template>
   <NuxtLayout>
