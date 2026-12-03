@@ -8,7 +8,9 @@ export default defineNuxtConfig({
     public: {
       siteUrl: 'https://leclimatideal.fr',
       siteLive: false,
-      amazonTag: ''
+      amazonTag: '',
+      // Identifiant de flux GA4 (G-XXXXXXXXXX). Vide : aucun bandeau, aucun chargement Google.
+      ga4Id: ''
     }
   },
   app: {

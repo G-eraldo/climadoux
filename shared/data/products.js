@@ -16,7 +16,7 @@ const raw = [
     specs: [['Technologie', 'Soufflant céramique'], ['Puissance', '1 000 W (Éco) / 2 000 W (Turbo)'], ['Surface annoncée', '35 m²'], ['Thermostat', 'Oui'], ['Niveau sonore annoncé', '29 dB(A), selon Rowenta'], ['Poids', '2 kg'], ['Sécurité', 'Protection contre la surchauffe'], ['Réparabilité', 'Engagement Rowenta 15 ans, garantie 2 ans']],
     strengths: ['Chaleur immédiate, idéale pour un usage court', 'Deux puissances dont un palier à 1 000 W', 'Léger et facile à déplacer'],
     limits: ['Un soufflant chauffe l’air, pas les murs : la chaleur retombe vite à l’arrêt', 'Le chiffre de 29 dB(A) correspond vraisemblablement au réglage le plus bas', 'Aucune mention d’un dispositif antichute sur la fiche'],
-    verdict: [{ p: 'Un soufflant compact pensé pour les besoins ponctuels : réchauffer une salle de bain avant la douche, un bureau pendant deux heures. Pour chauffer une pièce toute la soirée, un bain d’huile ou un radiateur à inertie restitue une chaleur plus stable. Voir [quel chauffage d’appoint choisir](/chauffages-d-appoint).' }]
+    verdict: [{ p: 'Un soufflant compact pensé pour les besoins ponctuels : réchauffer une salle de bain avant la douche, un bureau pendant deux heures. Pour chauffer une pièce toute la soirée, un bain d’huile ou un radiateur à inertie restitue une chaleur plus stable.' }]
   },
   {
     slug: 'rowenta-mini-excel-eco-safe', category: 'chauffage', brand: 'Rowenta', model: 'Mini Excel Eco Safe SO9266F0', name: 'Rowenta Mini Excel Eco Safe', asin: 'B09B7NYDJ7',
