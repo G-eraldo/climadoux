@@ -252,7 +252,7 @@ export const guides = [
         ]
       },
       {
-        "p": "*Le Climat Idéal n'a pas testé ces appareils. Aucune mesure de bruit, de consommation ou de température n'a été réalisée pour ce guide ; les chiffres cités sont ceux des fabricants, datés à la source.*"
+        "p": "*Le Climat Idéal n'a pas testé ces appareils ; le détail de la méthode de sélection et des sources est sur [la page Méthode](/methode). Aucune mesure de bruit, de consommation ou de température n'a été réalisée pour ce guide ; les chiffres cités sont ceux des fabricants, datés à la source.*"
       },
       {
         "p": "Pour le choix par famille d'appareil plutôt que par pièce : [quel chauffage d'appoint électrique choisir](/chauffages-d-appoint)."
@@ -285,7 +285,8 @@ export const guides = [
         '**Fermer la porte** de la pièce chauffée.',
         '**Choisir le bon type** : un soufflant laissé allumé toute la soirée chauffe moins confortablement qu’un appareil à inertie pour la même énergie.'
       ] },
-      { callout: 'Aucun chauffage électrique ne produit plus de chaleur que l’électricité qu’il consomme. Les « économies » annoncées par les fabricants viennent de la régulation (thermostat, détection d’absence, programmation), pas d’un meilleur rendement.', title: 'Méfiance avec les « jusqu’à 50 % d’économie »' }
+      { callout: 'Aucun chauffage électrique ne produit plus de chaleur que l’électricité qu’il consomme. Les « économies » annoncées par les fabricants viennent de la régulation (thermostat, détection d’absence, programmation), pas d’un meilleur rendement.', title: 'Méfiance avec les « jusqu’à 50 % d’économie »' },
+      { p: 'Pour appliquer ces repères à une chambre : [chauffer une chambre sans surconsommer](/guides/chauffage-d-appoint-chambre).' }
     ]
   },
 
@@ -317,7 +318,8 @@ export const guides = [
       ] },
       { h2: 'Quel entretien prévoir ?' },
       { p: 'L’eau stagnante favorise le développement de micro-organismes. L’EPA conseille de vider, sécher et remplir le réservoir chaque jour, et de nettoyer l’appareil tous les trois jours. Un réservoir à large ouverture se nettoie beaucoup plus facilement. Voir [entretenir un humidificateur](/guides/entretenir-humidificateur).' },
-      { callout: 'Ne mettez jamais d’huiles essentielles dans le réservoir sauf si la notice le prévoit explicitement (certains modèles ont un tampon dédié). Pour un nourrisson ou une personne asthmatique, demandez conseil à un professionnel de santé.', title: 'Prudence' }
+      { callout: 'Ne mettez jamais d’huiles essentielles dans le réservoir sauf si la notice le prévoit explicitement (certains modèles ont un tampon dédié). Pour un nourrisson ou une personne asthmatique, demandez conseil à un professionnel de santé.', title: 'Prudence' },
+      { p: 'Les valeurs de cette page viennent des fiches constructeur, datées sur chaque fiche produit. Aucun appareil n’a été testé : la façon dont une fiche est construite, et ce qu’elle ne prouve pas, est décrite dans [notre méthode](/methode).' }
     ]
   },
   {
@@ -339,6 +341,7 @@ export const guides = [
       ] } },
       { h2: 'Comment mesurer l’humidité ?' },
       { p: 'Un hygromètre se place à hauteur d’homme, loin d’une fenêtre, d’un radiateur ou de la salle de bain. Relevez-le à différents moments : l’humidité varie avec la cuisine, les douches, le séchage du linge et le chauffage.' },
+      { p: 'Si la mesure confirme un air trop sec, le choix de l’appareil est détaillé dans [quel humidificateur choisir](/guides/quel-humidificateur-choisir).' },
       { h2: 'Pourquoi l’air est-il si sec en hiver ?' },
       { p: 'L’air froid extérieur contient peu d’eau. Une fois réchauffé à l’intérieur, son humidité relative chute. C’est pourquoi l’air paraît souvent plus sec quand le chauffage tourne fort.' },
       { h2: 'Faut-il aérer même en hiver ?' },
@@ -362,6 +365,7 @@ export const guides = [
         '**Selon la notice** : remplacer mèche, filtre ou cartouche. Un filtre encrassé humidifie moins et peut devenir un nid à bactéries.',
         '**En fin de saison** : nettoyer, sécher complètement et ranger à vide.'
       ] },
+      { p: 'Pour réduire ces gestes dès l’achat, le guide d’achat explique comment choisir [un modèle facile à entretenir](/guides/quel-humidificateur-choisir).' },
       { h2: 'Quelle eau utiliser ?' },
       { p: 'L’EPA recommande une eau à faible teneur en minéraux (par exemple distillée) pour limiter l’entartrage et, sur les modèles à ultrasons, la poussière blanche. Les modèles à évaporation et à vapeur sont moins concernés par la poussière blanche, mais s’entartrent aussi.' },
       { callout: 'Les produits d’entretien et de détartrage doivent être ceux autorisés par la notice : certains matériaux ou membranes ne supportent pas tous les produits.', title: 'Suivez la notice' }
@@ -399,7 +403,8 @@ export const guides = [
       ] },
       { h2: 'Combien coûte-t-il à l’usage ?' },
       { p: 'Un purificateur est utile s’il tourne longtemps. Regardez le niveau sonore au ralenti (moins de 25 dB pour une chambre), et le prix et la durée de vie du filtre de rechange : c’est le vrai coût sur plusieurs années.' },
-      { callout: 'Un purificateur ne remplace ni l’aération quotidienne ni la ventilation du logement. L’EPA indique que les bénéfices sur la santé mesurés dans les études existent mais restent généralement modestes.', title: 'À garder en tête' }
+      { callout: 'Un purificateur ne remplace ni l’aération quotidienne ni la ventilation du logement. L’EPA indique que les bénéfices sur la santé mesurés dans les études existent mais restent généralement modestes.', title: 'À garder en tête' },
+      { p: 'Avant d’acheter, vérifiez aussi ce que l’aération suffit à faire : [purificateur ou aération](/guides/purificateur-ou-aeration).' }
     ]
   },
   {

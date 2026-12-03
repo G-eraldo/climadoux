@@ -13,7 +13,7 @@ export default defineEventHandler(event => {
 
   // shortcut: dates recopiées de l’attribut updated-at des pages, à reporter ici quand elles changent.
   // Accueil, /guides et /contact n’ont pas de date de modification connue : pas de lastmod inventé.
-  const entries = [['/'], ['/guides'], ['/a-propos', '2026-11-29'], ['/methode', '2026-11-29'], ['/affiliation', '2026-11-29'], ['/contact']]
+  const entries = [['/'], ['/guides'], ['/a-propos', '2026-12-03'], ['/methode', '2026-12-03'], ['/affiliation', '2026-11-29'], ['/contact']]
   for (const c of categories) entries.push([`/${c.slug}`, hubs[c.key].updatedAt])
   for (const g of guides) entries.push([`/guides/${g.slug}`, g.updatedAt])
   for (const p of products) entries.push([`/${categoryByKey(p.category).slug}/${p.slug}`, p.checkedAt])

@@ -1,5 +1,5 @@
 <template>
-  <SimplePage title="À propos : l&#x27;air d&#x27;une pièce, pas un catalogue de plus" meta-title="À propos : l&#x27;air d&#x27;une pièce" updated-at="2026-11-29" path="/a-propos" description="Le Climat Idéal est édité par Gérald François. Trois rubriques, des fiches documentées et datées, des guides par pièce, et aucune promesse de test.">
+  <SimplePage title="À propos : l&#x27;air d&#x27;une pièce, pas un catalogue de plus" meta-title="À propos : l&#x27;air d&#x27;une pièce" updated-at="2026-12-03" path="/a-propos" description="Le Climat Idéal est édité par Gérald François. Trois rubriques, des fiches documentées et datées, des guides par pièce, et aucune promesse de test.">
     <p>Le Climat Idéal est édité par Gérald François, développeur web indépendant. Le site traite une question étroite : comment chauffer, humidifier ou purifier <strong>une pièce</strong> sans acheter un appareil surdimensionné, bruyant ou impossible à entretenir.</p>
     <p><strong>Transparence :</strong> le site est financé par des liens partenaires Amazon. En tant que Partenaire Amazon, Le Climat Idéal réalise un bénéfice sur les achats remplissant les conditions requises. Les pages concernées le signalent avant le premier bouton.</p>
     <h2>Pourquoi ce site</h2>
@@ -13,9 +13,11 @@
     </ul>
     <p>Aucune de ces pages ne prétend avoir testé l'appareil. La mention « non testé » figure sur les fiches, et les valeurs sont attribuées à leur source.</p>
     <h2>Ce que le site ne fait pas</h2>
+    <p>Il ne reçoit aucun appareil d'un fabricant, aucun paiement pour figurer, et aucune fiche n'est relue par la marque avant publication. Le financement vient uniquement des liens partenaires signalés.</p>
     <p>Il n'attribue pas de note chiffrée sans protocole. Il n'affiche pas de prix, qui change trop vite pour être honnête. Il ne donne pas de conseil médical : pour une pathologie respiratoire ou un nourrisson, l'avis d'un professionnel de santé passe avant une fiche produit.</p>
     <h2>Une erreur, une référence douteuse ?</h2>
     <p>La <NuxtLink to="/contact">page Contact</NuxtLink> est le canal prévu. Une correction est datée sur la page modifiée, y compris quand elle porte sur une valeur constructeur qui a changé.</p>
-    <p><em>Dernière révision : 29 novembre 2026.</em></p>
+    <p>La personne qui écrit la fiche est aussi celle qui vérifie la source et la date. Quand une valeur n'est pas publiée par le fabricant, elle reste vide : c'est écrit sur la fiche, pas corrigé en silence.</p>
+    <p><em>Dernière révision : 3 décembre 2026.</em></p>
   </SimplePage>
 </template>
