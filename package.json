@@ -10,7 +10,8 @@
     "postinstall": "nuxt prepare",
     "check:content": "node scripts/check-content.mjs",
     "check:seo": "node scripts/check-seo.mjs",
-    "check:tracking": "node scripts/check-affiliate-tracking.mjs"
+    "check:tracking": "node scripts/check-affiliate-tracking.mjs",
+    "check:chunk-retry": "node scripts/check-chunk-retry.mjs"
   },
   "dependencies": {
     "@tailwindcss/vite": "4.1.18",

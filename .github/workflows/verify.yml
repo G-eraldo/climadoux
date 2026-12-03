@@ -29,3 +29,6 @@ jobs:
       - name: Vérifier la mesure des clics Amazon (consentement, un clic = un événement)
         timeout-minutes: 5
         run: PLAYWRIGHT_PREFIX="$RUNNER_TEMP/pw" PLAYWRIGHT_CHANNEL=chrome pnpm check:tracking
+      - name: Vérifier la reprise après échec de chargement JS (une tentative par destination, pas de boucle)
+        timeout-minutes: 6
+        run: PLAYWRIGHT_PREFIX="$RUNNER_TEMP/pw" PLAYWRIGHT_CHANNEL=chrome pnpm check:chunk-retry
