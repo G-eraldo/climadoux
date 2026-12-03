@@ -27,5 +27,7 @@ export default defineNuxtConfig({
   routeRules: {
     '/guides/quel-chauffage-d-appoint-choisir': { redirect: { to: '/chauffages-d-appoint', statusCode: 301 } }
   },
+  // Échec de chargement d'un fichier JS : rechargement géré par app/plugins/chunk-retry.client.js (une tentative par URL).
+  experimental: { emitRouteChunkError: 'manual' },
   nitro: { compressPublicAssets: true }
 })
