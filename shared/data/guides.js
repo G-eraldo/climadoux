@@ -334,7 +334,7 @@ export const guides = [
       {
         "ul": [
           "**IPX4** correspond au second chiffre 4 : protection contre les projections d'eau. Un appareil **IP24** satisfait l'indice exigé par cette notice pour les volumes 1 et 2.",
-          "**IPX1** correspond aux chutes verticales de gouttes. Un appareil **IP21** ne satisfait pas cet indice : il ne couvre que le volume 3."
+          "**IPX1** correspond aux chutes verticales de gouttes. Un appareil **IP21** satisfait cet indice, mais pas l'IPX4 que cette notice exige pour les volumes 1 et 2."
         ]
       },
       {
@@ -366,7 +366,7 @@ export const guides = [
         "p": "La page officielle Rowenta présente le [Rowenta Intense Comfort Aqua](/chauffages-d-appoint/rowenta-intense-comfort-aqua) comme un « chauffage électrique pour salle de bain » et précise : « utilisation possible dans la salle de bains : ne craint pas les gouttes d'eau grâce à son capot en plastique certifié IP21 »."
       },
       {
-        "p": "IP21, donc IPX1 : l'appareil est protégé contre les gouttes, pas contre les projections. Dans le découpage de sa propre notice, il ne satisfait que le **volume 3**. C'est cohérent avec un usage hors des zones d'eau, pas avec un appareil posé près de la douche."
+        "p": "IP21, donc IPX1 : l'appareil est protégé contre les chutes verticales de gouttes, pas contre les projections. Il satisfait l'IPX1 que sa propre notice exige pour le volume 3, pas l'IPX4 qu'elle exige dans les volumes 1 et 2 : la notice l'exclut donc de ces deux volumes. Satisfaire l'indice d'un volume ne vaut pas autorisation d'usage : c'est la notice qui fixe les conditions."
       },
       {
         "h2": "4. Les quatre autres appareils"
@@ -397,8 +397,8 @@ export const guides = [
             ],
             [
               "Vous envisagez le Rowenta Intense Comfort Aqua",
-              "Sa notice le limite au volume 3",
-              "IP21 : gouttes uniquement. Restriction fixée par la notice de sécurité Rowenta, qui exige IPX4 dans les volumes 1 et 2 ; ce n'est pas une consigne de placement de notre part"
+              "Exclu des volumes 1 et 2 par sa notice",
+              "IP21 satisfait l'IPX1 (gouttes verticales), pas l'IPX4 que la notice de sécurité Rowenta exige dans les volumes 1 et 2. Restriction de la notice, pas une consigne de placement de notre part ni une autorisation ailleurs"
             ],
             [
               "Pièce d'eau très froide, projections fréquentes",
@@ -418,7 +418,7 @@ export const guides = [
         "p": "**L'IP24 suffit-il ?** Pour le critère de l'eau dans les volumes 1 et 2, oui. Pour l'autorisation, non : la notice Taurus interdit elle-même l'appareil près de la baignoire ou de la douche. L'IP est une condition, pas un feu vert."
       },
       {
-        "p": "**Pourquoi un chauffage vendu « pour salle de bain » est-il limité au volume 3 ?** Parce que son IP21 ne protège que des gouttes. La notice de sécurité de la marque exige IPX4 dans les volumes 1 et 2. Le nom commercial ne change pas l'indice."
+        "p": "**Pourquoi un chauffage vendu « pour salle de bain » est-il exclu des volumes 1 et 2 ?** Parce que son IP21 ne protège que des chutes verticales de gouttes (IPX1). La notice de sécurité de la marque exige IPX4 dans les volumes 1 et 2. Le nom commercial ne change pas l'indice."
       },
       {
         "p": "**Peut-on le laisser branché en permanence ?** La notice Taurus demande de débrancher l'appareil après usage dans une salle de bain, même pour une courte durée. Pour un chauffage quotidien, un appareil fixe est la réponse."
