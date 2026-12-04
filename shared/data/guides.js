@@ -47,7 +47,7 @@ export const guides = [
               "Soufflant céramique",
               "Ventilateur audible",
               "Immédiate",
-              "Réveil ou salle de bain, pas pour dormir"
+              "Réveil rapide, pas pour dormir"
             ],
             [
               "Convecteur (avec ou sans turbo)",
@@ -177,7 +177,7 @@ export const guides = [
               "Aucun ventilateur, chaleur stable après l'arrêt ; lourd et lent, à installer une fois"
             ],
             [
-              "Réveil rapide, salle de bain attenante",
+              "Réveil rapide, chambre froide",
               "Rowenta Intense Comfort Aqua",
               "29 dB(A) annoncés au réglage bas, 2 kg, deux puissances"
             ],
@@ -193,6 +193,9 @@ export const guides = [
             ]
           ]
         }
+      },
+      {
+        "p": "Salle de bain : la place et la notice décident, pas l'indice seul. [Le guide dédié](/guides/chauffage-d-appoint-salle-de-bain)."
       },
       {
         "p": "Deux appareils ne sont pas retenus pour une chambre : le **Mini Excel** à cause du bruit annoncé, et le **Vectissimo** parce que son thermostat mécanique régule moins finement et que 2 400 W sont difficiles à justifier dans une petite pièce. Ils restent pertinents ailleurs, et leurs fiches le disent."
@@ -256,6 +259,200 @@ export const guides = [
       },
       {
         "p": "Pour le choix par famille d'appareil plutôt que par pièce : [quel chauffage d'appoint électrique choisir](/chauffages-d-appoint)."
+      }
+    ]
+  },
+  {
+    "slug": "chauffage-d-appoint-salle-de-bain",
+    "category": "chauffage",
+    "kicker": "Guide",
+    "short": "Chauffage d'appoint en salle de bain",
+    "title": "Chauffage d'appoint en salle de bain : la place et la notice décident",
+    "metaTitle": "Chauffage d'appoint : salle de bain",
+    "description": "Salle de bain : la place et la notice décident, pas l'IP seul. Volumes, IP minimal par zone, et ce que disent les notices Taurus et Rowenta.",
+    "answer": "Dans une salle de bain, aucun indice IP ne vaut à lui seul autorisation : la réglementation impose du matériel adapté à l'emplacement, et la notice du fabricant fixe les conditions réelles d'usage. Deux appareils documentés annoncent un usage en salle de bain — le Taurus Nepal 1500 (IP24) et le Rowenta Intense Comfort Aqua (IP21) — avec des réserves explicites dans leurs notices.",
+    "publishedAt": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "products": [
+      "taurus-nepal-1500",
+      "rowenta-intense-comfort-aqua"
+    ],
+    "body": [
+      {
+        "p": "En tant que Partenaire Amazon, Le Climat Idéal réalise un bénéfice sur les achats remplissant les conditions requises. Cela ne change pas le prix payé. Les liens de ce guide renvoient vers les fiches produit, qui portent les liens partenaires."
+      },
+      {
+        "h2": "1. Ce que la réglementation impose"
+      },
+      {
+        "p": "L'arrêté du 3 août 2016 portant réglementation des installations électriques des bâtiments d'habitation, en vigueur, s'applique aux logements neufs. Deux de ses dispositions concernent directement une salle de bain :"
+      },
+      {
+        "ul": [
+          "il exige **une liaison équipotentielle supplémentaire** dans chaque local contenant une baignoire ou une douche (article 2, règle 1) ;",
+          "il impose que, dans ces locaux, l'installation soit réalisée **en tenant compte du risque spécifique lié à la présence d'eau et d'électricité**, notamment par du matériel adapté à l'emplacement par rapport à la baignoire ou à la douche (article 2, règle 3)."
+        ]
+      },
+      {
+        "p": "L'arrêté ne fixe pas lui-même les distances : il renvoie aux prescriptions de la norme NF C 15-100, qui découpe la pièce en volumes. Je ne reproduis pas ces cotes ici : elles dépendent de la configuration et se lisent dans la norme ou dans la notice de l'appareil."
+      },
+      {
+        "h2": "2. Les zones et les IP que fixe la notice Rowenta"
+      },
+      {
+        "p": "La notice de sécurité du Rowenta décrit le découpage en volumes et l'indice qu'elle exige dans chacun. Ce découpage vient de la norme ; je le cite tel que la notice le présente, pour ce modèle, sans en faire une règle générale valable pour un autre appareil :"
+      },
+      {
+        "table": {
+          "head": [
+            "Volume",
+            "IP minimal exigé"
+          ],
+          "rows": [
+            [
+              "Volume 0 (à l'intérieur de la baignoire ou de la douche)",
+              "IPX7"
+            ],
+            [
+              "Volume 1",
+              "IPX4"
+            ],
+            [
+              "Volume 2",
+              "IPX4"
+            ],
+            [
+              "Volume 3",
+              "IPX1"
+            ]
+          ]
+        }
+      },
+      {
+        "p": "Deux conséquences :"
+      },
+      {
+        "ul": [
+          "**IPX4** correspond au second chiffre 4 : protection contre les projections d'eau. Un appareil **IP24** satisfait l'indice exigé par cette notice pour les volumes 1 et 2.",
+          "**IPX1** correspond aux chutes verticales de gouttes. Un appareil **IP21** ne satisfait pas cet indice : il ne couvre que le volume 3."
+        ]
+      },
+      {
+        "p": "Un indice, même élevé, ne remplace jamais la règle de placement : la notice peut interdire l'appareil près de la baignoire même s'il est bien protégé. C'est le cas ci-dessous."
+      },
+      {
+        "h2": "3. Ce que disent les deux notices"
+      },
+      {
+        "h3": "Taurus Nepal 1500 — IP24"
+      },
+      {
+        "p": "La page officielle Taurus annonce le [Taurus Nepal 1500](/chauffages-d-appoint/taurus-nepal-1500) « safe for bathrooms and humid areas thanks to its IP24 rating ». La notice du constructeur, elle, est plus précise et plus restrictive :"
+      },
+      {
+        "ul": [
+          "elle **prévoit le cas d'une fixation murale** dans la salle de bain, sous conditions, notamment que « la prise, le cordon d'alimentation, les interrupteurs ou autres commandes ne soient pas à la portée d'une personne se trouvant dans la baignoire, la douche ou le lavabo » ;",
+          "elle **interdit** de placer l'appareil « à proximité d'une baignoire, d'une douche ou d'une piscine » ;",
+          "elle demande de **débrancher l'appareil** quand il n'est pas utilisé, « même pour une courte durée », dans une salle de bain."
+        ]
+      },
+      {
+        "p": "Autrement dit : l'IP24 satisferait l'indice d'eau des volumes 1 et 2, mais la notice interdit de le placer près de la baignoire ou de la douche. La protection et l'autorisation sont deux choses différentes."
+      },
+      {
+        "h3": "Rowenta Intense Comfort Aqua — IP21"
+      },
+      {
+        "p": "La page officielle Rowenta présente le [Rowenta Intense Comfort Aqua](/chauffages-d-appoint/rowenta-intense-comfort-aqua) comme un « chauffage électrique pour salle de bain » et précise : « utilisation possible dans la salle de bains : ne craint pas les gouttes d'eau grâce à son capot en plastique certifié IP21 »."
+      },
+      {
+        "p": "IP21, donc IPX1 : l'appareil est protégé contre les gouttes, pas contre les projections. Dans le découpage de sa propre notice, il ne satisfait que le **volume 3**. C'est cohérent avec un usage hors des zones d'eau, pas avec un appareil posé près de la douche."
+      },
+      {
+        "h2": "4. Les quatre autres appareils"
+      },
+      {
+        "p": "Les fiches des quatre autres modèles ([Mini Excel Eco Safe](/chauffages-d-appoint/rowenta-mini-excel-eco-safe), [Vectissimo Turbo](/chauffages-d-appoint/rowenta-vectissimo), [RadiaS Easytronic](/chauffages-d-appoint/delonghi-radia-s-easytronic), [HeatPal](/chauffages-d-appoint/klarstein-heatpal)) n'annoncent **aucun indice IP et aucun usage en salle de bain**. Ce n'est pas la preuve qu'ils sont dangereux : c'est l'absence d'information, et elle suffit à les écarter d'une pièce humide. Ils restent pertinents en chambre, bureau ou séjour."
+      },
+      {
+        "h2": "5. Choisir selon la situation"
+      },
+      {
+        "table": {
+          "head": [
+            "Votre situation",
+            "Réponse",
+            "Pourquoi"
+          ],
+          "rows": [
+            [
+              "Salle de bain utilisée tous les jours",
+              "Un appareil **fixe** installé (radiateur mural, sèche-serviette)",
+              "Les deux notices prévoient un usage ponctuel et le débranchement après usage : aucun mobile n'est conçu pour chauffer une salle de bain en continu"
+            ],
+            [
+              "Appoint ponctuel, appareil hors des volumes, commandes hors de portée",
+              "Taurus Nepal 1500",
+              "IP24 ; la notice prévoit le cas d'une fixation murale en salle de bain, sous conditions, et interdit la proximité de la baignoire ou de la douche"
+            ],
+            [
+              "Vous envisagez le Rowenta Intense Comfort Aqua",
+              "Sa notice le limite au volume 3",
+              "IP21 : gouttes uniquement. Restriction fixée par la notice de sécurité Rowenta, qui exige IPX4 dans les volumes 1 et 2 ; ce n'est pas une consigne de placement de notre part"
+            ],
+            [
+              "Pièce d'eau très froide, projections fréquentes",
+              "Aucun des six",
+              "Aucun appareil mobile documenté pour ce cas : c'est un travail d'installation, pas d'appoint"
+            ]
+          ]
+        }
+      },
+      {
+        "h2": "6. Questions fréquentes"
+      },
+      {
+        "p": "**Peut-on mettre un chauffage d'appoint dans une salle de bain ?** Oui, hors des volumes d'eau et avec une prise hors d'atteinte depuis la baignoire ou la douche, à condition que la notice l'autorise. Sans mention dans la notice, l'appareil n'a pas sa place dans la pièce."
+      },
+      {
+        "p": "**L'IP24 suffit-il ?** Pour le critère de l'eau dans les volumes 1 et 2, oui. Pour l'autorisation, non : la notice Taurus interdit elle-même l'appareil près de la baignoire ou de la douche. L'IP est une condition, pas un feu vert."
+      },
+      {
+        "p": "**Pourquoi un chauffage vendu « pour salle de bain » est-il limité au volume 3 ?** Parce que son IP21 ne protège que des gouttes. La notice de sécurité de la marque exige IPX4 dans les volumes 1 et 2. Le nom commercial ne change pas l'indice."
+      },
+      {
+        "p": "**Peut-on le laisser branché en permanence ?** La notice Taurus demande de débrancher l'appareil après usage dans une salle de bain, même pour une courte durée. Pour un chauffage quotidien, un appareil fixe est la réponse."
+      },
+      {
+        "p": "**Et si je ne connais pas mes volumes ?** Ils dépendent de la position de la baignoire, de la douche et des cloisons. La notice de l'appareil et un électricien tranchent ; un guide ne peut pas le faire à distance."
+      },
+      {
+        "p": "*Le Climat Idéal n'a pas testé ces appareils. Aucune mesure d'étanchéité, de bruit ou de température n'a été réalisée pour ce guide. Les cotes des volumes ne sont pas reproduites : elles relèvent de la norme et de la notice. Les valeurs des fiches produit ont été vérifiées le 27/11/2026.*"
+      },
+      {
+        "p": "Pour le choix par famille d'appareil plutôt que par pièce : [chauffage d'appoint : lequel choisir pour votre pièce](/chauffages-d-appoint)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Arrêté du 3 août 2016 (installations électriques des bâtiments d'habitation), article 2, règles 1 et 3 — Légifrance, texte en vigueur au 4 décembre 2026",
+        "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000032975211"
+      },
+      {
+        "label": "Notice de sécurité Rowenta (Intense Comfort Aqua) : volumes et IP minimal par volume — lue le 4 décembre 2026",
+        "url": "https://dam.groupeseb.com/m/75c8544851dc383d/original/1820015628-Safety.pdf"
+      },
+      {
+        "label": "Rowenta — Intense Comfort Aqua SO9350F0, réf. 1830009459 : IP21 et usage en salle de bains — lue le 4 décembre 2026",
+        "url": "https://www.rowenta.fr/p/intense-comfort-aqua-radiateur-dappoint-pour-salle-de-bains-2-000-w/1830009459"
+      },
+      {
+        "label": "Notice Taurus TT1002 à TT2003 (dont TT1503) : consignes de salle de bain — lue le 4 décembre 2026",
+        "url": "https://taurus-home.com/cdn/shop/files/MANUAL_Taurus_TT1002_TT1502_TT2002_TT1003_TT1503_TT2003.pdf"
+      },
+      {
+        "label": "Taurus — Nepal 1500 : « safe for bathrooms », IP24 — lue le 4 décembre 2026",
+        "url": "https://taurus-home.com/en-de/products/nepal-1500"
       }
     ]
   },
@@ -440,19 +637,18 @@ export const hubs = {
     metaTitle: 'Chauffage d’appoint : lequel choisir pour votre pièce',
     description: 'Soufflant, bain d’huile, convecteur, inertie, infrarouge : six chauffages d’appoint comparés sur leurs caractéristiques officielles, avec leurs limites.',
     lead: 'Six appareils, cinq technologies. Le bon choix dépend surtout de la durée pendant laquelle vous allez chauffer.',
-    updatedAt: '2026-12-03',
+    updatedAt: '2026-12-04',
     picks: [
-      { label: 'Salle de bain, usage court', slug: 'rowenta-intense-comfort-aqua', why: 'Soufflant céramique 1 000 / 2 000 W : chaleur immédiate, léger (2 kg).' },
       { label: 'Séjour, toute la soirée', slug: 'delonghi-radia-s-easytronic', why: 'Bain d’huile 2 500 W, thermostat électronique : chaleur douce, stable et silencieuse.' },
       { label: 'Petite pièce, tous les jours', slug: 'taurus-nepal-1500', why: 'Inertie 1 500 W programmable à la semaine, détection de fenêtre ouverte.' }
     ],
     selectionNote: 'Caractéristiques relevées sur les fiches officielles le 27 novembre 2026. Fiches documentaires : appareils non testés par l’éditeur.',
     compare: [{ key: 'type', label: 'Type' }, { key: 'power', label: 'Puissance max' }, { key: 'surface', label: 'Surface annoncée' }, { key: 'thermostat', label: 'Thermostat' }],
     body: [
-      { p: 'Pour chauffer vite et peu de temps (salle de bain, bureau le matin), prenez un soufflant céramique. Pour chauffer une pièce plusieurs heures, prenez un bain d’huile ou un radiateur à inertie : plus lents, mais plus stables et silencieux. Dans tous les cas, exigez un thermostat et une coupure de sécurité.' },
+      { p: 'Pour chauffer vite et peu de temps (bureau le matin), prenez un soufflant céramique. Pour chauffer une pièce plusieurs heures, prenez un bain d’huile ou un radiateur à inertie : plus lents, mais plus stables et silencieux. Dans tous les cas, exigez un thermostat et une coupure de sécurité.' },
       { p: 'Trois questions suffisent dans la plupart des cas : **combien de temps** l’appareil va tourner, **quelle taille** fait la pièce (et est-elle bien isolée), et **qui** l’occupe (enfants, animaux, sommeil).' },
       { ul: ['Moins d’une heure : soufflant céramique.', 'Plusieurs heures : bain d’huile ou inertie.', 'Un poste fixe (bureau, canapé) : infrarouge orienté vers vous.', 'Toujours : thermostat, sécurité surchauffe, coupure antibasculement.'] },
-      { p: 'Le détail des technologies, de la salle de bain, des sécurités et de la consommation suit ci-dessous.' },
+      { p: 'Le détail des technologies, des sécurités et de la consommation suit ci-dessous.' },
       { h3: 'Quels sont les types de chauffage d’appoint ?' },
       { table: { head: ['Type', 'Comment il chauffe', 'Idéal pour', 'À savoir'], rows: [
         ['Soufflant céramique', 'Un ventilateur pousse l’air sur une résistance', 'Chauffer vite une petite pièce, peu de temps', 'Bruit de ventilation ; la chaleur retombe dès l’arrêt'],
@@ -462,7 +658,7 @@ export const hubs = {
         ['Infrarouge / rayonnant', 'Chauffe les surfaces et les personnes en face', 'Zone occupée précise (bureau, canapé)', 'Moins efficace pour réchauffer tout le volume']
       ] } },
       { h3: 'Comment choisir selon l’usage ?' },
-      { p: 'La question qui tranche : **combien de temps l’appareil va-t-il tourner ?** Pour un quart d’heure dans la salle de bain, la réactivité d’un soufflant compte plus que tout. Pour une soirée entière, un appareil qui stocke la chaleur évite les cycles marche/arrêt et le souffle d’air.' },
+      { p: 'La question qui tranche : **combien de temps l’appareil va-t-il tourner ?** Pour un quart d’heure dans un bureau, la réactivité d’un soufflant compte plus que tout. En salle de bain, c’est la notice et la place qui décident : voir la question dédiée plus bas. Pour une soirée entière, un appareil qui stocke la chaleur évite les cycles marche/arrêt et le souffle d’air.' },
       { p: 'La puissance se lit ensuite : les fabricants annoncent une surface, mais elle suppose une pièce correctement isolée. Dans une pièce ancienne, sous les toits ou très vitrée, visez plus large que la surface réelle.' },
       { h3: 'Quelles sécurités exiger ?' },
       { ul: [
@@ -474,7 +670,7 @@ export const hubs = {
       ] },
       { callout: 'Les chauffages d’appoint à combustion (pétrole, gaz) ne sont pas traités ici. Ils dégagent des gaz dans la pièce et imposent une aération et des précautions propres.', title: 'Électrique uniquement' },
       { h3: 'Peut-on l’utiliser dans une salle de bain ?' },
-      { p: 'Dans une salle de bain, la prise doit se trouver loin de la baignoire et de la douche, et l’appareil doit être prévu pour un local humide (indice de protection contre les projections d’eau, indiqué « IPX4 » ou plus, et mention explicite dans la notice). En cas de doute sur l’installation, faites vérifier par un électricien.' },
+      { p: 'Seulement hors des volumes d’eau, avec une prise hors d’atteinte et une notice qui l’autorise. L’indice IP ne suffit pas : un appareil peut être IP24 et interdit près de la baignoire par sa notice. [Le guide salle de bain](/guides/chauffage-d-appoint-salle-de-bain) détaille les volumes, les IP exigés et ce que disent les notices.' },
       { h3: 'Lequel consomme le moins ?' },
       { p: 'Tous les chauffages électriques transforment l’électricité en chaleur avec le même rendement : un appareil de 1 000 W qui tourne une heure consomme 1 kWh, quel que soit son type. Ce qui change la facture, c’est **la durée de fonctionnement** et la qualité de la régulation. Le calcul détaillé est dans [combien consomme un chauffage d’appoint](/guides/consommation-chauffage-d-appoint).' }
     ],

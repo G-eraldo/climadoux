@@ -47,12 +47,14 @@ for (const path of Object.keys(pageUpdatedAt)) {
 const datesFile = new URL('../shared/data/content-dates.json', import.meta.url)
 const saved = existsSync(datesFile) ? JSON.parse(readFileSync(datesFile, 'utf8')) : {}
 const stale = []
+// Jour courant à Paris : une seconde retouche le jour même garde la même date (pas de date future inventée).
+const today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Paris' })
 for (const [path, { date, hash }] of Object.entries(tracked)) {
   const before = saved[path]
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date || '')) { errors.push(`${path} : date de mise à jour invalide (${date})`); continue }
   if (!before) { stale.push(path); continue }
   if (before.hash === hash && before.date === date) continue
-  if (before.hash !== hash && date <= before.date) errors.push(`${path} : contenu modifié mais date inchangée (${date}) : passez-la au jour de mise en ligne`)
+  if (before.hash !== hash && (date < before.date || (date === before.date && date < today))) errors.push(`${path} : contenu modifié mais date inchangée (${date}) : passez-la au jour de mise en ligne`)
   else stale.push(path)
 }
 if (process.argv.includes('--write')) {
