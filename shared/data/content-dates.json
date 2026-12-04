@@ -1,7 +1,11 @@
 {
   "/guides/chauffage-d-appoint-chambre": {
     "date": "2026-12-04",
-    "hash": "a352854c258efcc2"
+    "hash": "ef0089b30727f895"
+  },
+  "/guides/chauffage-d-appoint-salle-de-bain": {
+    "date": "2026-12-04",
+    "hash": "2966d34a8bb71823"
   },
   "/guides/consommation-chauffage-d-appoint": {
     "date": "2026-12-04",
