@@ -81,15 +81,8 @@ async function ownChunk(path) {
 }
 
 let failures = 0
-const known = []
-async function check(label, fn, { knownDefect } = {}) {
-  try {
-    await fn()
-    console.log(`OK — ${label}`)
-    if (knownDefect) console.log(`   (défaut connu corrigé : retirer knownDefect de ce cas)`)
-  } catch (e) {
-    if (knownDefect) { known.push(label); console.log(`DÉFAUT CONNU — ${label} : ${e.message}\n   ${knownDefect}`) } else { failures++; console.error(`ÉCHEC — ${label} : ${e.message}`) }
-  }
+async function check(label, fn) {
+  try { await fn(); console.log(`OK — ${label}`) } catch (e) { failures++; console.error(`ÉCHEC — ${label} : ${e.message}`) }
 }
 
 try {
@@ -164,8 +157,9 @@ try {
     await s.page.locator(`main a[href="${R}"]`).first().click(); await settle(s.page)
     const st = await state(s.page)
     assert.deepEqual(paths(s.docs), ['/', R]); assert.equal(st.path, R); assert.match(st.robots, /^index/)
+    assert.deepEqual(JSON.parse(st.memo), [R], 'marqueur sur la rubrique, pas sur l’accueil')
     await s.context.close()
-  }, { knownDefect: 'Sur 7948098, l’échec du préchargement du code de la rubrique sur l’accueil relance l’accueil. Corrigé par 70fef59 (branche nexus/fix-erreur-noindex), non fusionné.' })
+  })
 
   await check('8. Paramètres et ancre : la reprise ne recharge que le chemin', async () => {
     const s = await open(); await fail(s, [cat], 'persistante')
@@ -223,6 +217,5 @@ try {
   child.kill()
 }
 
-if (known.length) console.log(`${known.length} défaut(s) connu(s), signalé(s) sans faire échouer le contrôle.`)
 if (failures) { console.error(`${failures} contrôle(s) en échec.`); process.exit(1) }
 console.log('Reprise après échec de chargement JS : contrôles OK.')
