@@ -9,7 +9,7 @@ const uid = `pa-${props.kind}-${useId()}`.replace(/[^a-zA-Z0-9-]/g, '')
 </script>
 
 <template>
-  <svg viewBox="0 0 400 300" role="img" :aria-label="`Illustration générique : ${kind}`" class="block h-full w-full">
+  <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false" class="block h-full w-full">
     <defs>
       <radialGradient :id="`${uid}-bg`" cx="50%" cy="30%" r="80%">
         <stop offset="0" stop-color="#ffffff" />

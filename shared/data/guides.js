@@ -18,7 +18,7 @@ export const guides = [
     "description": "Chauffage d'appoint pour une chambre : le bruit au coucher, la régulation et les sécurités, avec la puissance vraiment utile. Six appareils documentés.",
     "answer": "Pour une chambre, l'ordre des critères n'est pas celui d'un séjour : le bruit passe avant la puissance, puis la régulation (un thermostat électronique tient la température au lieu de chauffer par à-coups), puis les sécurités. Un soufflant de 2 000 W chauffe vite une pièce de 12 m², mais s'entend ; un bain d'huile ou un panneau rayonnant est silencieux et lent.",
     "publishedAt": "2026-11-28",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-04",
     "products": [
       "taurus-nepal-1500",
       "delonghi-radia-s-easytronic",
@@ -252,7 +252,7 @@ export const guides = [
         ]
       },
       {
-        "p": "*Le Climat Idéal n'a pas testé ces appareils. Aucune mesure de bruit, de consommation ou de température n'a été réalisée pour ce guide ; les chiffres cités sont ceux des fabricants, datés à la source.*"
+        "p": "*Le Climat Idéal n'a pas testé ces appareils ; le détail de la méthode de sélection et des sources est sur [la page Méthode](/methode). Aucune mesure de bruit, de consommation ou de température n'a été réalisée pour ce guide ; les chiffres cités sont ceux des fabricants, datés à la source.*"
       },
       {
         "p": "Pour le choix par famille d'appareil plutôt que par pièce : [quel chauffage d'appoint électrique choisir](/chauffages-d-appoint)."
@@ -265,7 +265,7 @@ export const guides = [
     kicker: 'Budget', short: 'Consommation',
     title: 'Combien consomme un chauffage d’appoint ?',
     description: 'La formule simple pour estimer la consommation d’un chauffage d’appoint électrique, et les leviers qui la font vraiment baisser.',
-    publishedAt: '2026-11-27', updatedAt: '2026-11-27',
+    publishedAt: '2026-11-27', updatedAt: '2026-12-04',
     answer: 'Consommation (kWh) = puissance (kW) × heures de chauffe effective. Un appareil de 2 000 W qui chauffe une heure à pleine puissance consomme 2 kWh. Multipliez par le prix du kWh indiqué sur votre facture pour obtenir le coût.',
     products: ['taurus-nepal-1500', 'rowenta-mini-excel-eco-safe'],
     body: [
@@ -285,7 +285,8 @@ export const guides = [
         '**Fermer la porte** de la pièce chauffée.',
         '**Choisir le bon type** : un soufflant laissé allumé toute la soirée chauffe moins confortablement qu’un appareil à inertie pour la même énergie.'
       ] },
-      { callout: 'Aucun chauffage électrique ne produit plus de chaleur que l’électricité qu’il consomme. Les « économies » annoncées par les fabricants viennent de la régulation (thermostat, détection d’absence, programmation), pas d’un meilleur rendement.', title: 'Méfiance avec les « jusqu’à 50 % d’économie »' }
+      { callout: 'Aucun chauffage électrique ne produit plus de chaleur que l’électricité qu’il consomme. Les « économies » annoncées par les fabricants viennent de la régulation (thermostat, détection d’absence, programmation), pas d’un meilleur rendement.', title: 'Méfiance avec les « jusqu’à 50 % d’économie »' },
+      { p: 'Pour appliquer ces repères à une chambre : [chauffer une chambre sans surconsommer](/guides/chauffage-d-appoint-chambre).' }
     ]
   },
 
@@ -295,7 +296,7 @@ export const guides = [
     kicker: 'Guide d’achat', short: 'Quel humidificateur ?',
     title: 'Quel humidificateur d’air choisir ?',
     description: 'Ultrasons, évaporation ou vapeur : les vraies différences, le débit à viser selon la pièce et les points d’entretien à anticiper.',
-    publishedAt: '2026-11-27', updatedAt: '2026-11-27',
+    publishedAt: '2026-11-27', updatedAt: '2026-12-04',
     answer: 'Pour une chambre, un humidificateur à ultrasons avec capteur d’humidité est simple et silencieux, à condition d’utiliser une eau peu calcaire. Si votre eau est dure, préférez l’évaporation (pas de poussière blanche). La vapeur chaude est la plus hygiénique mais consomme nettement plus.',
     products: ['levoit-dual-200s', 'philips-humidificateur-2000-hu2510', 'boneco-s250'],
     sources: [SRC.epaHumid, SRC.epaMold],
@@ -317,7 +318,8 @@ export const guides = [
       ] },
       { h2: 'Quel entretien prévoir ?' },
       { p: 'L’eau stagnante favorise le développement de micro-organismes. L’EPA conseille de vider, sécher et remplir le réservoir chaque jour, et de nettoyer l’appareil tous les trois jours. Un réservoir à large ouverture se nettoie beaucoup plus facilement. Voir [entretenir un humidificateur](/guides/entretenir-humidificateur).' },
-      { callout: 'Ne mettez jamais d’huiles essentielles dans le réservoir sauf si la notice le prévoit explicitement (certains modèles ont un tampon dédié). Pour un nourrisson ou une personne asthmatique, demandez conseil à un professionnel de santé.', title: 'Prudence' }
+      { callout: 'Ne mettez jamais d’huiles essentielles dans le réservoir sauf si la notice le prévoit explicitement (certains modèles ont un tampon dédié). Pour un nourrisson ou une personne asthmatique, demandez conseil à un professionnel de santé.', title: 'Prudence' },
+      { p: 'Les valeurs de cette page viennent des fiches constructeur, datées sur chaque fiche produit. Aucun appareil n’a été testé : la façon dont une fiche est construite, et ce qu’elle ne prouve pas, est décrite dans [notre méthode](/methode).' }
     ]
   },
   {
@@ -325,7 +327,7 @@ export const guides = [
     kicker: 'Comprendre', short: 'Taux d’humidité idéal',
     title: 'Quel taux d’humidité dans une maison ?',
     description: 'Le taux d’humidité à viser en intérieur, comment le mesurer et que faire quand l’air est trop sec ou trop humide.',
-    publishedAt: '2026-11-27', updatedAt: '2026-11-27',
+    publishedAt: '2026-11-27', updatedAt: '2026-12-04',
     answer: 'Visez entre 30 et 50 % d’humidité relative, et restez sous 60 % : au-delà, moisissures et acariens se développent plus facilement (recommandation de l’EPA). Mesurez avec un hygromètre avant d’acheter un humidificateur ou un déshumidificateur.',
     products: ['levoit-dual-200s', 'stadler-form-oskar'],
     sources: [SRC.epaMold, SRC.aeration],
@@ -339,6 +341,7 @@ export const guides = [
       ] } },
       { h2: 'Comment mesurer l’humidité ?' },
       { p: 'Un hygromètre se place à hauteur d’homme, loin d’une fenêtre, d’un radiateur ou de la salle de bain. Relevez-le à différents moments : l’humidité varie avec la cuisine, les douches, le séchage du linge et le chauffage.' },
+      { p: 'Si la mesure confirme un air trop sec, le choix de l’appareil est détaillé dans [quel humidificateur choisir](/guides/quel-humidificateur-choisir).' },
       { h2: 'Pourquoi l’air est-il si sec en hiver ?' },
       { p: 'L’air froid extérieur contient peu d’eau. Une fois réchauffé à l’intérieur, son humidité relative chute. C’est pourquoi l’air paraît souvent plus sec quand le chauffage tourne fort.' },
       { h2: 'Faut-il aérer même en hiver ?' },
@@ -350,7 +353,7 @@ export const guides = [
     kicker: 'Entretien', short: 'Entretien',
     title: 'Entretenir un humidificateur : le bon rythme',
     description: 'Vider, rincer, détartrer : les gestes simples pour qu’un humidificateur reste hygiénique, et l’eau à utiliser.',
-    publishedAt: '2026-11-27', updatedAt: '2026-11-27',
+    publishedAt: '2026-11-27', updatedAt: '2026-12-04',
     answer: 'Chaque jour : videz, séchez et remplissez le réservoir. Tous les trois jours : nettoyez-le selon la notice. Utilisez une eau peu minéralisée pour limiter tartre et poussière blanche.',
     products: ['philips-humidificateur-2000-hu2510', 'boneco-s250'],
     sources: [SRC.epaHumid],
@@ -362,6 +365,7 @@ export const guides = [
         '**Selon la notice** : remplacer mèche, filtre ou cartouche. Un filtre encrassé humidifie moins et peut devenir un nid à bactéries.',
         '**En fin de saison** : nettoyer, sécher complètement et ranger à vide.'
       ] },
+      { p: 'Pour réduire ces gestes dès l’achat, le guide d’achat explique comment choisir [un modèle facile à entretenir](/guides/quel-humidificateur-choisir).' },
       { h2: 'Quelle eau utiliser ?' },
       { p: 'L’EPA recommande une eau à faible teneur en minéraux (par exemple distillée) pour limiter l’entartrage et, sur les modèles à ultrasons, la poussière blanche. Les modèles à évaporation et à vapeur sont moins concernés par la poussière blanche, mais s’entartrent aussi.' },
       { callout: 'Les produits d’entretien et de détartrage doivent être ceux autorisés par la notice : certains matériaux ou membranes ne supportent pas tous les produits.', title: 'Suivez la notice' }
@@ -375,7 +379,7 @@ export const guides = [
     title: 'Quel purificateur d’air choisir ? La règle du CADR',
     metaTitle: 'Quel purificateur d’air choisir ? La règle du CADR',
     description: 'Oubliez la surface annoncée : le CADR dit ce qu’un purificateur filtre vraiment. Comment dimensionner, quel filtre, quel bruit.',
-    publishedAt: '2026-11-27', updatedAt: '2026-11-27',
+    publishedAt: '2026-11-27', updatedAt: '2026-12-04',
     answer: 'Choisissez d’après le CADR (débit d’air purifié, en m³/h), pas d’après la surface marketing. Repère : CADR ≥ surface × hauteur sous plafond × 5. Pour une chambre de 15 m² sous 2,5 m, visez environ 190 m³/h. Prenez un filtre HEPA, et du charbon actif si les odeurs vous gênent.',
     products: ['levoit-core-300s', 'philips-purificateur-900-ac0950', 'xiaomi-smart-air-purifier-4-lite', 'winix-zero'],
     sources: [SRC.epaCleaners, SRC.aham, SRC.aeration],
@@ -399,7 +403,8 @@ export const guides = [
       ] },
       { h2: 'Combien coûte-t-il à l’usage ?' },
       { p: 'Un purificateur est utile s’il tourne longtemps. Regardez le niveau sonore au ralenti (moins de 25 dB pour une chambre), et le prix et la durée de vie du filtre de rechange : c’est le vrai coût sur plusieurs années.' },
-      { callout: 'Un purificateur ne remplace ni l’aération quotidienne ni la ventilation du logement. L’EPA indique que les bénéfices sur la santé mesurés dans les études existent mais restent généralement modestes.', title: 'À garder en tête' }
+      { callout: 'Un purificateur ne remplace ni l’aération quotidienne ni la ventilation du logement. L’EPA indique que les bénéfices sur la santé mesurés dans les études existent mais restent généralement modestes.', title: 'À garder en tête' },
+      { p: 'Avant d’acheter, vérifiez aussi ce que l’aération suffit à faire : [purificateur ou aération](/guides/purificateur-ou-aeration).' }
     ]
   },
   {

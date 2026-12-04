@@ -1,5 +1,20 @@
+<script setup>
+import { categories } from '#shared/data/site.js'
+import { products } from '#shared/data/products.js'
+// Dates lues sur les fiches : le tableau suit les revérifications sans retouche manuelle.
+// UTC : checkedAt est une date civile, elle doit rester la même quel que soit le fuseau.
+const fmt = d => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
+const checks = categories.map(c => {
+  const list = products.filter(p => p.category === c.key)
+  const counts = {}
+  for (const p of list) counts[p.checkedAt] = (counts[p.checkedAt] || 0) + 1
+  const main = Object.keys(counts).sort((a, b) => counts[b] - counts[a])[0]
+  const others = list.filter(p => p.checkedAt !== main).map(p => `${p.name} (${fmt(p.checkedAt)})`)
+  return { label: c.label, count: list.length, date: fmt(main) + (others.length ? `, sauf ${others.join(', ')}` : '') }
+})
+</script>
 <template>
-  <SimplePage title="Notre méthode : la pièce d&#x27;abord, l&#x27;appareil ensuite" meta-title="Notre méthode : la pièce d&#x27;abord" updated-at="2026-11-29" path="/methode" description="Comment Le Climat Idéal choisit et documente un chauffage d&#x27;appoint, un humidificateur ou un purificateur : pièce mesurée, chiffres datés, limites écrites.">
+  <SimplePage title="Notre méthode : la pièce d&#x27;abord, l&#x27;appareil ensuite" meta-title="Notre méthode : la pièce d&#x27;abord" updated-at="2026-12-04" path="/methode" description="Comment Le Climat Idéal choisit et documente un chauffage d&#x27;appoint, un humidificateur ou un purificateur : pièce mesurée, chiffres datés, limites écrites.">
     <p>Un appareil de confort ne se choisit pas comme un téléphone : il est installé dans une pièce précise, pour un problème précis, et il y reste des années. Le Climat Idéal part donc de la pièce — volume, humidité, bruit de fond, occupants — avant de regarder ce que les fabricants proposent.</p>
     <p><strong>Transparence :</strong> ce site est financé par des liens partenaires Amazon. En tant que Partenaire Amazon, Le Climat Idéal réalise un bénéfice sur les achats remplissant les conditions requises. Les pages qui contiennent un lien marchand le signalent avant le premier bouton. Le détail du financement est sur la page <NuxtLink to="/affiliation">Affiliation</NuxtLink>.</p>
     <h2>1. Décrire la pièce avant de comparer</h2>
@@ -18,6 +33,14 @@
     <p>Pas de test que personne n'a réalisé, pas de note chiffrée sans protocole, pas de prix figé — il change trop souvent pour être affiché honnêtement. Pas de conseil médical non plus : pour l'asthme, une allergie ou un nourrisson, un professionnel de santé prime sur une fiche produit.</p>
     <h2>7. Corrections et mise à jour</h2>
     <p>Une référence commerciale change, un filtre disparaît du catalogue, une valeur constructeur est corrigée. Chaque correction est datée sur la page concernée et signalée par le même canal que le reste : la <NuxtLink to="/contact">page Contact</NuxtLink>. Un modèle retiré de la vente est signalé comme tel plutôt que laissé en ligne comme s'il était disponible.</p>
-    <p><em>Méthode applicable aux trois rubriques du site : chauffages d'appoint, humidificateurs, purificateurs d'air. Dernière révision : 29 novembre 2026.</em></p>
+    <h2>Dernières vérifications</h2>
+    <div class="-mx-5 overflow-x-auto px-5 sm:mx-0 sm:px-0">
+      <table class="w-full min-w-[30rem] border-separate border-spacing-0 overflow-hidden rounded-2xl bg-surface text-left text-[0.92rem] shadow-card">
+        <thead><tr><th v-for="h in ['Rubrique', 'Fiches', 'Dernière vérification']" :key="h" scope="col" class="border-b border-line bg-ink/[0.03] px-4 py-3 font-semibold">{{ h }}</th></tr></thead>
+        <tbody><tr v-for="c in checks" :key="c.label" class="[&:last-child>td]:border-0"><td class="border-b border-line px-4 py-3 font-medium">{{ c.label }}</td><td class="border-b border-line px-4 py-3">{{ c.count }}</td><td class="border-b border-line px-4 py-3">{{ c.date }}</td></tr></tbody>
+      </table>
+    </div>
+    <p>Ces dates sont celles de la vérification des caractéristiques sur la page du fabricant ou du marchand. Elles ne valent pas mesure : aucun appareil n'a été testé.</p>
+    <p><em>Méthode applicable aux trois rubriques du site : chauffages d'appoint, humidificateurs, purificateurs d'air. Dernière révision : 4 décembre 2026.</em></p>
   </SimplePage>
 </template>
