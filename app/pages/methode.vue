@@ -14,7 +14,7 @@ const checks = categories.map(c => {
 })
 </script>
 <template>
-  <SimplePage title="Notre méthode : la pièce d&#x27;abord, l&#x27;appareil ensuite" meta-title="Notre méthode : la pièce d&#x27;abord" updated-at="2026-12-03" path="/methode" description="Comment Le Climat Idéal choisit et documente un chauffage d&#x27;appoint, un humidificateur ou un purificateur : pièce mesurée, chiffres datés, limites écrites.">
+  <SimplePage title="Notre méthode : la pièce d&#x27;abord, l&#x27;appareil ensuite" meta-title="Notre méthode : la pièce d&#x27;abord" updated-at="2026-12-04" path="/methode" description="Comment Le Climat Idéal choisit et documente un chauffage d&#x27;appoint, un humidificateur ou un purificateur : pièce mesurée, chiffres datés, limites écrites.">
     <p>Un appareil de confort ne se choisit pas comme un téléphone : il est installé dans une pièce précise, pour un problème précis, et il y reste des années. Le Climat Idéal part donc de la pièce — volume, humidité, bruit de fond, occupants — avant de regarder ce que les fabricants proposent.</p>
     <p><strong>Transparence :</strong> ce site est financé par des liens partenaires Amazon. En tant que Partenaire Amazon, Le Climat Idéal réalise un bénéfice sur les achats remplissant les conditions requises. Les pages qui contiennent un lien marchand le signalent avant le premier bouton. Le détail du financement est sur la page <NuxtLink to="/affiliation">Affiliation</NuxtLink>.</p>
     <h2>1. Décrire la pièce avant de comparer</h2>
@@ -41,6 +41,6 @@ const checks = categories.map(c => {
       </table>
     </div>
     <p>Ces dates sont celles de la vérification des caractéristiques sur la page du fabricant ou du marchand. Elles ne valent pas mesure : aucun appareil n'a été testé.</p>
-    <p><em>Méthode applicable aux trois rubriques du site : chauffages d'appoint, humidificateurs, purificateurs d'air. Dernière révision : 3 décembre 2026.</em></p>
+    <p><em>Méthode applicable aux trois rubriques du site : chauffages d'appoint, humidificateurs, purificateurs d'air. Dernière révision : 4 décembre 2026.</em></p>
   </SimplePage>
 </template>
