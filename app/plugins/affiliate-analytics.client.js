@@ -25,9 +25,11 @@ function locationOf(link) {
 const SAFE_PATH = /^\/(?:[a-z0-9-]{1,80}(?:\/[a-z0-9-]{1,80}){0,2})?$/
 const GENERIC_PATH = '/404'
 let pageError = null
-const currentPath = () => (!pageError?.value && SAFE_PATH.test(location.pathname)) ? location.pathname : null
+// Barre oblique finale retirée (/guides/ sert la même page que /guides, dont l’URL canonique est sans slash).
+const safePath = p => { const n = p.length > 1 && p.endsWith('/') ? p.slice(0, -1) : p; return SAFE_PATH.test(n) ? n : null }
+const currentPath = () => pageError?.value ? null : safePath(location.pathname)
 // Ni paramètres ni ancre ; référent externe réduit à son origine, interne à un chemin éditorial.
-const cleanUrl = url => { try { const u = new URL(url); return u.origin === location.origin ? u.origin + (SAFE_PATH.test(u.pathname) ? u.pathname : GENERIC_PATH) : u.origin } catch { return '' } }
+const cleanUrl = url => { try { const u = new URL(url); return u.origin === location.origin ? u.origin + (safePath(u.pathname) ?? GENERIC_PATH) : u.origin } catch { return '' } }
 
 // Page vue en cours (déjà nettoyée) : reprise par affiliate_click et comme référent de la navigation suivante.
 let currentLocation = ''

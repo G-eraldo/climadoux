@@ -288,7 +288,7 @@ try {
     await ctx.close()
   }
 
-  // 14. Chemins non éditoriaux : jamais transmis, ni comme page, ni comme référent, ni comme titre.
+  // 14. Chemins non éditoriaux : jamais transmis, ni comme page, ni comme référent, ni comme titre ; slash final normalisé.
   s = await newPage(browser, on.base)
   await s.page.goto(on.base + '/', { waitUntil: 'networkidle' })
   await s.page.getByRole('button', { name: 'Accepter' }).click()
@@ -306,7 +306,28 @@ try {
   await s.page.waitForFunction(n => dataLayer.filter(a => a[1] === 'page_view').length > n, n14)
   const after14 = (await s.page.evaluate(() => dataLayer.filter(a => a[1] === 'page_view').map(a => a[2]))).at(-1)
   assert.equal(after14.page_referrer, on.base + '/404', 'référent interne généralisé')
-  console.log('Chemins non éditoriaux (e-mail, téléphone, 404) : page, titre et référent généralisés — OK')
+  // Barre oblique finale (/rubrique/ et /rubrique/fiche/ servent la vraie page) : chemin normalisé, pas /404.
+  for (const path of [product, '/' + product.split('/')[1]]) {
+    const resp = await s.page.goto(on.base + path + '/', { waitUntil: 'networkidle' })
+    assert.equal(resp.status(), 200, `${path}/ : page servie`)
+    const pv = (await s.page.evaluate(() => dataLayer.filter(a => a[1] === 'page_view').map(a => a[2]))).at(-1)
+    assert.equal(pv.page_location, on.base + path, `${path}/ : page_location sans slash final`)
+    assert.notEqual(pv.page_title, 'Page introuvable', `${path}/ : vrai titre`)
+  }
+  await s.page.goto(on.base + product + '/', { waitUntil: 'networkidle' })
+  const before14 = (await events(s.page)).length
+  await s.page.locator('a[rel~="sponsored"]').first().click()
+  const click14 = (await events(s.page)).slice(before14)
+  assert.equal(click14.length, 1, 'clic depuis /fiche/ : un événement')
+  assert.equal(click14[0].page_path, product, 'clic depuis /fiche/ : page_path sans slash final')
+  assert.equal(click14[0].page_location, on.base + product, 'clic depuis /fiche/ : page_location sans slash final')
+  assert.equal(click14[0].product_slug, product.split('/').pop(), 'clic depuis /fiche/ : fiche détectée')
+  const n14b = await s.page.evaluate(() => dataLayer.filter(a => a[1] === 'page_view').length)
+  await s.page.locator('main a[href^="/"]:not([rel~="sponsored"])').first().click()
+  await s.page.waitForFunction(n => dataLayer.filter(a => a[1] === 'page_view').length > n, n14b)
+  const after14b = (await s.page.evaluate(() => dataLayer.filter(a => a[1] === 'page_view').map(a => a[2]))).at(-1)
+  assert.equal(after14b.page_referrer, on.base + product, 'référent interne depuis /fiche/ : sans slash final')
+  console.log('Chemins non éditoriaux (e-mail, téléphone, 404) généralisés ; slash final normalisé, pas /404 — OK')
   await s.context.close()
 
   // 15. Retrait par removeItem dans un autre onglet (valeur null) : gtag.js et cookies déchargés ici aussi.
