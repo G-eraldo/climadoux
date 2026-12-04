@@ -46,7 +46,7 @@ Ce qui part sur `affiliate_click` (ni URL Amazon ni tag partenaire) :
 - `link_location` : emplacement du lien sur la page ;
 - `page_path` : chemin d’une route connue rendue sans erreur, barre oblique finale retirée, sinon `/404` ;
 - `page_location` : origine du site + ce chemin, sans paramètres ni ancre ;
-- `page_referrer` : page précédente du site (même règle) ou origine seule pour un référent externe ;
+- `page_referrer` : après une navigation interne, la page précédente déjà nettoyée (même règle que `page_path`) ; au premier chargement, origine seule pour un référent externe. Pour un référent initial de même origine (`document.referrer`), paramètres et ancre sont retirés, le slash final est normalisé et un chemin qui n’a pas la forme d’une route passe en `/404`, mais **rien ne vérifie que la route existe** : un chemin bien formé mais inconnu est transmis tel quel ;
 - `product_slug` : sur une fiche produit seulement ;
 - `transport_type: beacon`.
 
@@ -61,7 +61,7 @@ Recette automatique : `pnpm check:tracking` (Playwright, 15 contrôles, exécut�
 - 8 : clic après navigation interne, avec `page_location` et `page_referrer` de la page courante ;
 - 9 : refus avec écriture refusée et accord préexistant, sans retour de l’accord ;
 - 10–12 : accord sans date, à date invalide ou future, ou de plus de 6 mois refusé, y compris dans un onglet ouvert ;
-- 14 : chemins hors routes connues remplacés par `/404`, barre oblique finale normalisée (`/rubrique/` reste `/rubrique`).
+- 14 : page courante au chemin mal formé ou en erreur (slug inconnu) : `page_location`, titre et référent de la navigation interne suivante en `/404` ; barre oblique finale normalisée (`/rubrique/` reste `/rubrique`). Le référent initial de même origine n’est pas couvert (voir `page_referrer`).
 
 Cas non standard, non couvert : si le navigateur refuse à la fois l’écriture du refus et la suppression de l’ancien accord, cet accord reste et GA4 revient au rechargement.
 
