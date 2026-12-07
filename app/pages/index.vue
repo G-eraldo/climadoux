@@ -1,9 +1,10 @@
 <script setup>
 import { site, categories } from '#shared/data/site.js'
-import { guides } from '#shared/data/guides.js'
+import { guides, guideBySlug } from '#shared/data/guides.js'
 import { productsByCategory } from '#shared/data/products.js'
 
-const featuredGuides = guides.filter(g => g.featured).slice(0, 4)
+// 5e carte : guide salle de bain, lié depuis l'accueil (lot ChatSEO du 07/12/2026).
+const featuredGuides = [...guides.filter(g => g.featured).slice(0, 4), guideBySlug('chauffage-d-appoint-salle-de-bain')].filter(Boolean)
 const counts = Object.fromEntries(categories.map(c => [c.key, productsByCategory(c.key).length]))
 
 usePageSeo({
