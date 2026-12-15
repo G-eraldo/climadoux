@@ -577,7 +577,7 @@ export const guides = [
     description: 'Buée sur les vitres le matin, humidité dans la maison : d’où vient la condensation, quand s’inquiéter et les gestes qui la font baisser.',
     publishedAt: '2026-12-15', updatedAt: '2026-12-15',
     answer: 'La condensation apparaît quand l’air humide de la pièce touche une surface plus froide que son point de rosée, souvent la vitre. Elle signale un air trop humide pour la température du vitrage. Aérez chaque jour, évacuez l’humidité à la source (douche, cuisine, linge) et visez moins de 50 % d’humidité en hiver.',
-    products: ['levoit-dual-200s', 'stadler-form-oskar'],
+    products: [],
     sources: [SRC.epaMold, SRC.aeration],
     body: [
       { h2: 'Pourquoi les vitres se couvrent-elles de buée ?' },
@@ -589,7 +589,7 @@ export const guides = [
         ['60 %', 'environ 12 °C', 'Buée fréquente, aussi sur les angles et murs froids'],
         ['70 %', 'environ 14 °C', 'Condensation abondante, risque de moisissures']
       ] } },
-      { p: 'Valeurs calculées avec la formule de Magnus, arrondies au degré. Un simple vitrage par temps froid descend facilement sous 10 °C ; un double vitrage récent reste nettement plus chaud côté intérieur.' },
+      { p: 'Valeurs calculées avec la formule de Magnus, arrondies au degré. La surface intérieure d’un simple vitrage peut descendre nettement plus bas que celle d’un double vitrage récent.' },
       { h2: 'Est-ce grave ?' },
       { p: 'Un peu de buée le matin sur une chambre fermée toute la nuit, qui disparaît en aérant, n’est pas un problème en soi. Elle devient un signal d’alerte quand elle **ruisselle tous les jours**, mouille les joints ou les appuis de fenêtre, ou s’accompagne de taches noires. L’EPA rappelle que les moisissures se développent sur les surfaces qui restent humides, et recommande de garder l’humidité intérieure sous 60 %, idéalement entre 30 et 50 %.' },
       { h2: 'D’où vient l’humidité ?' },
