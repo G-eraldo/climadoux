@@ -619,8 +619,8 @@ export const guides = [
     description: 'Compresseur ou dessiccation, capacité réelle en litres par jour, température de la pièce, consommation : les critères qui comptent pour choisir un déshumidificateur.',
     publishedAt: '2026-12-15', updatedAt: '2026-12-15',
     answer: 'Choisissez d’abord selon la température de la pièce. Chauffée, un compresseur est le plus sobre. Froide (cellier, garage, véranda), un modèle à dessiccation garde son efficacité. Comparez ensuite l’extraction publiée à température et humidité égales, pas la capacité affichée dans le nom.',
-    products: ['meaco-arete-two-12l', 'meaco-dd8l-zambezi', 'meaco-dd8l-junior'],
-    sources: [SRC.epaMold, { label: 'Meaco — spécifications des modèles DD8L Zambezi, DD8L Junior et Arete Two 12L', url: 'https://www.meaco.com/products/arete-two-12l' }],
+    products: ['meaco-arete-two-10l', 'meaco-arete-two-20l', 'meaco-dd8l-zambezi', 'meaco-dd8l'],
+    sources: [SRC.epaMold, { label: 'Meaco — spécifications des modèles DD8L, DD8L Zambezi, Arete Two 10L et 20L', url: 'https://www.meaco.com/products/meaco-dd8l-dehumidifier' }],
     body: [
       { p: 'En tant que Partenaire Amazon, Le Climat Idéal réalise un bénéfice sur les achats remplissant les conditions requises. Cela ne change pas le prix payé.' },
       { h2: 'Avez-vous vraiment besoin d’un déshumidificateur ?' },
@@ -633,18 +633,19 @@ export const guides = [
         ['Air rejeté', 'Proche de la température de la pièce', 'Un peu plus chaud'],
         ['Poids', 'Plus lourd', 'Plus léger']
       ] } },
-      { p: 'Dans notre sélection, l’[Arete Two 12L](/deshumidificateurs/meaco-arete-two-12l) à compresseur annonce 155 W et fonctionne de 5 à 35 °C. Le [DD8L Zambezi](/deshumidificateurs/meaco-dd8l-zambezi) à dessiccation annonce 351 W, mais fonctionne dès 1 °C.' },
+      { p: 'Dans notre sélection, l’[Arete Two 10L](/deshumidificateurs/meaco-arete-two-10l) à compresseur annonce 152 W et fonctionne de 5 à 35 °C. Le [DD8L Zambezi](/deshumidificateurs/meaco-dd8l-zambezi) à dessiccation annonce 351 W, mais fonctionne dès 1 °C.' },
       { h2: 'Lire la capacité en litres par jour' },
       { p: 'Le chiffre du nom (« 12 L », « 20 L ») est une capacité commerciale, souvent mesurée dans un air chaud et très humide. Dans un logement, l’appareil en retire moins. Les seuls chiffres comparables sont ceux mesurés **dans les mêmes conditions** de température et d’humidité.' },
       { table: { head: ['Modèle', 'Technologie', 'Extraction publiée', 'Conditions de mesure'], rows: [
-        ['[Meaco Arete Two 12L](/deshumidificateurs/meaco-arete-two-12l)', 'Compresseur', '7,5 L/jour', '27 °C, 60 % HR'],
+        ['[Meaco Arete Two 10L](/deshumidificateurs/meaco-arete-two-10l)', 'Compresseur', '6 L/jour', '27 °C, 60 % HR'],
+        ['[Meaco Arete Two 20L](/deshumidificateurs/meaco-arete-two-20l)', 'Compresseur', '12 L/jour', '27 °C, 60 % HR'],
         ['[Meaco DD8L Zambezi](/deshumidificateurs/meaco-dd8l-zambezi)', 'Dessiccation', '8,3 L/jour', '20 °C, 60 % HR'],
-        ['[Meaco DD8L Junior](/deshumidificateurs/meaco-dd8l-junior)', 'Dessiccation', '7,5 L/jour', '20 °C, 60 % HR']
+        ['[Meaco DD8L](/deshumidificateurs/meaco-dd8l)', 'Dessiccation', '7,5 L/jour', '20 °C, 60 % HR']
       ] } },
-      { p: 'À noter : le compresseur est mesuré à 27 °C, plus chaud que les deux autres. À 20 °C, son extraction serait plus basse, alors que celle de la dessiccation varie peu avec la température.' },
+      { p: 'À noter : les compresseurs sont mesurés à 27 °C, plus chaud que les modèles à dessiccation. À 20 °C, son extraction serait plus basse, alors que celle de la dessiccation varie peu avec la température.' },
       { h2: 'Les autres critères' },
       { ul: [
-        '**Hygrostat** : indispensable pour que l’appareil s’arrête au taux voulu. Les trois modèles se règlent à partir de 40 %.',
+        '**Hygrostat** : indispensable pour que l’appareil s’arrête au taux voulu. Les quatre modèles se règlent à partir de 40 %.',
         '**Évacuation continue** : un tuyau vers un siphon évite de vider le réservoir plusieurs fois par jour dans une pièce très humide.',
         '**Mode linge** : utile si vous faites sécher le linge à l’intérieur, une des grandes sources d’humidité d’un logement.',
         '**Bruit** : pour une chambre, regardez le niveau annoncé au ralenti et préférez un mode nuit.'
@@ -769,15 +770,16 @@ export const hubs = {
   deshumidificateur: {
     h1: 'Déshumidificateurs',
     metaTitle: 'Déshumidificateur : compresseur ou dessiccation, comparatif',
-    description: 'Compresseur ou dessiccation : trois déshumidificateurs comparés sur extraction réelle, plage de température, consommation et bruit, d’après les fiches du fabricant.',
+    description: 'Compresseur ou dessiccation : quatre déshumidificateurs comparés sur extraction réelle, plage de température, consommation et bruit, d’après les fiches du fabricant.',
     lead: 'Le bon déshumidificateur dépend d’abord de la température de la pièce. Chauffée : un compresseur, plus sobre. Froide : la dessiccation, qui garde son rendement.',
     updatedAt: '2026-12-15',
     picks: [
-      { label: 'Logement chauffé', slug: 'meaco-arete-two-12l', why: 'Compresseur à 155 W, le plus discret de la sélection, filtre HEPA et application.' },
+      { label: 'Logement chauffé', slug: 'meaco-arete-two-10l', why: 'Compresseur à 152 W, le plus discret de la sélection, filtre HEPA et application.' },
+      { label: 'Grande maison', slug: 'meaco-arete-two-20l', why: 'Compresseur, 12 L par jour à 27 °C et 60 % HR, réservoir de 4,8 L.' },
       { label: 'Pièce froide', slug: 'meaco-dd8l-zambezi', why: 'Dessiccation, fonctionne dès 1 °C, 8,3 L par jour à 20 °C et 60 % HR.' },
-      { label: 'Petit local, simple', slug: 'meaco-dd8l-junior', why: 'Dessiccation sans fioritures, 6,4 kg, de 1 à 40 °C.' }
+      { label: 'Pièce froide, léger', slug: 'meaco-dd8l', why: 'Dessiccation, 6,4 kg, fixable au mur, de 1 à 40 °C.' }
     ],
-    selectionNote: 'Caractéristiques relevées le 15 décembre 2026 sur les pages produit Meaco. * Extraction mesurée à 27 °C et 60 % HR pour le compresseur, à 20 °C et 60 % HR pour la dessiccation : à température égale, l’écart serait plus grand. Appareils non testés par l’éditeur. Sélection d’une seule marque pour l’instant : Meaco est le seul fabricant dont nous avons pu lire des spécifications complètes et comparables.',
+    selectionNote: 'Caractéristiques relevées le 15 décembre 2026 sur les pages produit Meaco. * Extraction mesurée à 27 °C et 60 % HR pour les compresseurs, à 20 °C et 60 % HR pour la dessiccation : à température égale, l’écart serait plus grand. Appareils non testés par l’éditeur. Sélection d’une seule marque pour l’instant : Meaco est le seul fabricant dont nous avons pu lire des spécifications complètes et comparables.',
     compare: [{ key: 'tech', label: 'Technologie' }, { key: 'capacity', label: 'Extraction publiée' }, { key: 'temp', label: 'Plage de fonctionnement' }, { key: 'power', label: 'Puissance' }, { key: 'noise', label: 'Bruit annoncé' }],
     body: [
       { p: 'Avant d’acheter, **mesurez** l’humidité avec un hygromètre et cherchez la cause : un déshumidificateur traite le symptôme, pas une infiltration ni une ventilation en panne. Les gestes de base sont dans [condensation sur les fenêtres](/guides/condensation-fenetre).' },
