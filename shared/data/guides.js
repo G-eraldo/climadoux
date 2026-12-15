@@ -612,17 +612,15 @@ export const guides = [
 
   // ——— Déshumidificateurs ———
   {
-    slug: 'quel-deshumidificateur-choisir', category: 'deshumidificateur', featured: true,
+    slug: 'quel-deshumidificateur-choisir', category: 'humidificateur',
     kicker: 'Guide d’achat', short: 'Quel déshumidificateur ?',
     title: 'Quel déshumidificateur choisir : compresseur ou dessiccation ?',
     metaTitle: 'Quel déshumidificateur choisir ? Compresseur ou dessiccation',
     description: 'Compresseur ou dessiccation, capacité réelle en litres par jour, température de la pièce, consommation : les critères qui comptent pour choisir un déshumidificateur.',
     publishedAt: '2026-12-15', updatedAt: '2026-12-15',
     answer: 'Choisissez d’abord selon la température de la pièce. Chauffée, un compresseur est le plus sobre. Froide (cellier, garage, véranda), un modèle à dessiccation garde son efficacité. Comparez ensuite l’extraction publiée à température et humidité égales, pas la capacité affichée dans le nom.',
-    products: ['meaco-arete-two-10l', 'meaco-arete-two-20l', 'meaco-dd8l-zambezi', 'meaco-dd8l'],
     sources: [SRC.epaMold, { label: 'Meaco — spécifications des modèles DD8L, DD8L Zambezi, Arete Two 10L et 20L', url: 'https://www.meaco.com/products/meaco-dd8l-dehumidifier' }],
     body: [
-      { p: 'En tant que Partenaire Amazon, Le Climat Idéal réalise un bénéfice sur les achats remplissant les conditions requises. Cela ne change pas le prix payé.' },
       { h2: 'Avez-vous vraiment besoin d’un déshumidificateur ?' },
       { p: 'Mesurez d’abord avec un hygromètre. L’EPA recommande de rester sous 60 % d’humidité relative, idéalement entre 30 et 50 %, et de traiter en priorité la source de l’humidité ([EPA](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)). Si les vitres ruissellent, commencez par les gestes de [condensation sur les fenêtres](/guides/condensation-fenetre) : aérer, évacuer la vapeur, vérifier la ventilation. Le déshumidificateur sert quand l’humidité reste haute malgré tout, ou dans une pièce sans ventilation efficace.' },
       { h2: 'Compresseur ou dessiccation : la température décide' },
@@ -633,25 +631,25 @@ export const guides = [
         ['Air rejeté', 'Proche de la température de la pièce', 'Un peu plus chaud'],
         ['Poids', 'Plus lourd', 'Plus léger']
       ] } },
-      { p: 'Dans notre sélection, l’[Arete Two 10L](/deshumidificateurs/meaco-arete-two-10l) à compresseur annonce 152 W et fonctionne de 5 à 35 °C. Le [DD8L Zambezi](/deshumidificateurs/meaco-dd8l-zambezi) à dessiccation annonce 351 W, mais fonctionne dès 1 °C.' },
+      { p: 'Un exemple chez un même fabricant : le Meaco Arete Two 10L, à compresseur, annonce 152 W et fonctionne de 5 à 35 °C ; le Meaco DD8L Zambezi, à dessiccation, annonce 351 W mais fonctionne dès 1 °C ([spécifications Meaco](https://www.meaco.com/products/meaco-dd8l-zambezi-dehumidifier)).' },
       { h2: 'Lire la capacité en litres par jour' },
-      { p: 'Le chiffre du nom (« 12 L », « 20 L ») est une capacité commerciale, souvent mesurée dans un air chaud et très humide. Dans un logement, l’appareil en retire moins. Les seuls chiffres comparables sont ceux mesurés **dans les mêmes conditions** de température et d’humidité.' },
+      { p: 'Le chiffre du nom (« 10 L », « 20 L ») est une capacité commerciale, souvent mesurée dans un air chaud et très humide. Dans un logement, l’appareil en retire moins. Les seuls chiffres comparables sont ceux mesurés **dans les mêmes conditions** de température et d’humidité. Exemple avec quatre modèles Meaco, d’après leurs spécifications :' },
       { table: { head: ['Modèle', 'Technologie', 'Extraction publiée', 'Conditions de mesure'], rows: [
-        ['[Meaco Arete Two 10L](/deshumidificateurs/meaco-arete-two-10l)', 'Compresseur', '6 L/jour', '27 °C, 60 % HR'],
-        ['[Meaco Arete Two 20L](/deshumidificateurs/meaco-arete-two-20l)', 'Compresseur', '12 L/jour', '27 °C, 60 % HR'],
-        ['[Meaco DD8L Zambezi](/deshumidificateurs/meaco-dd8l-zambezi)', 'Dessiccation', '8,3 L/jour', '20 °C, 60 % HR'],
-        ['[Meaco DD8L](/deshumidificateurs/meaco-dd8l)', 'Dessiccation', '7,5 L/jour', '20 °C, 60 % HR']
+        ['Meaco Arete Two 10L', 'Compresseur', '6 L/jour', '27 °C, 60 % HR'],
+        ['Meaco Arete Two 20L', 'Compresseur', '12 L/jour', '27 °C, 60 % HR'],
+        ['Meaco DD8L Zambezi', 'Dessiccation', '8,3 L/jour', '20 °C, 60 % HR'],
+        ['Meaco DD8L', 'Dessiccation', '7,5 L/jour', '20 °C, 60 % HR']
       ] } },
       { p: 'À noter : les compresseurs sont mesurés à 27 °C, plus chaud que les modèles à dessiccation. À 20 °C, son extraction serait plus basse, alors que celle de la dessiccation varie peu avec la température.' },
       { h2: 'Les autres critères' },
       { ul: [
-        '**Hygrostat** : indispensable pour que l’appareil s’arrête au taux voulu. Les quatre modèles se règlent à partir de 40 %.',
+        '**Hygrostat** : indispensable pour que l’appareil s’arrête au taux voulu. Sur les modèles Meaco cités, il se règle à partir de 40 %.',
         '**Évacuation continue** : un tuyau vers un siphon évite de vider le réservoir plusieurs fois par jour dans une pièce très humide.',
         '**Mode linge** : utile si vous faites sécher le linge à l’intérieur, une des grandes sources d’humidité d’un logement.',
         '**Bruit** : pour une chambre, regardez le niveau annoncé au ralenti et préférez un mode nuit.'
       ] },
       { callout: 'Un déshumidificateur ne règle ni une infiltration, ni une remontée capillaire, ni une VMC en panne. Si l’humidité revient dès qu’il s’arrête, faites rechercher la cause.', title: 'Traiter la cause' },
-      { p: 'Les valeurs de cette page viennent des spécifications publiées par Meaco, relevées le 15 décembre 2026. Aucun appareil n’a été testé : [notre méthode](/methode) explique comment les fiches sont construites.' }
+      { p: 'Les valeurs chiffrées de cette page viennent des spécifications publiées par Meaco, relevées le 15 décembre 2026, et servent d’exemples : ce n’est pas une sélection d’achat. Aucun appareil n’a été testé : [notre méthode](/methode) explique comment les fiches sont construites.' }
     ]
   },
 
@@ -767,32 +765,6 @@ export const hubs = {
       { q: 'Faut-il éviter les multiprises ?', a: 'Oui. Un chauffage de 2 000 W et plus doit être branché directement sur une prise murale, câble entièrement déroulé, comme l’indiquent la plupart des notices.' }
     ]
   },
-  deshumidificateur: {
-    h1: 'Déshumidificateurs',
-    metaTitle: 'Déshumidificateur : compresseur ou dessiccation, comparatif',
-    description: 'Compresseur ou dessiccation : quatre déshumidificateurs comparés sur extraction réelle, plage de température, consommation et bruit, d’après les fiches du fabricant.',
-    lead: 'Le bon déshumidificateur dépend d’abord de la température de la pièce. Chauffée : un compresseur, plus sobre. Froide : la dessiccation, qui garde son rendement.',
-    updatedAt: '2026-12-15',
-    picks: [
-      { label: 'Logement chauffé', slug: 'meaco-arete-two-10l', why: 'Compresseur à 152 W, le plus discret de la sélection, filtre HEPA et application.' },
-      { label: 'Grande maison', slug: 'meaco-arete-two-20l', why: 'Compresseur, 12 L par jour à 27 °C et 60 % HR, réservoir de 4,8 L.' },
-      { label: 'Pièce froide', slug: 'meaco-dd8l-zambezi', why: 'Dessiccation, fonctionne dès 1 °C, 8,3 L par jour à 20 °C et 60 % HR.' },
-      { label: 'Pièce froide, léger', slug: 'meaco-dd8l', why: 'Dessiccation, 6,4 kg, fixable au mur, de 1 à 40 °C.' }
-    ],
-    selectionNote: 'Caractéristiques relevées le 15 décembre 2026 sur les pages produit Meaco. * Extraction mesurée à 27 °C et 60 % HR pour les compresseurs, à 20 °C et 60 % HR pour la dessiccation : à température égale, l’écart serait plus grand. Appareils non testés par l’éditeur. Sélection d’une seule marque pour l’instant : Meaco est le seul fabricant dont nous avons pu lire des spécifications complètes et comparables.',
-    compare: [{ key: 'tech', label: 'Technologie' }, { key: 'capacity', label: 'Extraction publiée' }, { key: 'temp', label: 'Plage de fonctionnement' }, { key: 'power', label: 'Puissance' }, { key: 'noise', label: 'Bruit annoncé' }],
-    body: [
-      { p: 'Avant d’acheter, **mesurez** l’humidité avec un hygromètre et cherchez la cause : un déshumidificateur traite le symptôme, pas une infiltration ni une ventilation en panne. Les gestes de base sont dans [condensation sur les fenêtres](/guides/condensation-fenetre).' },
-      { ul: ['Pièce chauffée à 18 °C ou plus : compresseur, deux fois plus sobre.', 'Cellier, garage, véranda, chambre peu chauffée : dessiccation.', 'Comparez l’extraction à conditions égales (température et humidité indiquées), pas la capacité commerciale du nom.', 'Pièce très humide : prévoyez une évacuation continue pour ne pas vider le réservoir sans arrêt.'] },
-      { p: 'Le choix entre les deux technologies est détaillé dans le [guide complet](/guides/quel-deshumidificateur-choisir).' }
-    ],
-    faq: [
-      { q: 'Compresseur ou dessiccation ?', a: 'Compresseur pour une pièce chauffée : il consomme moins. Dessiccation pour une pièce froide : son rendement ne s’effondre pas sous 15 °C, mais il consomme environ deux fois plus.' },
-      { q: 'Que veut dire « 12 L par jour » ?', a: 'C’est souvent une capacité mesurée dans des conditions chaudes et très humides (30 °C, 80 % HR). Dans un logement à 20 °C, l’appareil retire nettement moins : cherchez le chiffre publié à 20 °C et 60 % HR quand il existe.' },
-      { q: 'Quel taux d’humidité viser ?', a: 'Sous 60 %, idéalement entre 30 et 50 % selon l’agence américaine de l’environnement (EPA). Réglez l’hygrostat dans cette zone pour que l’appareil s’arrête seul.' },
-      { q: 'Un déshumidificateur remplace-t-il l’aération ?', a: 'Non. Aérer chaque jour renouvelle l’air et évacue l’humidité produite dans le logement. Le déshumidificateur aide quand l’humidité reste trop haute malgré cela.' }
-    ]
-  },
   humidificateur: {
     h1: 'Humidificateurs d’air',
     metaTitle: 'Humidificateur d’air : comparatif et guide d’achat',
@@ -863,15 +835,6 @@ export function productFaq(p) {
       { q: `Pour quelle surface le ${p.name} est-il prévu ?`, a: `${t.surface} selon le fabricant, avec un réservoir de ${t.tank}.` },
       { q: `Le ${p.name} s’arrête-t-il au bon taux d’humidité ?`, a: t.hygro === 'Oui' ? 'Oui : il dispose d’un hygrostat ou d’un capteur d’humidité qui régule son fonctionnement.' : 'La fiche ne confirme pas d’hygrostat. Utilisez un hygromètre pour rester entre 30 et 50 % d’humidité.' },
       { q: `Quelle technologie utilise le ${p.name} ?`, a: `${t.tech}. Les modèles à ultrasons peuvent laisser une poussière blanche avec une eau calcaire ; l’évaporation et la vapeur l’évitent.` },
-      tested
-    ]
-  }
-  if (p.category === 'deshumidificateur') {
-    const desic = t.tech.startsWith('Dessiccation')
-    return [
-      { q: `Le ${p.name} fonctionne-t-il dans une pièce froide ?`, a: `Le fabricant annonce une plage de ${t.temp}. ${desic ? 'C’est un modèle à dessiccation : son rendement tient mieux qu’un compresseur quand la pièce est fraîche.' : 'C’est un modèle à compresseur : son extraction baisse quand la pièce se refroidit. Pour un local non chauffé, préférez la dessiccation.'}` },
-      { q: `Combien d’eau retire le ${p.name} par jour ?`, a: `${p.keySpecs[0][1]} selon le fabricant. Ce chiffre dépend de la température et de l’humidité de la pièce : comparez toujours des valeurs mesurées dans les mêmes conditions.` },
-      { q: `Combien consomme le ${p.name} ?`, a: `${t.power} annoncés, soit ${(Number(String(t.power).replace(/\D/g, '')) / 1000).toLocaleString('fr-FR')} kWh par heure de fonctionnement. L’hygrostat l’arrête une fois le taux réglé atteint, ce qui réduit la consommation réelle.` },
       tested
     ]
   }

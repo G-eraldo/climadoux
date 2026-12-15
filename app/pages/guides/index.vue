@@ -5,7 +5,7 @@ import { guides } from '#shared/data/guides.js'
 const groups = categories.map(c => ({ ...c, items: guides.filter(g => g.category === c.key) })).filter(g => g.items.length)
 usePageSeo({
   title: 'Guides d’achat et conseils',
-  description: 'Tous les guides pour bien choisir et bien utiliser un humidificateur, un déshumidificateur, un chauffage d’appoint ou un purificateur d’air.',
+  description: 'Tous les guides pour bien choisir et bien utiliser un humidificateur, un chauffage d’appoint ou un purificateur d’air.',
   path: '/guides',
   breadcrumbs: [['Guides', '/guides']]
 })

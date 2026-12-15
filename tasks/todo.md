@@ -23,10 +23,6 @@
 - [x] Guide « condensation sur les fenêtres » (15/12/2026) : « condensation fenetre » 1 000/mois KD 1, « humidité dans la maison » 4 400/mois KD 3.
 - [ ] Déshumidificateur : 27 100 recherches/mois, KD 4 (OpenSEO, 15/12/2026) → priorité n°1, rubrique + fiches ASIN vérifiées.
 
-## Rubrique déshumidificateur (démarrée le 15/12/2026)
-- [x] 3 appareils Meaco (2 dessiccation, 1 compresseur), caractéristiques relevées sur meaco.com le 15/12.
-- [ ] **Confirmer les 3 ASIN sur amazon.fr** (titre = modèle exact, offre en stock) : B085D5NZ3T (DD8L Zambezi), B00MEDD1ZW (DD8L), B0D2Q9VNK5 (Arete Two 10L), B0D2Q9LBBG (Arete Two 20L) ; DD8L Junior et Arete Two 12L écartés, indisponibles. amazon.fr est bloqué pour l'agent.
-- [ ] Élargir à une 2e marque (De'Longhi, Pro Breeze…) dès qu'une fiche fabricant complète est lisible.
-- [x] Catégorie `deshumidificateur` (site.js), hub `/deshumidificateurs` (tableau, choix rapides, FAQ), illustration ProductArt.
-- [x] Guide pilier « quel déshumidificateur choisir » (compresseur ou dessiccation, capacité en L/jour, température de la pièce) ; liens depuis condensation-fenetre et taux-humidite.
-- [x] check:content, build, check:seo, rendu mobile vérifié, PR.
+## Rubrique déshumidificateur
+- [x] Guide « quel déshumidificateur choisir » publié seul (15/12/2026), sans fiches produits, rattaché à la famille humidité ; liens depuis condensation et taux d'humidité.
+- [ ] Rubrique complète (hub, fiches, illustration) prête sur la branche `wip/rubrique-deshumidificateur-complete`, en attente de modèles **disponibles** sur amazon.fr. Les 5 Meaco essayés étaient indisponibles le 15/12 (seul le DD8L Zambezi B085D5NZ3T l'était). Prochaine étape : l'éditeur relève sur amazon.fr 4 à 6 modèles disponibles (2 marques au moins), l'agent sourçe leurs spécifications et réactive la rubrique.

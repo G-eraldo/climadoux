@@ -223,69 +223,6 @@ const raw = [
     strengths: ['Débit le plus élevé de la sélection', 'Capteur PM10 en plus du PM2.5', 'Bonne réactivité en mode auto'],
     limits: ['Bruyant à pleine puissance', 'Classe H13 non précisée sur la fiche française', 'Niveau sonore minimal non publié officiellement'],
     verdict: [{ p: 'Le choix « grande pièce » : à pleine vitesse pendant un épisode de pollen, puis en auto. Placez-le loin des chambres si vous le faites tourner fort.' }]
-  },
-  // ——— Déshumidificateurs ———
-  // Caractéristiques relevées le 15/12/2026 sur les pages produit meaco.com ; DD8L Junior et Arete Two 12L écartés (indisponibles sur amazon.fr le 15/12) (spécifications du fabricant, version britannique).
-  // ASIN repérés sur amazon.fr par recherche, à confirmer un par un sur la fiche Amazon avant mise en ligne.
-  {
-    slug: 'meaco-dd8l-zambezi', category: 'deshumidificateur', brand: 'Meaco', model: 'DD8L Zambezi', name: 'Meaco DD8L Zambezi', asin: 'B085D5NZ3T',
-    sourceUrl: 'https://www.meaco.com/products/meaco-dd8l-zambezi-dehumidifier', sourceLabel: 'page produit Meaco (spécifications)', checkedAt: '2026-12-15',
-    type: 'Dessiccation',
-    bestFor: 'Pour une pièce froide ou peu chauffée (cellier, chambre d’amis, véranda) : fonctionne dès 1 °C et sèche bien le linge.',
-    keySpecs: [['Extraction', '8,3 L/jour à 20 °C, 60 % HR'], ['Fonctionne', 'de 1 à 37 °C'], ['Puissance', '351 W'], ['Bruit annoncé', 'dès 41 dB']],
-    table: { tech: 'Dessiccation', capacity: '8,3 L/j', temp: '1–37 °C', power: '351 W', noise: 'dès 41 dB' },
-    specs: [['Technologie', 'Dessiccation (adsorption), sans compresseur'], ['Extraction annoncée', '3,9 / 8 / 8,3 L par jour selon la vitesse, à 20 °C et 60 % HR'], ['Plage de fonctionnement', '1 à 37 °C'], ['Pièce conseillée', 'Jusqu’à 42 m²'], ['Réservoir', '3 L, évacuation continue possible (tuyau non fourni)'], ['Hygrostat', 'Réglable de 40 à 70 % HR'], ['Puissance', '351 W'], ['Niveau sonore annoncé', 'À partir de 41 dB'], ['Poids', '7,8 kg'], ['Autres', 'Ioniseur, mode linge, filtre antibactérien, volet orientable automatique, minuterie'], ['Garantie', '2 ans']],
-    strengths: ['Reste efficace dans une pièce froide, là où un compresseur décroche', 'Rejette un air légèrement réchauffé, utile pour sécher le linge', 'Extraction publiée dans des conditions réalistes (20 °C, 60 % HR)'],
-    limits: ['Consomme plus qu’un compresseur récent (351 W)', 'Plus bruyant que le modèle à compresseur de la sélection', 'Pas d’application ni de roulettes'],
-    verdict: [
-      { p: 'Le choix pour une pièce qui reste fraîche en hiver. Un déshumidificateur à dessiccation ne refroidit pas un circuit frigorifique : il piège l’eau dans une roue absorbante qu’il régénère en la chauffant. Il garde donc son rendement quand la pièce descend sous 15 °C, et l’air qui sort est un peu plus chaud.' },
-      { p: 'La contrepartie est la consommation : 351 W annoncés, plus du double de l’[Arete Two 10L](/deshumidificateurs/meaco-arete-two-10l) à compresseur. Dans une pièce chauffée à 20 °C toute la journée, le compresseur reste le choix le plus sobre. Le détail est dans [quel déshumidificateur choisir](/guides/quel-deshumidificateur-choisir).' }
-    ]
-  },
-  {
-    slug: 'meaco-dd8l', category: 'deshumidificateur', brand: 'Meaco', model: 'DD8L', name: 'Meaco DD8L', asin: 'B00MEDD1ZW',
-    sourceUrl: 'https://www.meaco.com/products/meaco-dd8l-dehumidifier', sourceLabel: 'page produit Meaco (spécifications)', checkedAt: '2026-12-15',
-    type: 'Dessiccation',
-    bestFor: 'Pour une pièce froide ou un local peu chauffé, avec un appareil léger qui se fixe aussi au mur.',
-    keySpecs: [['Extraction', '7,5 L/jour à 20 °C, 60 % HR'], ['Fonctionne', 'de 1 à 40 °C'], ['Puissance', '330 W'], ['Bruit annoncé', 'dès 39 dB']],
-    table: { tech: 'Dessiccation', capacity: '7,5 L/j', temp: '1–40 °C', power: '330 W', noise: 'dès 39 dB' },
-    specs: [['Technologie', 'Dessiccation (adsorption), sans compresseur'], ['Extraction annoncée', '3,5 / 7,5 L par jour selon la vitesse, à 20 °C et 60 % HR'], ['Plage de fonctionnement', '1 à 40 °C'], ['Pièce conseillée', 'Jusqu’à 40 m²'], ['Réservoir', '2 L, évacuation continue possible (tuyau non fourni)'], ['Hygrostat', 'Réglable de 40 à 60 % HR'], ['Puissance', '330 W'], ['Niveau sonore annoncé', 'À partir de 39 dB'], ['Poids', '6,4 kg'], ['Autres', 'Ioniseur, mode linge, filtre antibactérien, redémarrage automatique, fixation murale possible (supports non fournis)'], ['Garantie', '2 ans']],
-    strengths: ['Léger (6,4 kg) et fixable au mur', 'Fonctionne de 1 à 40 °C', 'Le moins bruyant des deux modèles à dessiccation'],
-    limits: ['Pas d’écran numérique', 'Réservoir de 2 L à vider souvent sans évacuation continue', 'Hygrostat limité à 60 % HR au maximum'],
-    verdict: [
-      { p: 'Le petit frère du [DD8L Zambezi](/deshumidificateurs/meaco-dd8l-zambezi) : même principe, même aptitude au froid, un peu moins d’extraction (7,5 L par jour contre 8,3 à 20 °C et 60 % HR) et un réservoir plus petit. Il convient à une pièce froide où l’on règle l’appareil une fois pour toutes.' },
-      { p: 'Avec 2 L de réservoir, raccordez-le à une évacuation continue si la pièce est très humide, sinon il faudra le vider plusieurs fois par jour au début.' }
-    ]
-  },
-  {
-    slug: 'meaco-arete-two-10l', category: 'deshumidificateur', brand: 'Meaco', model: 'MeacoDry Arete Two 10L', name: 'Meaco Arete Two 10L', asin: 'B0D2Q9VNK5',
-    sourceUrl: 'https://www.meaco.com/products/meacodry-arete-two-10l-dual-dehumidifier-hepa-air-purifier', sourceLabel: 'page produit Meaco (spécifications)', checkedAt: '2026-12-15',
-    type: 'Compresseur, avec filtre HEPA',
-    bestFor: 'Pour un appartement ou une petite maison chauffés : sobre, discret, pilotable depuis le téléphone, avec un filtre HEPA.',
-    keySpecs: [['Extraction', '6 L/jour à 27 °C, 60 % HR'], ['Fonctionne', 'de 5 à 35 °C'], ['Puissance', '152 W'], ['Bruit annoncé', 'dès 35 dB']],
-    table: { tech: 'Compresseur', capacity: '6 L/j *', temp: '5–35 °C', power: '152 W', noise: 'dès 35 dB' },
-    specs: [['Technologie', 'Compresseur (fluide R290), moteur DC'], ['Extraction annoncée', '6 L par jour à 27 °C et 60 % HR ; « 10 L » est la capacité commerciale du modèle'], ['Plage de fonctionnement', '5 à 35 °C'], ['Réservoir', '2,5 L, évacuation continue possible (tuyau non fourni)'], ['Hygrostat', 'Réglable de 40 à 70 % HR, mode humidité intelligent'], ['Puissance', '152 W'], ['Niveau sonore annoncé', 'À partir de 35 dB'], ['Poids', '11 kg, roulettes'], ['Filtration', 'Filtre à poussière lavable et filtre HEPA fourni'], ['Connectivité', 'Wi-Fi, application Meaco, commande vocale'], ['Garantie', '5 ans']],
-    strengths: ['Moins de la moitié de la puissance des modèles à dessiccation', 'Garantie de 5 ans, roulettes, application', 'Filtre HEPA fourni'],
-    limits: ['Le rendement d’un compresseur baisse nettement dans une pièce froide', 'Lourd (11 kg)', 'La capacité « 10 L » du nom ne correspond pas à des conditions de logement courantes'],
-    verdict: [
-      { p: 'Un compresseur condense l’eau sur un serpentin froid, comme un réfrigérateur : c’est la façon la plus économe d’assécher une pièce chauffée à 18 ou 20 °C, d’où ses 152 W annoncés, contre 330 à 351 W pour la dessiccation.' },
-      { p: 'Lisez bien le chiffre d’extraction : Meaco publie 6 L par jour à 27 °C et 60 % HR, et ce sera moins dans une pièce plus fraîche. Pour une grande maison, le [modèle 20 L](/deshumidificateurs/meaco-arete-two-20l) double l’extraction ; pour un cellier non chauffé, préférez le [DD8L Zambezi](/deshumidificateurs/meaco-dd8l-zambezi).' }
-    ]
-  },
-  {
-    slug: 'meaco-arete-two-20l', category: 'deshumidificateur', brand: 'Meaco', model: 'MeacoDry Arete Two 20L', name: 'Meaco Arete Two 20L', asin: 'B0D2Q9LBBG',
-    sourceUrl: 'https://www.meaco.com/products/meacodry-arete-two-20l-dual-dehumidifier-hepa-air-purifier', sourceLabel: 'page produit Meaco (spécifications)', checkedAt: '2026-12-15',
-    type: 'Compresseur, avec filtre HEPA',
-    bestFor: 'Pour une grande maison chauffée : deux fois plus d’extraction que le 10 L, réservoir de 4,8 L.',
-    keySpecs: [['Extraction', '12 L/jour à 27 °C, 60 % HR'], ['Fonctionne', 'de 5 à 35 °C'], ['Puissance', '230 W'], ['Bruit annoncé', 'dès 38 dB']],
-    table: { tech: 'Compresseur', capacity: '12 L/j *', temp: '5–35 °C', power: '230 W', noise: 'dès 38 dB' },
-    specs: [['Technologie', 'Compresseur (fluide R290), moteur DC'], ['Extraction annoncée', '12 L par jour à 27 °C et 60 % HR ; « 20 L » est la capacité commerciale du modèle'], ['Plage de fonctionnement', '5 à 35 °C'], ['Réservoir', '4,8 L, évacuation continue possible (tuyau non fourni)'], ['Hygrostat', 'Réglable de 40 à 70 % HR, mode humidité intelligent'], ['Puissance', '230 W'], ['Niveau sonore annoncé', 'À partir de 38 dB'], ['Poids', '15,4 kg, roulettes'], ['Filtration', 'Filtre à poussière lavable et filtre HEPA fourni'], ['Connectivité', 'Wi-Fi, application Meaco, commande vocale'], ['Garantie', '5 ans']],
-    strengths: ['Moins de la moitié de la puissance des modèles à dessiccation', 'Garantie de 5 ans, roulettes, application', 'Filtre HEPA fourni'],
-    limits: ['Le rendement d’un compresseur baisse nettement dans une pièce froide', 'Lourd (15,4 kg)', 'La capacité « 20 L » du nom ne correspond pas à des conditions de logement courantes'],
-    verdict: [
-      { p: 'Un compresseur condense l’eau sur un serpentin froid, comme un réfrigérateur : c’est la façon la plus économe d’assécher une pièce chauffée à 18 ou 20 °C, d’où ses 230 W annoncés, contre 330 à 351 W pour la dessiccation.' },
-      { p: 'Meaco publie 12 L par jour à 27 °C et 60 % HR, le double du [10 L](/deshumidificateurs/meaco-arete-two-10l), pour 230 W. Il est en revanche plus lourd (15,4 kg) et un peu plus bruyant : surdimensionné pour une seule pièce.' }
-    ]
   }
 ]
 
