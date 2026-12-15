@@ -612,15 +612,17 @@ export const guides = [
 
   // ——— Déshumidificateurs ———
   {
-    slug: 'quel-deshumidificateur-choisir', category: 'humidificateur',
+    slug: 'quel-deshumidificateur-choisir', category: 'deshumidificateur', featured: true,
     kicker: 'Guide d’achat', short: 'Quel déshumidificateur ?',
     title: 'Quel déshumidificateur choisir : compresseur ou dessiccation ?',
     metaTitle: 'Quel déshumidificateur choisir ? Compresseur ou dessiccation',
     description: 'Compresseur ou dessiccation, capacité réelle en litres par jour, température de la pièce, consommation : les critères qui comptent pour choisir un déshumidificateur.',
     publishedAt: '2026-12-15', updatedAt: '2026-12-15',
     answer: 'Choisissez d’abord selon la température de la pièce. Chauffée, un compresseur est le plus sobre. Froide (cellier, garage, véranda), un modèle à dessiccation garde son efficacité. Comparez ensuite l’extraction publiée à température et humidité égales, pas la capacité affichée dans le nom.',
+    products: ['bosch-dry-2000', 'bosch-dry-4000', 'meaco-dd8l-zambezi', 'delonghi-tasciugo-ariadry-light-dns65'],
     sources: [SRC.epaMold, { label: 'Meaco — spécifications des modèles DD8L, DD8L Zambezi, Arete Two 10L et 20L', url: 'https://www.meaco.com/products/meaco-dd8l-dehumidifier' }],
     body: [
+      { p: 'En tant que Partenaire Amazon, Le Climat Idéal réalise un bénéfice sur les achats remplissant les conditions requises. Cela ne change pas le prix payé.' },
       { h2: 'Avez-vous vraiment besoin d’un déshumidificateur ?' },
       { p: 'Mesurez d’abord avec un hygromètre. L’EPA recommande de rester sous 60 % d’humidité relative, idéalement entre 30 et 50 %, et de traiter en priorité la source de l’humidité ([EPA](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)). Si les vitres ruissellent, commencez par les gestes de [condensation sur les fenêtres](/guides/condensation-fenetre) : aérer, évacuer la vapeur, vérifier la ventilation. Le déshumidificateur sert quand l’humidité reste haute malgré tout, ou dans une pièce sans ventilation efficace.' },
       { h2: 'Compresseur ou dessiccation : la température décide' },
@@ -649,7 +651,7 @@ export const guides = [
         '**Bruit** : pour une chambre, regardez le niveau annoncé au ralenti et préférez un mode nuit.'
       ] },
       { callout: 'Un déshumidificateur ne règle ni une infiltration, ni une remontée capillaire, ni une VMC en panne. Si l’humidité revient dès qu’il s’arrête, faites rechercher la cause.', title: 'Traiter la cause' },
-      { p: 'Les valeurs chiffrées de cette page viennent des spécifications publiées par Meaco, relevées le 15 décembre 2026, et servent d’exemples : ce n’est pas une sélection d’achat. Aucun appareil n’a été testé : [notre méthode](/methode) explique comment les fiches sont construites.' }
+      { p: 'Les valeurs chiffrées de ce guide viennent des spécifications publiées par Meaco, relevées le 15 décembre 2026. Notre sélection d’appareils disponibles est sur la page [déshumidificateurs](/deshumidificateurs). Aucun appareil n’a été testé : [notre méthode](/methode) explique comment les fiches sont construites.' }
     ]
   },
 
@@ -765,6 +767,32 @@ export const hubs = {
       { q: 'Faut-il éviter les multiprises ?', a: 'Oui. Un chauffage de 2 000 W et plus doit être branché directement sur une prise murale, câble entièrement déroulé, comme l’indiquent la plupart des notices.' }
     ]
   },
+  deshumidificateur: {
+    h1: 'Déshumidificateurs',
+    metaTitle: 'Déshumidificateur : comparatif et lequel choisir',
+    description: 'Quatre déshumidificateurs comparés : capacité, surface, bruit, réservoir, compresseur ou dessiccation. Caractéristiques sourcées, appareils non testés.',
+    lead: 'Pièce chauffée : un compresseur, plus sobre. Pièce froide (cellier, garage, véranda) : la dessiccation, qui garde son rendement. Ensuite, choisissez la taille selon la surface.',
+    updatedAt: '2026-12-15',
+    picks: [
+      { label: 'Chambre, petite pièce', slug: 'bosch-dry-2000', why: 'Jusqu’à 24 m², 35 dB(A) annoncés, mode nuit.' },
+      { label: 'Séjour', slug: 'bosch-dry-4000', why: 'Jusqu’à 33 m² et 16 L par jour, même format compact.' },
+      { label: 'Pièce froide', slug: 'meaco-dd8l-zambezi', why: 'Dessiccation, fonctionne dès 1 °C.' },
+      { label: 'Pièce froide, silence', slug: 'delonghi-tasciugo-ariadry-light-dns65', why: 'Dessiccation à la zéolite, dès 34 dB annoncés.' }
+    ],
+    selectionNote: 'Caractéristiques relevées le 15 décembre 2026 sur les pages Bosch, De’Longhi et Meaco. Nous n’avons retenu que des modèles disponibles dont le fabricant publie une fiche détaillée. * Technologie non écrite par Bosch, déduite de la capacité et du poids. Les capacités en litres par jour ne sont pas mesurées dans les mêmes conditions d’une marque à l’autre. Appareils non testés par l’éditeur.',
+    compare: [{ key: 'tech', label: 'Technologie' }, { key: 'capacity', label: 'Extraction annoncée' }, { key: 'surface', label: 'Pièce' }, { key: 'noise', label: 'Bruit' }, { key: 'tank', label: 'Réservoir' }],
+    body: [
+      { p: 'Avant d’acheter, **mesurez** l’humidité avec un hygromètre et cherchez la cause : un déshumidificateur traite le symptôme, pas une infiltration ni une ventilation en panne. Les gestes de base sont dans [condensation sur les fenêtres](/guides/condensation-fenetre).' },
+      { ul: ['Pièce chauffée à 18 °C ou plus : compresseur.', 'Cellier, garage, véranda, chambre peu chauffée : dessiccation.', 'Une capacité « 16 L/jour » est un maximum mesuré en air chaud et humide : comptez nettement moins à 20 °C.', 'Pièce très humide : prévoyez une évacuation continue pour ne pas vider le réservoir sans arrêt.'] },
+      { p: 'Le choix entre les deux technologies est détaillé dans le [guide complet](/guides/quel-deshumidificateur-choisir).' }
+    ],
+    faq: [
+      { q: 'Compresseur ou dessiccation ?', a: 'Compresseur pour une pièce chauffée : il consomme moins. Dessiccation pour une pièce froide : son rendement ne s’effondre pas sous 15 °C, mais il consomme davantage.' },
+      { q: 'Que veut dire « 16 L par jour » ?', a: 'C’est une capacité maximale, souvent mesurée dans un air chaud et très humide. Dans un logement à 20 °C, l’appareil retire nettement moins. Comparez les modèles entre eux, pas avec votre besoin réel.' },
+      { q: 'Quel taux d’humidité viser ?', a: 'Sous 60 %, idéalement entre 30 et 50 % selon l’agence américaine de l’environnement (EPA). Réglez l’appareil dans cette zone pour qu’il s’arrête seul.' },
+      { q: 'Un déshumidificateur remplace-t-il l’aération ?', a: 'Non. Aérer chaque jour renouvelle l’air et évacue l’humidité produite dans le logement. Le déshumidificateur aide quand l’humidité reste trop haute malgré cela.' }
+    ]
+  },
   humidificateur: {
     h1: 'Humidificateurs d’air',
     metaTitle: 'Humidificateur d’air : comparatif et guide d’achat',
@@ -835,6 +863,14 @@ export function productFaq(p) {
       { q: `Pour quelle surface le ${p.name} est-il prévu ?`, a: `${t.surface} selon le fabricant, avec un réservoir de ${t.tank}.` },
       { q: `Le ${p.name} s’arrête-t-il au bon taux d’humidité ?`, a: t.hygro === 'Oui' ? 'Oui : il dispose d’un hygrostat ou d’un capteur d’humidité qui régule son fonctionnement.' : 'La fiche ne confirme pas d’hygrostat. Utilisez un hygromètre pour rester entre 30 et 50 % d’humidité.' },
       { q: `Quelle technologie utilise le ${p.name} ?`, a: `${t.tech}. Les modèles à ultrasons peuvent laisser une poussière blanche avec une eau calcaire ; l’évaporation et la vapeur l’évitent.` },
+      tested
+    ]
+  }
+  if (p.category === 'deshumidificateur') {
+    return [
+      { q: `Combien d’eau retire le ${p.name} par jour ?`, a: `${t.capacity} selon ${p.sourceUrl.includes('amazon') ? 'la fiche marchande' : 'le fabricant'}. C’est un maximum : la quantité réelle dépend de la température et de l’humidité de la pièce.` },
+      { q: `Pour quelle pièce le ${p.name} est-il prévu ?`, a: t.surface && t.surface !== '—' ? `Jusqu’à ${t.surface} environ selon les informations publiées.` : 'La surface conseillée n’est pas indiquée dans les informations que nous avons relevées.' },
+      { q: `Le ${p.name} fonctionne-t-il dans une pièce froide ?`, a: t.tech.startsWith('Dessiccation') ? 'Oui : c’est un modèle à dessiccation, dont le rendement tient bien dans une pièce fraîche.' : 'C’est un modèle à compresseur : son extraction baisse quand la pièce descend sous 15 °C environ. Pour un local non chauffé, préférez la dessiccation.' },
       tested
     ]
   }
