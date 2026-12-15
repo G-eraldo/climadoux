@@ -24,5 +24,7 @@
 - [ ] Déshumidificateur : 27 100 recherches/mois, KD 4 (OpenSEO, 15/12/2026) → priorité n°1, rubrique + fiches ASIN vérifiées.
 
 ## Rubrique déshumidificateur
-- [x] Guide « quel déshumidificateur choisir » publié seul (15/12/2026), sans fiches produits, rattaché à la famille humidité ; liens depuis condensation et taux d'humidité.
-- [ ] Rubrique complète (hub, fiches, illustration) prête sur la branche `wip/rubrique-deshumidificateur-complete`, en attente de modèles **disponibles** sur amazon.fr. Les 5 Meaco essayés étaient indisponibles le 15/12 (seul le DD8L Zambezi B085D5NZ3T l'était). Prochaine étape : l'éditeur relève sur amazon.fr 4 à 6 modèles disponibles (2 marques au moins), l'agent sourçe leurs spécifications et réactive la rubrique.
+- [x] Guide « quel déshumidificateur choisir » (15/12/2026).
+- [x] Rubrique `/deshumidificateurs` en ligne (15/12/2026) : Bosch Dry 2000, Bosch Dry 4000, Meaco DD8L Zambezi, De'Longhi DNS65. ASIN confirmés disponibles par l'éditeur.
+- Règle retenue : n'ajouter que des modèles disponibles **et** dont le fabricant publie une fiche détaillée (Comfee CDDKE-20DEN7 et Pro Breeze 20 L écartés faute de fiche).
+- [ ] Demander l'indexation de `/deshumidificateurs` et du guide dans la Search Console.
