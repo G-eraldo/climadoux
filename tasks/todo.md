@@ -22,3 +22,11 @@
 - [ ] Contrôle mensuel des ASIN et disponibilités (Rowenta Mini Excel en stock faible au 27/11).
 - [x] Guide « condensation sur les fenêtres » (15/12/2026) : « condensation fenetre » 1 000/mois KD 1, « humidité dans la maison » 4 400/mois KD 3.
 - [ ] Déshumidificateur : 27 100 recherches/mois, KD 4 (OpenSEO, 15/12/2026) → priorité n°1, rubrique + fiches ASIN vérifiées.
+
+## Rubrique déshumidificateur (démarrée le 15/12/2026)
+- [x] 3 appareils Meaco (2 dessiccation, 1 compresseur), caractéristiques relevées sur meaco.com le 15/12.
+- [ ] **Confirmer les 3 ASIN sur amazon.fr** (titre = modèle exact, offre en stock) : B085D5NZ3T (DD8L Zambezi), B085D9N28F (DD8L Junior), B0D2Q8DF1M (Arete Two 12L). amazon.fr est bloqué pour l'agent.
+- [ ] Élargir à une 2e marque (De'Longhi, Pro Breeze…) dès qu'une fiche fabricant complète est lisible.
+- [x] Catégorie `deshumidificateur` (site.js), hub `/deshumidificateurs` (tableau, choix rapides, FAQ), illustration ProductArt.
+- [x] Guide pilier « quel déshumidificateur choisir » (compresseur ou dessiccation, capacité en L/jour, température de la pièce) ; liens depuis condensation-fenetre et taux-humidite.
+- [x] check:content, build, check:seo, rendu mobile vérifié, PR.

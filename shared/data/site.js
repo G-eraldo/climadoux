@@ -3,7 +3,7 @@ export const site = {
   name: 'Le Climat Idéal',
   domain: 'leclimatideal.fr',
   tagline: 'Le bon air, à la bonne température.',
-  description: 'Guides d’achat et fiches claires pour choisir un humidificateur, un chauffage d’appoint ou un purificateur d’air adapté à votre pièce.',
+  description: 'Guides d’achat et fiches claires pour choisir un humidificateur, un déshumidificateur, un chauffage d’appoint ou un purificateur d’air adapté à votre pièce.',
   themeColor: '#faf7f2',
   publisher: {
     name: 'Gérald François',
@@ -55,6 +55,17 @@ export const categories = [
     color: '#3f7f5f',
     tint: '#e3f1e9',
     pitch: 'Pollens, poussière, poils d’animaux, fumées : filtrer l’air de la pièce.'
+  },
+  {
+    key: 'deshumidificateur',
+    slug: 'deshumidificateurs',
+    label: 'Déshumidificateurs',
+    singular: 'déshumidificateur',
+    short: 'Assécher',
+    pillarGuide: 'quel-deshumidificateur-choisir',
+    color: '#5b6b8c',
+    tint: '#e8ebf2',
+    pitch: 'Vitres qui ruissellent, odeur de renfermé, linge qui sèche mal : faire baisser l’humidité.'
   }
 ]
 
@@ -72,4 +83,4 @@ export const legalLinks = [
 
 // Date affichée (attribut updated-at) des pages institutionnelles, reprise comme lastmod du sitemap.
 // check-content.mjs vérifie que chaque page affiche bien cette date : pas de copie qui diverge.
-export const pageUpdatedAt = { '/a-propos': '2026-12-04', '/methode': '2026-12-04', '/affiliation': '2026-11-29' }
+export const pageUpdatedAt = { '/a-propos': '2026-12-15', '/methode': '2026-12-15', '/affiliation': '2026-11-29' }

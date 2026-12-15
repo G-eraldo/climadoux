@@ -27,7 +27,7 @@ usePageSeo({
           Le bon air,<br><span class="bg-gradient-to-r from-accent via-[#b0603f] to-cool bg-clip-text text-transparent">à la bonne température.</span>
         </h1>
         <p class="mt-6 max-w-2xl text-lg leading-relaxed text-ink/75 sm:text-xl">
-          Humidificateur, chauffage d’appoint, purificateur : on part de votre pièce et de votre besoin, puis on vous montre les appareils qui y répondent vraiment. Fiches vérifiées, limites comprises.
+          Humidificateur, déshumidificateur, chauffage d’appoint, purificateur : on part de votre pièce et de votre besoin, puis on vous montre les appareils qui y répondent vraiment. Fiches vérifiées, limites comprises.
         </p>
       </div>
     </section>
