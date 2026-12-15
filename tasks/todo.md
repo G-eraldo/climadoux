@@ -20,3 +20,5 @@
 - [ ] « Humidificateur chambre bébé » (prudence santé, sources pédiatriques).
 - [ ] Comparatifs 1-vs-1 seulement si une intention distincte existe.
 - [ ] Contrôle mensuel des ASIN et disponibilités (Rowenta Mini Excel en stock faible au 27/11).
+- [x] Guide « condensation sur les fenêtres » (15/12/2026) : « condensation fenetre » 1 000/mois KD 1, « humidité dans la maison » 4 400/mois KD 3.
+- [ ] Déshumidificateur : 27 100 recherches/mois, KD 4 (OpenSEO, 15/12/2026) → priorité n°1, rubrique + fiches ASIN vérifiées.
