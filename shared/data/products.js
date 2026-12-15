@@ -242,6 +242,21 @@ const raw = [
     ]
   },
   {
+    slug: 'delonghi-tasciugo-ariadry-light-dns65', category: 'deshumidificateur', brand: 'De’Longhi', model: 'Tasciugo AriaDry Light DNS65', name: 'De’Longhi Tasciugo AriaDry Light DNS65', asin: 'B07HGC612Y',
+    sourceUrl: 'https://www.delonghi.com/fr-fr/p/tasciugo-ariadry-light-dns65-tasciugo-ariadry-light-dehumidifier/DNS65.html', sourceLabel: 'page produit De’Longhi France (données techniques)', checkedAt: '2026-12-15',
+    type: 'Dessiccation (zéolite)',
+    bestFor: 'Pour une pièce fraîche où le silence compte : dessiccation à la zéolite, 34 dB annoncés au minimum.',
+    keySpecs: [['Extraction', '6 L/24 h à 32 °C, 80 % HR'], ['Puissance', '520 W'], ['Bruit annoncé', 'dès 34 dB'], ['Mode linge', 'Oui']],
+    table: { tech: 'Dessiccation', capacity: '6 L/j (32 °C, 80 % HR)', surface: '—', noise: 'dès 34 dB', tank: '—' },
+    specs: [['Technologie', 'Dessiccation à la zéolite (titre de la fiche Amazon), sans compresseur'], ['Extraction annoncée', '6 L par 24 h à 32 °C et 80 % HR'], ['Puissance', '520 W'], ['Niveau sonore annoncé', 'À partir de 34 dB'], ['Hygromètre', 'Électronique, hygrostat réglable'], ['Évacuation', 'Réservoir à accès frontal avec fenêtre de niveau, évacuation continue possible'], ['Autres', 'Ioniseur, filtre antibactérien, mode linge, protection antigel électronique, poignée escamotable'], ['Réservoir, plage de température, surface', 'Non publiés sur la page française']],
+    strengths: ['Le niveau sonore minimal annoncé le plus bas des modèles à dessiccation', 'Marque très présente, appareil largement diffusé', 'Mode linge et protection antigel'],
+    limits: ['Puissance élevée (520 W)', 'Extraction mesurée à 32 °C et 80 % HR : nettement moins en conditions de logement', 'Réservoir et plage de température non publiés sur la page française'],
+    verdict: [
+      { p: 'Une alternative au [Meaco DD8L Zambezi](/deshumidificateurs/meaco-dd8l-zambezi) pour une pièce fraîche, plus discrète au ralenti (34 dB contre 41 dB annoncés). Sur le papier, le Meaco va plus loin : 8,3 L par jour mesurés à 20 °C, quand De’Longhi annonce 6 L à 32 °C, avec 520 W contre 351 W.' },
+      { p: 'À choisir si le bruit prime, ou pour la disponibilité et le service d’une marque très présente en France.' }
+    ]
+  },
+  {
     slug: 'bosch-dry-2000', category: 'deshumidificateur', brand: 'Bosch', model: 'Dry 2000', name: 'Bosch Dry 2000', asin: 'B0DLL1T51D',
     sourceUrl: 'https://www.bosch-homecomfort.com/ro/ro/ocs/rezidential/dry-2000-21187472-p/', sourceLabel: 'page produit Bosch Home Comfort (Europe)', checkedAt: '2026-12-15',
     type: 'Compresseur *',

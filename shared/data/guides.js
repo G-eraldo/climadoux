@@ -619,7 +619,7 @@ export const guides = [
     description: 'Compresseur ou dessiccation, capacité réelle en litres par jour, température de la pièce, consommation : les critères qui comptent pour choisir un déshumidificateur.',
     publishedAt: '2026-12-15', updatedAt: '2026-12-15',
     answer: 'Choisissez d’abord selon la température de la pièce. Chauffée, un compresseur est le plus sobre. Froide (cellier, garage, véranda), un modèle à dessiccation garde son efficacité. Comparez ensuite l’extraction publiée à température et humidité égales, pas la capacité affichée dans le nom.',
-    products: ['bosch-dry-2000', 'bosch-dry-4000', 'meaco-dd8l-zambezi'],
+    products: ['bosch-dry-2000', 'bosch-dry-4000', 'meaco-dd8l-zambezi', 'delonghi-tasciugo-ariadry-light-dns65'],
     sources: [SRC.epaMold, { label: 'Meaco — spécifications des modèles DD8L, DD8L Zambezi, Arete Two 10L et 20L', url: 'https://www.meaco.com/products/meaco-dd8l-dehumidifier' }],
     body: [
       { p: 'En tant que Partenaire Amazon, Le Climat Idéal réalise un bénéfice sur les achats remplissant les conditions requises. Cela ne change pas le prix payé.' },
@@ -770,15 +770,16 @@ export const hubs = {
   deshumidificateur: {
     h1: 'Déshumidificateurs',
     metaTitle: 'Déshumidificateur : comparatif et lequel choisir',
-    description: 'Trois déshumidificateurs comparés : capacité, surface, bruit, réservoir, compresseur ou dessiccation. Caractéristiques sourcées, appareils non testés.',
+    description: 'Quatre déshumidificateurs comparés : capacité, surface, bruit, réservoir, compresseur ou dessiccation. Caractéristiques sourcées, appareils non testés.',
     lead: 'Pièce chauffée : un compresseur, plus sobre. Pièce froide (cellier, garage, véranda) : la dessiccation, qui garde son rendement. Ensuite, choisissez la taille selon la surface.',
     updatedAt: '2026-12-15',
     picks: [
       { label: 'Chambre, petite pièce', slug: 'bosch-dry-2000', why: 'Jusqu’à 24 m², 35 dB(A) annoncés, mode nuit.' },
       { label: 'Séjour', slug: 'bosch-dry-4000', why: 'Jusqu’à 33 m² et 16 L par jour, même format compact.' },
-      { label: 'Pièce froide', slug: 'meaco-dd8l-zambezi', why: 'Dessiccation, fonctionne dès 1 °C.' }
+      { label: 'Pièce froide', slug: 'meaco-dd8l-zambezi', why: 'Dessiccation, fonctionne dès 1 °C.' },
+      { label: 'Pièce froide, silence', slug: 'delonghi-tasciugo-ariadry-light-dns65', why: 'Dessiccation à la zéolite, dès 34 dB annoncés.' }
     ],
-    selectionNote: 'Caractéristiques relevées le 15 décembre 2026 sur les pages Bosch et Meaco. Nous n’avons retenu que des modèles disponibles dont le fabricant publie une fiche détaillée. * Technologie non écrite par Bosch, déduite de la capacité et du poids. Les capacités en litres par jour ne sont pas mesurées dans les mêmes conditions d’une marque à l’autre. Appareils non testés par l’éditeur.',
+    selectionNote: 'Caractéristiques relevées le 15 décembre 2026 sur les pages Bosch, De’Longhi et Meaco. Nous n’avons retenu que des modèles disponibles dont le fabricant publie une fiche détaillée. * Technologie non écrite par Bosch, déduite de la capacité et du poids. Les capacités en litres par jour ne sont pas mesurées dans les mêmes conditions d’une marque à l’autre. Appareils non testés par l’éditeur.',
     compare: [{ key: 'tech', label: 'Technologie' }, { key: 'capacity', label: 'Extraction annoncée' }, { key: 'surface', label: 'Pièce' }, { key: 'noise', label: 'Bruit' }, { key: 'tank', label: 'Réservoir' }],
     body: [
       { p: 'Avant d’acheter, **mesurez** l’humidité avec un hygromètre et cherchez la cause : un déshumidificateur traite le symptôme, pas une infiltration ni une ventilation en panne. Les gestes de base sont dans [condensation sur les fenêtres](/guides/condensation-fenetre).' },
