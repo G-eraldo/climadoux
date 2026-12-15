@@ -569,6 +569,47 @@ export const guides = [
     ]
   },
 
+  {
+    slug: 'condensation-fenetre', category: 'humidificateur',
+    kicker: 'Comprendre', short: 'Condensation aux fenêtres',
+    title: 'Condensation sur les fenêtres : pourquoi, et que faire ?',
+    metaTitle: 'Condensation fenêtre : causes et solutions',
+    description: 'Buée sur les vitres le matin, humidité dans la maison : d’où vient la condensation, quand s’inquiéter et les gestes qui la font baisser.',
+    publishedAt: '2026-12-15', updatedAt: '2026-12-15',
+    answer: 'La condensation apparaît quand l’air humide de la pièce touche une surface plus froide que son point de rosée, souvent la vitre. Elle signale un air trop humide pour la température du vitrage. Faites baisser l’humidité : aérez chaque jour, évacuez la vapeur à la source (douche, cuisine, linge) et vérifiez la ventilation.',
+    products: [],
+    sources: [SRC.epaMold, SRC.aeration],
+    body: [
+      { h2: 'Pourquoi les vitres se couvrent-elles de buée ?' },
+      { p: 'L’air contient de la vapeur d’eau. Plus il est chaud, plus il peut en porter. Quand il touche une surface froide, il se refroidit et, sous une certaine température (le **point de rosée**), l’eau en trop se dépose en gouttelettes. En hiver, la vitre est souvent la surface la plus froide de la pièce.' },
+      { p: 'Le point de rosée dépend de l’humidité de l’air. Pour une pièce à 20 °C :' },
+      { table: { head: ['Humidité relative à 20 °C', 'Point de rosée', 'Ce que ça veut dire'], rows: [
+        ['40 %', 'environ 6 °C', 'Condensation rare, sauf vitrage très froid'],
+        ['50 %', 'environ 9 °C', 'Buée possible sur un simple vitrage'],
+        ['60 %', 'environ 12 °C', 'Buée fréquente, aussi sur les angles et murs froids'],
+        ['70 %', 'environ 14 °C', 'Condensation abondante, risque de moisissures']
+      ] } },
+      { p: 'Valeurs calculées avec la formule de Magnus, arrondies au degré. La surface intérieure d’un simple vitrage peut descendre nettement plus bas que celle d’un double vitrage récent.' },
+      { h2: 'Est-ce grave ?' },
+      { p: 'Un peu de buée le matin sur une chambre fermée toute la nuit, qui disparaît en aérant, n’est pas un problème en soi. Elle devient un signal d’alerte quand elle **ruisselle tous les jours**, mouille les joints ou les appuis de fenêtre, ou s’accompagne de taches noires. L’agence américaine de l’environnement le dit simplement : la condensation peut être le signe d’une humidité trop élevée, et il faut alors sécher la surface mouillée et réduire la source d’humidité ([EPA](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)). Pour savoir quel taux viser et comment le mesurer, voir notre guide [quel taux d’humidité dans une maison](/guides/taux-humidite-ideal-maison).' },
+      { h2: 'D’où vient l’humidité ?' },
+      { p: 'Surtout de ce qui se passe dans le logement : respiration pendant la nuit, douches, cuisine sans couvercle ni hotte, linge qui sèche à l’intérieur, plantes nombreuses. Plus rarement d’un problème du bâti : infiltration, remontée capillaire, ventilation (VMC) bouchée ou arrêtée.' },
+      { h2: 'Que faire, dans l’ordre ?' },
+      { ul: [
+        '**Mesurer** avec un hygromètre, pour savoir si l’air est vraiment trop humide ([comment faire](/guides/taux-humidite-ideal-maison)).',
+        '**Aérer** fenêtres grandes ouvertes dans toutes les pièces, au moins 10 minutes par jour, été comme hiver, comme le préconisent les pouvoirs publics ([ministère de la Transition écologique](https://www.ecologie.gouv.fr/politiques-publiques/qualite-lair-interieur)). L’EPA conseille aussi d’aérer ou de ventiler pendant la douche et la cuisine ([EPA](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)).',
+        '**Évacuer à la source** : hotte en marche, couvercle sur les casseroles, porte de la salle de bain fermée pendant la douche puis pièce aérée.',
+        '**Vérifier la ventilation** : bouches de VMC propres, entrées d’air des fenêtres jamais obstruées.',
+        '**Sécher le linge dehors** ou dans une pièce ventilée, porte fermée.',
+        '**Chauffer régulièrement** : une pièce laissée très froide rend ses murs et ses vitres plus propices à la condensation. Le guide [consommation d’un chauffage d’appoint](/guides/consommation-chauffage-d-appoint) aide à chiffrer un appoint ponctuel.'
+      ] },
+      { callout: 'N’utilisez pas d’humidificateur dans une pièce où les vitres ruissellent : l’air y est déjà trop humide. Si vous en utilisez un ailleurs dans la maison, choisissez un modèle avec hygrostat, qui s’arrête seul au taux réglé.', title: 'Le contresens fréquent' },
+      { h2: 'Et un déshumidificateur ?' },
+      { p: 'Il retire l’eau de l’air d’une pièce et peut aider quand l’humidité reste trop élevée malgré l’aération (l’EPA cite les déshumidificateurs parmi les moyens de la réduire), par exemple dans un sous-sol ou une pièce où sèche le linge. Il ne remplace pas la ventilation et ne règle pas une infiltration : si l’humidité vient du bâti, c’est cette cause qu’il faut traiter.' },
+      { p: 'Les informations de cette page viennent des sources citées ci-dessous. Aucun appareil n’a été testé : [notre méthode](/methode) explique comment nous travaillons.' }
+    ]
+  },
+
   // ——— Purificateurs ———
   {
     slug: 'quel-purificateur-d-air-choisir', category: 'purificateur', featured: true,
