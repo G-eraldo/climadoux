@@ -223,6 +223,52 @@ const raw = [
     strengths: ['Débit le plus élevé de la sélection', 'Capteur PM10 en plus du PM2.5', 'Bonne réactivité en mode auto'],
     limits: ['Bruyant à pleine puissance', 'Classe H13 non précisée sur la fiche française', 'Niveau sonore minimal non publié officiellement'],
     verdict: [{ p: 'Le choix « grande pièce » : à pleine vitesse pendant un épisode de pollen, puis en auto. Placez-le loin des chambres si vous le faites tourner fort.' }]
+  },
+  // ——— Déshumidificateurs ———
+  // * Technologie non écrite par le fabricant ou le vendeur, déduite de la classe de capacité et de poids.
+  {
+    slug: 'meaco-dd8l-zambezi', category: 'deshumidificateur', brand: 'Meaco', model: 'DD8L Zambezi', name: 'Meaco DD8L Zambezi', asin: 'B085D5NZ3T',
+    sourceUrl: 'https://www.meaco.com/products/meaco-dd8l-zambezi-dehumidifier', sourceLabel: 'page produit Meaco (spécifications)', checkedAt: '2026-12-15',
+    type: 'Dessiccation',
+    bestFor: 'Pour une pièce froide ou peu chauffée (cellier, chambre d’amis, véranda) : fonctionne dès 1 °C et sèche bien le linge.',
+    keySpecs: [['Extraction', '8,3 L/jour à 20 °C, 60 % HR'], ['Fonctionne', 'de 1 à 37 °C'], ['Puissance', '351 W'], ['Bruit annoncé', 'dès 41 dB']],
+    table: { tech: 'Dessiccation', capacity: '8,3 L/j (20 °C, 60 % HR)', surface: '42 m²', noise: 'dès 41 dB', tank: '3 L' },
+    specs: [['Technologie', 'Dessiccation (adsorption), sans compresseur'], ['Extraction annoncée', '3,9 / 8 / 8,3 L par jour selon la vitesse, à 20 °C et 60 % HR'], ['Plage de fonctionnement', '1 à 37 °C'], ['Pièce conseillée', 'Jusqu’à 42 m²'], ['Réservoir', '3 L, évacuation continue possible (tuyau non fourni)'], ['Hygrostat', 'Réglable de 40 à 70 % HR'], ['Puissance', '351 W'], ['Niveau sonore annoncé', 'À partir de 41 dB'], ['Poids', '7,8 kg'], ['Autres', 'Ioniseur, mode linge, filtre antibactérien, volet orientable automatique, minuterie'], ['Garantie', '2 ans']],
+    strengths: ['Reste efficace dans une pièce froide, là où un compresseur décroche', 'Rejette un air légèrement réchauffé, utile pour sécher le linge', 'Extraction publiée dans des conditions réalistes (20 °C, 60 % HR)'],
+    limits: ['Consomme plus qu’un compresseur récent (351 W)', 'Plus bruyant que le modèle à compresseur de la sélection', 'Pas d’application ni de roulettes'],
+    verdict: [
+      { p: 'Le choix pour une pièce qui reste fraîche en hiver. Un déshumidificateur à dessiccation ne refroidit pas un circuit frigorifique : il piège l’eau dans une roue absorbante qu’il régénère en la chauffant. Il garde donc son rendement quand la pièce descend sous 15 °C, et l’air qui sort est un peu plus chaud.' },
+      { p: 'La contrepartie est la consommation : 351 W annoncés, plus qu’un modèle à compresseur de capacité comparable. Dans une pièce chauffée à 20 °C toute la journée, le compresseur reste le choix le plus sobre. Le détail est dans [quel déshumidificateur choisir](/guides/quel-deshumidificateur-choisir).' }
+    ]
+  },
+  {
+    slug: 'bosch-dry-2000', category: 'deshumidificateur', brand: 'Bosch', model: 'Dry 2000', name: 'Bosch Dry 2000', asin: 'B0DLL1T51D',
+    sourceUrl: 'https://www.bosch-homecomfort.com/ro/ro/ocs/rezidential/dry-2000-21187472-p/', sourceLabel: 'page produit Bosch Home Comfort (Europe)', checkedAt: '2026-12-15',
+    type: 'Compresseur *',
+    bestFor: 'Pour une chambre ou une pièce jusqu’à 24 m² : le plus discret de la sélection, avec un mode nuit et un mode linge.',
+    keySpecs: [['Extraction', 'jusqu’à 12 L/jour'], ['Pièce', 'jusqu’à 24 m²'], ['Bruit annoncé', '35 dB(A)'], ['Réservoir', '2,5 L']],
+    table: { tech: 'Compresseur *', capacity: '12 L/j', surface: '24 m²', noise: '35 dB(A)', tank: '2,5 L' },
+    specs: [['Extraction annoncée', 'Jusqu’à 12 L par jour (conditions de mesure non publiées)'], ['Pièce conseillée', 'Jusqu’à 24 m² (environ 55 m³)'], ['Modes', 'Auto, Nuit, Linge'], ['Réservoir', '2,5 L, arrêt automatique quand il est plein ; évacuation continue par tuyau possible'], ['Niveau sonore annoncé', '35 dB(A)'], ['Dimensions (H × l × P)', '476 × 314 × 230 mm'], ['Poids', '10,7 kg, roulettes et poignée'], ['Technologie', 'Non écrite par Bosch ; capacité et poids correspondent à un modèle à compresseur'], ['Puissance', 'Non publiée sur la page Bosch']],
+    strengths: ['Le niveau sonore annoncé le plus bas de la sélection', 'Trois modes automatiques, dont un mode nuit', 'Marque présente en Europe avec une fiche officielle'],
+    limits: ['Puissance et conditions de mesure non publiées', 'Réservoir de 2,5 L', 'Pour une pièce, pas pour tout un logement'],
+    verdict: [
+      { p: 'Le choix pour une chambre ou un séjour de taille moyenne : Bosch annonce 35 dB(A) et un mode nuit. Les 12 L par jour sont un maximum, sans conditions de mesure publiées : dans une pièce à 20 °C, l’appareil retirera moins.' },
+      { p: 'Pour une pièce plus grande, le [Dry 4000](/deshumidificateurs/bosch-dry-4000) a le même format et monte à 33 m². Pour une pièce froide, voyez le [Meaco DD8L Zambezi](/deshumidificateurs/meaco-dd8l-zambezi).' }
+    ]
+  },
+  {
+    slug: 'bosch-dry-4000', category: 'deshumidificateur', brand: 'Bosch', model: 'Dry 4000', name: 'Bosch Dry 4000', asin: 'B0DLL2P9ZQ',
+    sourceUrl: 'https://www.bosch-homecomfort.com/ro/ro/ocs/rezidential/dry-4000-21187473-p/', sourceLabel: 'page produit Bosch Home Comfort (Europe)', checkedAt: '2026-12-15',
+    type: 'Compresseur *',
+    bestFor: 'Pour un séjour ou une pièce jusqu’à 33 m², dans le même format compact que le Dry 2000.',
+    keySpecs: [['Extraction', 'jusqu’à 16 L/jour'], ['Pièce', 'jusqu’à 33 m²'], ['Bruit annoncé', '38 dB(A)'], ['Réservoir', '2,5 L']],
+    table: { tech: 'Compresseur *', capacity: '16 L/j', surface: '33 m²', noise: '38 dB(A)', tank: '2,5 L' },
+    specs: [['Extraction annoncée', 'Jusqu’à 16 L par jour (conditions de mesure non publiées)'], ['Pièce conseillée', 'Jusqu’à 33 m² (environ 75 m³)'], ['Modes', 'Auto, Nuit, Linge'], ['Réservoir', '2,5 L, arrêt automatique quand il est plein ; évacuation continue par tuyau possible'], ['Niveau sonore annoncé', '38 dB(A)'], ['Dimensions (H × l × P)', '476 × 314 × 230 mm'], ['Poids', '11,1 kg, roulettes et poignée'], ['Technologie', 'Non écrite par Bosch ; capacité et poids correspondent à un modèle à compresseur'], ['Puissance', 'Non publiée sur la page Bosch']],
+    strengths: ['Un tiers d’extraction en plus que le Dry 2000, dans le même gabarit', 'Trois modes automatiques', 'Fiche officielle détaillée'],
+    limits: ['Puissance et conditions de mesure non publiées', 'Réservoir de 2,5 L, petit pour 16 L par jour : prévoir l’évacuation continue', 'Un peu plus bruyant que le Dry 2000'],
+    verdict: [
+      { p: 'Le grand frère du [Dry 2000](/deshumidificateurs/bosch-dry-2000) : même boîtier, 16 L par jour et 33 m² annoncés. Avec un réservoir de 2,5 L, il faudra le vider souvent au début dans une pièce très humide : branchez le tuyau d’évacuation si vous avez un siphon à proximité.' }
+    ]
   }
 ]
 

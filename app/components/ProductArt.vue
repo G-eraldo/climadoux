@@ -1,7 +1,7 @@
 <script setup>
 // Rendu générique « studio » par famille d'appareil : sans marque ni logo, jamais présenté comme photo du produit.
 const props = defineProps({
-  kind: { type: String, required: true }, // chauffage | humidificateur | purificateur
+  kind: { type: String, required: true }, // chauffage | humidificateur | purificateur | deshumidificateur
   tint: { type: String, default: '#f3efe8' },
   color: { type: String, default: '#c8553d' }
 })
@@ -55,6 +55,17 @@ const uid = `pa-${props.kind}-${useId()}`.replace(/[^a-zA-Z0-9-]/g, '')
         <path d="M206 88c14-12 6-32 22-40" />
       </g>
       <path d="M200 92c-8-16 12-22 2-40M206 88c12-10 5-28 19-35" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".9" />
+    </g>
+
+    <!-- Déshumidificateur : caisson, grille d’entrée et réservoir -->
+    <g v-else-if="kind === 'deshumidificateur'">
+      <rect x="140" y="78" width="120" height="172" rx="18" :fill="`url(#${uid}-body)`" stroke="#cfcac3" />
+      <g stroke="#bdb8b1" stroke-width="4" stroke-linecap="round">
+        <line v-for="row in 6" :key="row" x1="160" :x2="240" :y1="102 + (row - 1) * 12" :y2="102 + (row - 1) * 12" />
+      </g>
+      <rect x="152" y="186" width="96" height="52" rx="10" :fill="color" opacity=".16" />
+      <path d="M200 198c-8 11-12 17-12 22a12 12 0 0 0 24 0c0-5-4-11-12-22z" :fill="color" opacity=".7" />
+      <path d="M160 64q40-18 80 0" :stroke="color" stroke-opacity=".3" stroke-width="3" fill="none" stroke-linecap="round" />
     </g>
 
     <!-- Purificateur : colonne et grille -->
