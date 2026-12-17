@@ -96,7 +96,7 @@ const raw = [
     verdict: [{ p: 'Un bon premier humidificateur de chambre. Associez-le à un hygromètre pour rester sous 50–60 % : voir [le bon taux d’humidité](/guides/taux-humidite-ideal-maison).' }]
   },
   {
-    slug: 'levoit-dual-200s', category: 'humidificateur', brand: 'Levoit', model: 'Dual 200S (LUH-D302S-WEU)', name: 'Levoit Dual 200S', asin: 'B0DQP1G2B2',
+    slug: 'levoit-dual-200s', updatedAt: '2026-12-17', category: 'humidificateur', brand: 'Levoit', model: 'Dual 200S (LUH-D302S-WEU)', name: 'Levoit Dual 200S', asin: 'B0DQP1G2B2',
     type: 'Ultrasons, brume froide',
     bestFor: 'Pour une chambre ou un bureau : capteur d’humidité, mode automatique et pilotage depuis le téléphone.',
     keySpecs: [['Réservoir', '3 L'], ['Surface annoncée', '10 à 27 m²'], ['Bruit annoncé', '19 dB'], ['Mode auto', 'Oui (capteur)']],
@@ -105,6 +105,12 @@ const raw = [
     strengths: ['Mode automatique qui régule selon l’humidité mesurée', 'Très discret selon la fiche', 'Pilotage à distance'],
     limits: ['Éponges-filtres à remplacer', 'Ultrasons : préférer une eau peu calcaire', 'Débit non communiqué'],
     seoTitle: 'Levoit Dual 200S : pour une chambre, pas un salon', checkedAt: '2026-12-03',
+    // FAQ propre à la fiche, en tête de la FAQ générique : répond aux recherches « nuit », « bébé », « chaud ou froid » (Search Console, 12/2026).
+    faq: [
+      { q: 'Le Levoit Dual 200S est-il assez silencieux pour la nuit ?', a: 'Levoit annonce 19 dB, un niveau très bas pour un humidificateur (mesure du fabricant, que nous n’avons pas vérifiée). Son capteur coupe la brume une fois le taux choisi atteint, et son réservoir de 3 L annonce 12 à 25 heures d’autonomie : de quoi tenir une nuit sans le remplir.' },
+      { q: 'Peut-on utiliser le Levoit Dual 200S dans une chambre de bébé ?', a: 'Il produit une brume froide : l’eau n’est pas chauffée, alors que l’agence américaine de l’environnement (EPA) demande de garder les humidificateurs à vapeur hors de portée des enfants, la vapeur pouvant brûler. En contrepartie, un appareil à ultrasons disperse dans l’air ce que contient l’eau : l’EPA conseille de l’eau distillée, de vider le réservoir chaque jour et de nettoyer l’appareil tous les trois jours. Placez-le hors de portée, visez moins de 50 % d’humidité et, pour un nourrisson, demandez l’avis de votre pédiatre.' },
+      { q: 'Le Levoit Dual 200S fait-il de la brume chaude ou froide ?', a: 'Froide uniquement : c’est un modèle à ultrasons. Pour de la vapeur chaude (eau bouillie, donc plus hygiénique, mais consommation électrique nettement plus élevée), voyez le Boneco S250 de notre sélection.' }
+    ],
     verdict: [
       { p: 'Notre avis : c’est un humidificateur de chambre, et c’est là qu’il faut le mettre. Son capteur coupe la brume dès que le taux choisi est atteint, donc la chambre ne finit pas la nuit à 70 % d’humidité avec de la buée sur les vitres. C’est le meilleur compromis de la sélection pour cet usage.' },
       { p: 'Pour un séjour, on ne le conseille pas. Levoit annonce jusqu’à 27 m² avec 3 litres, mais ne publie aucun débit en ml/h : impossible de vérifier qu’il suit dans une grande pièce. Le [Philips HU2510](/humidificateurs/philips-humidificateur-2000-hu2510), lui, publie le sien (190 ml/h).' },
