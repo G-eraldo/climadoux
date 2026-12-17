@@ -67,7 +67,7 @@ usePageSeo({
         <h2 class="text-[1.6rem] font-semibold tracking-[-0.02em]">Que vaut le {{ product.name }} ?</h2>
         <ContentBlocks class="mt-4" :blocks="product.verdict" />
         <!-- Sous lg, l'encadré latéral passe après la FAQ : bouton juste après l'avis. -->
-        <div class="mt-6 flex flex-wrap items-center gap-3 lg:hidden">
+        <div class="mt-6 flex flex-wrap items-center gap-3 lg:hidden" data-link-location="apres_avis">
           <AmazonButton :asin="product.asin" />
           <p v-if="affiliateLinks" class="text-xs text-muted">Lien partenaire</p>
         </div>
