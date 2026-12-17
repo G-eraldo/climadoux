@@ -32,8 +32,8 @@ async function startServer(env) {
 // Faux gtag.js : enregistre ce que la page pousse dans dataLayer.
 const fakeGtag = 'window.__gaLoads=(window.__gaLoads||0)+1;'
 
-async function newPage(browser, base) {
-  const context = await browser.newContext()
+async function newPage(browser, base, options = {}) {
+  const context = await browser.newContext(options)
   const page = await context.newPage()
   const external = []
   await context.route(/^https?:\/\/(?!127\.0\.0\.1)/, route => {
@@ -84,7 +84,7 @@ try {
   await s.page.goto(on.base + product, { waitUntil: 'networkidle' })
   await s.page.getByRole('button', { name: 'Accepter' }).click()
   await s.page.waitForFunction(() => window.__gaLoads === 1)
-  const links = s.page.locator('a[rel~="sponsored"]')
+  const links = s.page.locator('a[rel~="sponsored"]:visible') // le bouton « après l'avis » est masqué sur ordinateur
   const count = await links.count()
   assert.ok(count >= 1, 'au moins un lien sponsorisé sur la fiche')
   const hrefsBefore = await links.evaluateAll(list => list.map(a => a.getAttribute('href')))
@@ -127,7 +127,7 @@ try {
   s = await newPage(browser, on.base)
   await s.page.goto(on.base + product, { waitUntil: 'networkidle' })
   await s.page.getByRole('button', { name: 'Accepter' }).click()
-  const all = s.page.locator('a[rel~="sponsored"]')
+  const all = s.page.locator('a[rel~="sponsored"]:visible')
   const before5 = await all.evaluateAll(list => list.map(a => a.getAttribute('href')))
   for (let i = 0; i < await all.count(); i++) await all.nth(i).click()
   await all.first().click({ button: 'middle' })
@@ -139,6 +139,18 @@ try {
   assert.deepEqual(after5, before5, 'liens marchands identiques')
   assert.ok(after5.length === 3 && after5.every(h => h.includes('?tag=test-21')), 'identifiants partenaires intacts')
   console.log(`Ventilation : ${JSON.stringify(tally)} (4 Amazon : bouton ×2 avec la molette, source, encadré ; clic droit 0) ; liens intacts — OK`)
+  await s.context.close()
+
+  // 5 bis. Mobile : le bouton placé après l'avis est visible et mesuré à part.
+  s = await newPage(browser, on.base, { viewport: { width: 375, height: 812 } })
+  await s.page.goto(on.base + product, { waitUntil: 'networkidle' })
+  await s.page.getByRole('button', { name: 'Accepter' }).click()
+  const mobile = s.page.locator('a[rel~="sponsored"]:visible')
+  for (let i = 0; i < await mobile.count(); i++) await mobile.nth(i).click()
+  const tallyM = {}
+  for (const e of await events(s.page)) tallyM[`${e.merchant}/${e.link_location}`] = (tallyM[`${e.merchant}/${e.link_location}`] || 0) + 1
+  assert.deepEqual(tallyM, { 'amazon/bouton_fiche': 1, 'amazon/apres_avis': 1, 'amazon/source': 1, 'amazon/encadre_lateral': 1 }, `ventilation mobile ${JSON.stringify(tallyM)}`)
+  console.log(`Ventilation mobile : ${JSON.stringify(tallyM)} — OK`)
   await s.context.close()
 
   // 6. URL envoyées à GA4 : ni paramètres, ni ancre, référent externe réduit à son origine, navigation interne propre.
