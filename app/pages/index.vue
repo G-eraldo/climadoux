@@ -1,9 +1,10 @@
 <script setup>
 import { site, categories } from '#shared/data/site.js'
-import { guides } from '#shared/data/guides.js'
+import { guides, guideBySlug } from '#shared/data/guides.js'
 import { productsByCategory } from '#shared/data/products.js'
 
-const featuredGuides = guides.filter(g => g.featured).slice(0, 4)
+// Le guide salle de bain est ajouté ici : `featured` dans ses données forcerait une fausse date de mise à jour.
+const featuredGuides = [...guides.filter(g => g.featured), guideBySlug('chauffage-d-appoint-salle-de-bain')]
 const counts = Object.fromEntries(categories.map(c => [c.key, productsByCategory(c.key).length]))
 
 usePageSeo({
@@ -33,15 +34,15 @@ usePageSeo({
     </section>
 
     <section class="mx-auto max-w-6xl px-5 sm:px-8" aria-label="Rubriques">
-      <div class="grid gap-5 md:grid-cols-3">
+      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         <NuxtLink
           v-for="c in categories" :key="c.slug" :to="`/${c.slug}`"
           class="press group flex flex-col overflow-hidden rounded-[2rem] bg-surface shadow-card transition-shadow duration-200 hover:shadow-lift"
         >
           <div class="aspect-[4/3]"><ProductArt :kind="c.key" :tint="c.tint" :color="c.color" /></div>
-          <div class="flex flex-1 flex-col p-6">
+          <div class="flex flex-1 flex-col p-6 lg:p-5">
             <p class="text-xs font-semibold uppercase tracking-[0.1em]" :style="{ color: c.color }">{{ c.short }}</p>
-            <h2 class="mt-1 text-2xl font-semibold tracking-[-0.025em]">{{ c.label }}</h2>
+            <h2 class="mt-1 text-2xl font-semibold tracking-[-0.025em] lg:text-xl">{{ c.label }}</h2>
             <p class="mt-2 text-[0.95rem] leading-relaxed text-muted">{{ c.pitch }}</p>
             <p class="mt-auto pt-5 text-sm font-medium">
               <span v-if="counts[c.key]">{{ counts[c.key] }} appareils comparés</span>
