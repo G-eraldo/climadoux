@@ -290,6 +290,21 @@ const raw = [
     verdict: [
       { p: 'Le grand frère du [Dry 2000](/deshumidificateurs/bosch-dry-2000) : même boîtier, 16 L par jour et 33 m² annoncés. Avec un réservoir de 2,5 L, il faudra le vider souvent au début dans une pièce très humide : branchez le tuyau d’évacuation si vous avez un siphon à proximité.' }
     ]
+  },
+  {
+    slug: 'meaco-arete-two-20l', category: 'deshumidificateur', brand: 'Meaco', model: 'MeacoDry Arete Two 20L', name: 'Meaco Arete Two 20L', asin: 'B0D2Q9LBBG',
+    sourceUrl: 'https://www.meaco.com/fr/products/meacodry-arete-two-20l-dual-dehumidifier-hepa-air-purifier', sourceLabel: 'page produit Meaco (spécifications)', checkedAt: '2026-12-19',
+    type: 'Compresseur',
+    bestFor: 'Pour un logement chauffé et humide, ou beaucoup de linge à sécher : 8,5 L par jour annoncés à 20 °C pour 207 W.',
+    keySpecs: [['Extraction', '8,5 L/jour à 20 °C, 60 % HR'], ['Puissance', '207 W à 20 °C'], ['Bruit annoncé', 'dès 38 dB'], ['Réservoir', '4,8 L']],
+    table: { tech: 'Compresseur', capacity: '8,5 L/j (20 °C, 60 % HR)', surface: null, noise: 'dès 38 dB', tank: '4,8 L' },
+    specs: [['Technologie', 'Compresseur, moteur DC, réfrigérant R290 (65 g)'], ['Extraction à 60 % HR', '3,35 L à 10 °C ; 8,5 L à 20 °C ; 13,9 L à 30 °C, par jour'], ['Extraction à 80 % HR', '5,9 L à 10 °C ; 13,85 L à 20 °C ; 20,45 L à 30 °C, par jour'], ['Puissance', '176 W à 10 °C, 207 W à 20 °C, 255 W à 30 °C (60 % HR)'], ['Plage de fonctionnement', '5 à 35 °C'], ['Logement conseillé', 'Jusqu’à 4 chambres selon Meaco, sans surface en m²'], ['Réservoir', '4,8 L, évacuation continue possible (tuyau non fourni)'], ['Hygrostat', 'Réglable de 40 à 70 % HR'], ['Niveau sonore annoncé', 'À partir de 38 dB'], ['Débit d’air', '150 à 255 m³/h, 3 vitesses'], ['Filtration', 'Filtre à poussière lavable et filtre HEPA H13 inclus'], ['Dimensions (H × L × P)', '620 × 365 × 270 mm'], ['Poids', '15,4 kg, roulettes'], ['Autres', 'Appli Wi-Fi, mode linge, mode nuit, minuterie 1 à 24 h, sécurité enfant'], ['Garantie', '5 ans sur le site Meaco : à vérifier auprès du vendeur Amazon']],
+    strengths: ['Extraction et puissance publiées à 10, 20 et 30 °C : le modèle le plus transparent de la sélection', 'Environ 1,7 L retiré par kWh à 20 °C et 60 % HR, d’après ces chiffres', 'Réservoir de 4,8 L, le plus grand de la sélection'],
+    limits: ['Lourd (15,4 kg) et haut de 62 cm', 'Extraction divisée par 2,5 à 10 °C : pas pour une pièce froide', 'Surface conseillée en m² non publiée'],
+    verdict: [
+      { p: 'Le plus facile à juger sur pièces, parce que Meaco publie ses résultats à plusieurs températures. Le « 20 L » du nom correspond à 30 °C et 80 % d’humidité. Dans un logement à 20 °C et 60 %, comptez 8,5 L par jour : c’est le chiffre à retenir.' },
+      { p: 'À ces conditions, il consomme 207 W, contre 351 W pour le [Meaco DD8L Zambezi](/deshumidificateurs/meaco-dd8l-zambezi) qui retire presque autant d’eau. Le Zambezi reprend l’avantage dans une pièce froide : à 10 °C, l’Arete Two tombe à 3,35 L par jour. Pour une simple chambre, le [Bosch Dry 2000](/deshumidificateurs/bosch-dry-2000) est plus léger et plus compact.' }
+    ]
   }
 ]
 

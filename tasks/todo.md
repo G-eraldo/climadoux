@@ -31,6 +31,6 @@
 
 ## Plan de reprise (19/12/2026, mots-clés Bing + Google)
 - [x] Lot 1, remise au propre (19/12) : 4 rubriques sur une ligne à l’accueil, 6 guides dont purificateur et salle de bain (remplace la PR 14), au moins 3 liens reçus par fiche.
-- [ ] Lot 2, hiver : étoffer `/guides/consommation-chauffage-d-appoint` (« chauffage d’appoint économique », Google 6 600, Bing +181 %) et `/deshumidificateurs` (Google 27 100, Bing +106 %).
+- [x] Lot 2, hiver (rédigé le 19/12/2026) : étoffer `/guides/consommation-chauffage-d-appoint` (« chauffage d’appoint économique », Google 6 600, Bing +181 %) et `/deshumidificateurs` (Google 27 100, Bing +106 %).
 - [ ] Lot 3, avant fin mars : rubrique climatiseurs mobiles (Google 673 000), guides « sans évacuation », « split mobile » et consommation. ASIN et fiches fabricants vérifiés un par un.
 - [ ] Lot 4, avril : ventilateurs et rafraîchisseurs d’air.

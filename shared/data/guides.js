@@ -460,30 +460,63 @@ export const guides = [
   {
     slug: 'consommation-chauffage-d-appoint', category: 'chauffage', featured: true,
     kicker: 'Budget', short: 'Consommation',
-    title: 'Combien consomme un chauffage d’appoint ?',
-    description: 'La formule simple pour estimer la consommation d’un chauffage d’appoint électrique, et les leviers qui la font vraiment baisser.',
-    publishedAt: '2026-11-27', updatedAt: '2026-12-04',
-    answer: 'Consommation (kWh) = puissance (kW) × heures de chauffe effective. Un appareil de 2 000 W qui chauffe une heure à pleine puissance consomme 2 kWh. Multipliez par le prix du kWh indiqué sur votre facture pour obtenir le coût.',
-    products: ['taurus-nepal-1500', 'rowenta-mini-excel-eco-safe'],
+    title: 'Chauffage d’appoint économique : lequel consomme le moins ?',
+    metaTitle: 'Chauffage d’appoint économique : lequel consomme le moins ?',
+    description: 'Consommation en kWh et coût par heure de chaque type de chauffage d’appoint électrique, calcul sur un mois et réglages qui font baisser la facture.',
+    publishedAt: '2026-11-27', updatedAt: '2026-12-19',
+    answer: 'À puissance égale, tous les chauffages d’appoint électriques à résistance consomment autant : 1 000 W pendant une heure, c’est 1 kWh, soit environ 0,20 € au tarif réglementé. Le plus économique est donc celui qui chauffe le moins longtemps : un soufflant pour un quart d’heure, un bain d’huile ou un appareil à inertie avec thermostat pour une soirée.',
+    products: ['taurus-nepal-1500', 'delonghi-radia-s-easytronic', 'rowenta-mini-excel-eco-safe', 'klarstein-heatpal'],
+    sources: [
+      { label: 'EDF — prix du kWh au Tarif Bleu, grille du 1er août 2026 (consultée le 19 décembre 2026)', url: 'https://particulier.edf.fr/fr/accueil/guide-energie/electricite/prix-kwh-electricite.html' },
+      { label: 'ADEME — Les bons gestes pour un chauffage plus économique (12 décembre 2025)', url: 'https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/chauffer/bons-gestes-chauffage-plus-economique' }
+    ],
     body: [
-      { h2: 'Comment calculer la consommation ?' },
-      { p: '**kWh = puissance en kW × nombre d’heures où la résistance chauffe.** 2 000 W = 2 kW. Avec un thermostat, l’appareil ne chauffe pas en continu : une fois la température atteinte, il alterne marche et arrêt. Le temps de chauffe réel est donc souvent inférieur au temps où l’appareil est allumé.' },
-      { table: { head: ['Appareil', 'Durée à pleine puissance', 'Consommation maximale'], rows: [
-        ['Soufflant 2 000 W', '30 min', '1 kWh'],
-        ['Bain d’huile 2 500 W', '3 h', '7,5 kWh'],
-        ['Inertie 1 500 W', '4 h', '6 kWh'],
-        ['Infrarouge 1 300 W', '2 h', '2,6 kWh']
+      { h2: 'Combien coûte une heure de chauffage d’appoint ?' },
+      { p: 'Le calcul tient en une ligne : **puissance en kW × heures de chauffe × prix du kWh**. Le tableau prend les puissances maximales des appareils de notre sélection et le Tarif Bleu d’EDF en option Base, à 0,2001 € TTC le kWh pour 3 et 6 kVA ([grille du 1er août 2026](https://particulier.edf.fr/fr/accueil/guide-energie/electricite/prix-kwh-electricite.html)).' },
+      { table: { head: ['Appareil', 'Puissance max', 'Une heure à pleine puissance', 'Un mois, 2 h par jour'], rows: [
+        ['Panneau rayonnant ([Klarstein HeatPal](/chauffages-d-appoint/klarstein-heatpal))', '1 300 W', '1,3 kWh, soit 0,26 €', '78 kWh, soit 15,61 €'],
+        ['Inertie ([Taurus Nepal 1500](/chauffages-d-appoint/taurus-nepal-1500))', '1 500 W', '1,5 kWh, soit 0,30 €', '90 kWh, soit 18,01 €'],
+        ['Soufflant céramique ([Rowenta Mini Excel](/chauffages-d-appoint/rowenta-mini-excel-eco-safe))', '2 000 W', '2 kWh, soit 0,40 €', '120 kWh, soit 24,01 €'],
+        ['Convecteur ([Rowenta Vectissimo](/chauffages-d-appoint/rowenta-vectissimo))', '2 400 W', '2,4 kWh, soit 0,48 €', '144 kWh, soit 28,81 €'],
+        ['Bain d’huile ([De’Longhi RadiaS](/chauffages-d-appoint/delonghi-radia-s-easytronic))', '2 500 W', '2,5 kWh, soit 0,50 €', '150 kWh, soit 30,02 €']
       ] } },
-      { p: 'Ces chiffres sont des plafonds : avec un thermostat bien réglé, la consommation réelle est plus basse. Pour le coût, utilisez le prix du kWh de votre propre contrat, indiqué sur la facture : il varie selon l’offre et les heures (pleines/creuses).' },
-      { h2: 'Comment faire baisser la facture ?' },
+      { p: 'Les deux heures comptent le temps où la résistance chauffe vraiment, pas le temps où l’appareil est branché. Une fois la pièce à température, le thermostat coupe et relance la chauffe : un bain d’huile allumé quatre heures peut n’en chauffer que deux. Avec l’option Heures Creuses, le même kWh passe à 0,2142 € en heures pleines et à 0,1589 € en heures creuses. Si vous avez une offre de marché, prenez le prix inscrit sur votre facture.' },
+      { h2: 'Existe-t-il un radiateur électrique « basse consommation » ?' },
+      { p: 'Pas au sens où on l’entend pour une ampoule. Un radiateur à résistance transforme déjà toute l’électricité en chaleur : il n’y a pas de perte à supprimer. Un appareil de 500 W consomme deux fois moins qu’un appareil de 1 000 W, mais il chauffe aussi deux fois moins. Dans une pièce froide, il tournera sans s’arrêter et n’atteindra peut-être jamais la température voulue.' },
+      { p: 'La seule exception est la pompe à chaleur, donc le climatiseur réversible. Elle prend une partie de la chaleur dans l’air extérieur et en fournit plus que l’électricité qu’elle consomme. C’est une installation, pas un appareil d’appoint que l’on déplace.' },
+      { callout: 'Les « économies » annoncées sur un emballage viennent de la régulation : thermostat, programmation, détection de fenêtre ouverte. Elles dépendent de votre usage, pas d’un meilleur rendement de la résistance.', title: 'Méfiance avec les « jusqu’à 50 % d’économie »' },
+      { h2: 'Quel type choisir pour consommer moins ?' },
+      { p: 'Puisque le rendement est le même partout, c’est la durée d’usage qui décide.' },
+      { table: { head: ['Votre usage', 'Type adapté', 'Pourquoi'], rows: [
+        ['Moins de 30 minutes, petite pièce', 'Soufflant céramique', 'L’air chauffe tout de suite, vous coupez en partant'],
+        ['Un poste fixe : bureau, canapé', 'Panneau rayonnant', 'Il chauffe la personne en face, sans attendre que toute la pièce monte'],
+        ['Une soirée entière', 'Bain d’huile', 'La chaleur continue après la coupure du thermostat'],
+        ['Tous les jours aux mêmes heures', 'Inertie programmable', 'La programmation évite de chauffer une pièce vide']
+      ] } },
+      { p: 'Dans notre sélection, le [Taurus Nepal 1500](/chauffages-d-appoint/taurus-nepal-1500) est celui qui a la régulation la plus complète : thermostat électronique de 5 à 30 °C, programmation à la semaine et détection de fenêtre ouverte. Il est annoncé pour 14 à 16 m². Pour un séjour, le [De’Longhi RadiaS Easytronic](/chauffages-d-appoint/delonghi-radia-s-easytronic) a un thermostat électronique à 12 températures. Nous n’avons pas mesuré leur consommation : ces choix reposent sur les fiches des fabricants.' },
+      { h2: 'Un chauffage d’appoint fait-il vraiment baisser la facture ?' },
+      { p: 'Pas toujours. L’ADEME classe les radiateurs d’appoint parmi les équipements [à éviter, car très énergivores](https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/chauffer/bons-gestes-chauffage-plus-economique). Si vous devez en utiliser un, elle conseille un modèle électrique rayonnant ou à bain d’huile plutôt qu’un appareil au pétrole ou au gaz, pour des raisons de monoxyde de carbone, d’incendie et de qualité de l’air.' },
       { ul: [
-        '**Le thermostat et la programmation** : chauffer seulement quand la pièce est occupée.',
-        '**La bonne température** : chaque degré en moins compte ; 19 °C est le repère courant pour une pièce de vie.',
-        '**Fermer la porte** de la pièce chauffée.',
-        '**Choisir le bon type** : un soufflant laissé allumé toute la soirée chauffe moins confortablement qu’un appareil à inertie pour la même énergie.'
+        '**Il peut être utile** si vous chauffez une seule pièce quelques heures et que vous baissez le chauffage du reste du logement en même temps.',
+        '**Il alourdit la facture** si vous l’ajoutez à un chauffage central qui continue de tourner au même réglage.',
+        '**Il cache un autre problème** si vous en avez besoin tous les jours dans la même pièce : radiateur mal réglé, courant d’air, isolation insuffisante.'
       ] },
-      { callout: 'Aucun chauffage électrique ne produit plus de chaleur que l’électricité qu’il consomme. Les « économies » annoncées par les fabricants viennent de la régulation (thermostat, détection d’absence, programmation), pas d’un meilleur rendement.', title: 'Méfiance avec les « jusqu’à 50 % d’économie »' },
-      { p: 'Pour appliquer ces repères à une chambre : [chauffer une chambre sans surconsommer](/guides/chauffage-d-appoint-chambre).' }
+      { h2: 'Les réglages qui font baisser la consommation' },
+      { ul: [
+        '**Réglez la bonne température.** L’ADEME recommande 19 °C dans une pièce de vie occupée, 16 à 17 °C quand elle est vide, 17 °C la nuit dans une chambre.',
+        '**Fermez la porte** de la pièce chauffée et bloquez l’air froid en bas des portes qui donnent sur l’extérieur ou le cellier.',
+        '**Fermez volets et rideaux** le soir, sans couvrir l’appareil.',
+        '**Programmez l’arrêt**, surtout pour un soufflant sans programmation : c’est l’oubli qui coûte cher.',
+        '**Surveillez l’humidité.** Une pièce humide paraît plus froide. Si vos vitres ruissellent, commencez par [traiter la condensation](/guides/condensation-fenetre).'
+      ] },
+      { h2: 'Questions fréquentes' },
+      { h3: 'Combien consomme un radiateur de 2 000 W par jour ?' },
+      { p: 'S’il chauffe quatre heures à pleine puissance, 8 kWh, soit environ 1,60 € au Tarif Bleu. Avec un thermostat et une porte fermée, la résistance s’arrête régulièrement et le total baisse.' },
+      { h3: 'Un bain d’huile consomme-t-il moins qu’un soufflant ?' },
+      { p: 'Non, à puissance et durée de chauffe égales. Il est plus agréable sur une longue durée, parce que l’huile continue de restituer sa chaleur pendant les pauses du thermostat. Pour dix minutes, c’est l’inverse : il n’aura pas eu le temps de chauffer.' },
+      { h3: 'Faut-il le laisser allumé toute la journée ?' },
+      { p: 'Non, sauf besoin de hors-gel. Chauffer une pièce vide consomme sans confort. Laissez l’appareil couper, puis relancez-le un peu avant votre retour s’il est programmable.' },
+      { p: 'Pour la pièce où l’on dort, voyez [chauffer une chambre sans surconsommer](/guides/chauffage-d-appoint-chambre). Pour comparer les six modèles, la sélection complète est sur la page [chauffage d’appoint](/chauffages-d-appoint).' }
     ]
   },
 
@@ -617,10 +650,10 @@ export const guides = [
     title: 'Quel déshumidificateur choisir : compresseur ou dessiccation ?',
     metaTitle: 'Quel déshumidificateur choisir ? Compresseur ou dessiccation',
     description: 'Compresseur ou dessiccation, capacité réelle en litres par jour, température de la pièce, consommation : les critères qui comptent pour choisir un déshumidificateur.',
-    publishedAt: '2026-12-15', updatedAt: '2026-12-15',
+    publishedAt: '2026-12-15', updatedAt: '2026-12-19',
     answer: 'Choisissez d’abord selon la température de la pièce. Chauffée, un compresseur est le plus sobre. Froide (cellier, garage, véranda), un modèle à dessiccation garde son efficacité. Comparez ensuite l’extraction publiée à température et humidité égales, pas la capacité affichée dans le nom.',
-    products: ['bosch-dry-2000', 'bosch-dry-4000', 'meaco-dd8l-zambezi', 'delonghi-tasciugo-ariadry-light-dns65'],
-    sources: [SRC.epaMold, { label: 'Meaco — spécifications des modèles DD8L, DD8L Zambezi, Arete Two 10L et 20L', url: 'https://www.meaco.com/products/meaco-dd8l-dehumidifier' }],
+    products: ['meaco-arete-two-20l', 'bosch-dry-2000', 'bosch-dry-4000', 'meaco-dd8l-zambezi', 'delonghi-tasciugo-ariadry-light-dns65'],
+    sources: [SRC.epaMold, { label: 'Meaco — fiche de l’Arete Two 20L, extraction et puissance par température (consultée le 19 décembre 2026)', url: 'https://www.meaco.com/fr/products/meacodry-arete-two-20l-dual-dehumidifier-hepa-air-purifier' }, { label: 'Meaco — spécifications des modèles DD8L et DD8L Zambezi', url: 'https://www.meaco.com/products/meaco-dd8l-dehumidifier' }],
     body: [
       { p: 'En tant que Partenaire Amazon, Le Climat Idéal réalise un bénéfice sur les achats remplissant les conditions requises. Cela ne change pas le prix payé.' },
       { h2: 'Avez-vous vraiment besoin d’un déshumidificateur ?' },
@@ -633,16 +666,15 @@ export const guides = [
         ['Air rejeté', 'Proche de la température de la pièce', 'Un peu plus chaud'],
         ['Poids', 'Plus lourd', 'Plus léger']
       ] } },
-      { p: 'Un exemple chez un même fabricant : le Meaco Arete Two 10L, à compresseur, annonce 152 W et fonctionne de 5 à 35 °C ; le Meaco DD8L Zambezi, à dessiccation, annonce 351 W mais fonctionne dès 1 °C ([spécifications Meaco](https://www.meaco.com/products/meaco-dd8l-zambezi-dehumidifier)).' },
+      { p: 'Un exemple chez un même fabricant, dans les mêmes conditions (20 °C, 60 % d’humidité) : le [Meaco Arete Two 20L](/deshumidificateurs/meaco-arete-two-20l), à compresseur, annonce 8,5 L par jour pour 207 W. Le [Meaco DD8L Zambezi](/deshumidificateurs/meaco-dd8l-zambezi), à dessiccation, annonce 8,3 L pour 351 W. L’eau retirée est presque la même, mais le compresseur en retire environ 1,7 L par kWh contre 1 L.' },
       { h2: 'Lire la capacité en litres par jour' },
-      { p: 'Le chiffre du nom (« 10 L », « 20 L ») est une capacité commerciale, souvent mesurée dans un air chaud et très humide. Dans un logement, l’appareil en retire moins. Les seuls chiffres comparables sont ceux mesurés **dans les mêmes conditions** de température et d’humidité. Exemple avec quatre modèles Meaco, d’après leurs spécifications :' },
-      { table: { head: ['Modèle', 'Technologie', 'Extraction publiée', 'Conditions de mesure'], rows: [
-        ['Meaco Arete Two 10L', 'Compresseur', '6 L/jour', '27 °C, 60 % HR'],
-        ['Meaco Arete Two 20L', 'Compresseur', '12 L/jour', '27 °C, 60 % HR'],
-        ['Meaco DD8L Zambezi', 'Dessiccation', '8,3 L/jour', '20 °C, 60 % HR'],
-        ['Meaco DD8L', 'Dessiccation', '7,5 L/jour', '20 °C, 60 % HR']
+      { p: 'Le chiffre du nom (« 10 L », « 20 L ») est une capacité commerciale, souvent mesurée dans un air chaud et très humide. Meaco publie le détail pour l’Arete Two 20L, et l’écart est net ([fiche Meaco](https://www.meaco.com/fr/products/meacodry-arete-two-20l-dual-dehumidifier-hepa-air-purifier)) :' },
+      { table: { head: ['Arete Two 20L', 'Air à 60 % d’humidité', 'Air à 80 % d’humidité'], rows: [
+        ['Pièce à 10 °C', '3,35 L/jour, 176 W', '5,9 L/jour, 180 W'],
+        ['Pièce à 20 °C', '8,5 L/jour, 207 W', '13,85 L/jour, 217 W'],
+        ['Pièce à 30 °C', '13,9 L/jour, 255 W', '20,45 L/jour, 271 W']
       ] } },
-      { p: 'À noter : les compresseurs sont mesurés à 27 °C, plus chaud que les modèles à dessiccation. À 20 °C, son extraction serait plus basse, alors que celle de la dessiccation varie peu avec la température.' },
+      { p: 'Les « 20 L » du nom ne sont atteints qu’à 30 °C et 80 % d’humidité. Dans un logement à 20 °C et 60 %, l’appareil en retire 8,5 L. À 10 °C, il n’en reste que 3,35 L : c’est pour cela qu’on évite le compresseur dans un garage froid. Avant de comparer deux modèles, vérifiez donc que la température et l’humidité de mesure sont les mêmes.' },
       { h2: 'Les autres critères' },
       { ul: [
         '**Hygrostat** : indispensable pour que l’appareil s’arrête au taux voulu. Sur les modèles Meaco cités, il se règle à partir de 40 %.',
@@ -651,7 +683,7 @@ export const guides = [
         '**Bruit** : pour une chambre, regardez le niveau annoncé au ralenti et préférez un mode nuit.'
       ] },
       { callout: 'Un déshumidificateur ne règle ni une infiltration, ni une remontée capillaire, ni une VMC en panne. Si l’humidité revient dès qu’il s’arrête, faites rechercher la cause.', title: 'Traiter la cause' },
-      { p: 'Les valeurs chiffrées de ce guide viennent des spécifications publiées par Meaco, relevées le 15 décembre 2026. Notre sélection d’appareils disponibles est sur la page [déshumidificateurs](/deshumidificateurs). Aucun appareil n’a été testé : [notre méthode](/methode) explique comment les fiches sont construites.' }
+      { p: 'Les valeurs chiffrées de ce guide viennent des spécifications publiées par Meaco, relevées les 15 et 19 décembre 2026. Notre sélection d’appareils disponibles est sur la page [déshumidificateurs](/deshumidificateurs). Aucun appareil n’a été testé : [notre méthode](/methode) explique comment les fiches sont construites.' }
     ]
   },
 
@@ -768,29 +800,58 @@ export const hubs = {
     ]
   },
   deshumidificateur: {
-    h1: 'Déshumidificateurs',
-    metaTitle: 'Déshumidificateur : comparatif et lequel choisir',
-    description: 'Quatre déshumidificateurs comparés : capacité, surface, bruit, réservoir, compresseur ou dessiccation. Caractéristiques sourcées, appareils non testés.',
-    lead: 'Pièce chauffée : un compresseur, plus sobre. Pièce froide (cellier, garage, véranda) : la dessiccation, qui garde son rendement. Ensuite, choisissez la taille selon la surface.',
-    updatedAt: '2026-12-15',
+    h1: 'Déshumidificateur électrique : lequel choisir ?',
+    metaTitle: 'Déshumidificateur électrique : comparatif et lequel choisir',
+    description: 'Cinq déshumidificateurs comparés : capacité, surface, bruit, réservoir, compresseur ou dessiccation. Caractéristiques sourcées, appareils non testés.',
+    lead: 'Pièce chauffée : un compresseur, plus sobre. Pièce froide (cellier, garage, véranda) : la dessiccation, qui garde son rendement. Ensuite, choisissez la taille selon la surface.',
+    updatedAt: '2026-12-19',
     picks: [
       { label: 'Chambre, petite pièce', slug: 'bosch-dry-2000', why: 'Jusqu’à 24 m², 35 dB(A) annoncés, mode nuit.' },
-      { label: 'Séjour', slug: 'bosch-dry-4000', why: 'Jusqu’à 33 m² et 16 L par jour, même format compact.' },
+      { label: 'Logement chauffé, linge', slug: 'meaco-arete-two-20l', why: '8,5 L par jour annoncés à 20 °C pour 207 W, réservoir de 4,8 L.' },
       { label: 'Pièce froide', slug: 'meaco-dd8l-zambezi', why: 'Dessiccation, fonctionne dès 1 °C.' },
       { label: 'Pièce froide, silence', slug: 'delonghi-tasciugo-ariadry-light-dns65', why: 'Dessiccation à la zéolite, dès 34 dB annoncés.' }
     ],
-    selectionNote: 'Caractéristiques relevées le 15 décembre 2026 sur les pages Bosch, De’Longhi et Meaco. Nous n’avons retenu que des modèles disponibles dont le fabricant publie une fiche détaillée. * Technologie non écrite par Bosch, déduite de la capacité et du poids. Les capacités en litres par jour ne sont pas mesurées dans les mêmes conditions d’une marque à l’autre. Appareils non testés par l’éditeur.',
+    selectionNote: 'Caractéristiques relevées les 15 et 19 décembre 2026 sur les pages Bosch, De’Longhi et Meaco. Nous n’avons retenu que des modèles disponibles dont le fabricant publie une fiche détaillée. * Technologie non écrite par Bosch, déduite de la capacité et du poids. Les capacités en litres par jour ne sont pas mesurées dans les mêmes conditions d’une marque à l’autre. Appareils non testés par l’éditeur.',
     compare: [{ key: 'tech', label: 'Technologie' }, { key: 'capacity', label: 'Extraction annoncée' }, { key: 'surface', label: 'Pièce' }, { key: 'noise', label: 'Bruit' }, { key: 'tank', label: 'Réservoir' }],
     body: [
-      { p: 'Avant d’acheter, **mesurez** l’humidité avec un hygromètre et cherchez la cause : un déshumidificateur traite le symptôme, pas une infiltration ni une ventilation en panne. Les gestes de base sont dans [condensation sur les fenêtres](/guides/condensation-fenetre).' },
-      { ul: ['Pièce chauffée à 18 °C ou plus : compresseur.', 'Cellier, garage, véranda, chambre peu chauffée : dessiccation.', 'Une capacité « 16 L/jour » est un maximum mesuré en air chaud et humide : comptez nettement moins à 20 °C.', 'Pièce très humide : prévoyez une évacuation continue pour ne pas vider le réservoir sans arrêt.'] },
-      { p: 'Le choix entre les deux technologies est détaillé dans le [guide complet](/guides/quel-deshumidificateur-choisir).' }
+      { p: 'Avant d’acheter, **mesurez** l’humidité avec un hygromètre. L’ADEME situe le confort [entre 40 et 60 %](https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/chauffer/bons-gestes-chauffage-plus-economique) et conseille d’aérer cinq minutes matin et soir, même en hiver, puis de vérifier la ventilation. Le déshumidificateur vient après, si l’air reste trop humide.' },
+      { h3: 'Quel déshumidificateur pour quelle pièce ?' },
+      { table: { head: ['Pièce', 'Technologie', 'Modèle de la sélection', 'À savoir'], rows: [
+        ['Chambre jusqu’à 24 m²', 'Compresseur *', '[Bosch Dry 2000](/deshumidificateurs/bosch-dry-2000)', '35 dB(A) annoncés, mode nuit'],
+        ['Séjour jusqu’à 33 m²', 'Compresseur *', '[Bosch Dry 4000](/deshumidificateurs/bosch-dry-4000)', 'Réservoir de 2,5 L : prévoir le tuyau si la pièce est très humide'],
+        ['Logement humide, linge à sécher', 'Compresseur', '[Meaco Arete Two 20L](/deshumidificateurs/meaco-arete-two-20l)', '8,5 L par jour à 20 °C, réservoir de 4,8 L, 15,4 kg'],
+        ['Cellier, garage, véranda', 'Dessiccation', '[Meaco DD8L Zambezi](/deshumidificateurs/meaco-dd8l-zambezi)', 'Fonctionne de 1 à 37 °C'],
+        ['Pièce fraîche où l’on dort', 'Dessiccation', '[De’Longhi DNS65](/deshumidificateurs/delonghi-tasciugo-ariadry-light-dns65)', 'Dès 34 dB, mais 520 W']
+      ] } },
+      { p: 'Un appareil traite la pièce où il se trouve. Pour toute une maison humide, en ajouter un par pièce revient cher et ne règle pas la cause : faites d’abord contrôler la VMC et chercher une infiltration.' },
+      { h3: 'Combien consomme un déshumidificateur électrique ?' },
+      { p: 'Le calcul est le même que pour un chauffage : puissance en kW × heures de marche. Voici le résultat pour huit heures en continu, au [Tarif Bleu option Base](https://particulier.edf.fr/fr/accueil/guide-energie/electricite/prix-kwh-electricite.html) de 0,2001 € TTC le kWh (grille du 1er août 2026).' },
+      { table: { head: ['Modèle', 'Puissance annoncée', 'Huit heures', 'Trente jours à ce rythme'], rows: [
+        ['Meaco Arete Two 20L', '207 W à 20 °C', '1,7 kWh, soit 0,33 €', '50 kWh, soit 9,94 €'],
+        ['Meaco DD8L Zambezi', '351 W', '2,8 kWh, soit 0,56 €', '84 kWh, soit 16,86 €'],
+        ['De’Longhi DNS65', '520 W', '4,2 kWh, soit 0,83 €', '125 kWh, soit 24,97 €'],
+        ['Bosch Dry 2000 et Dry 4000', 'Non publiée par Bosch', '—', '—']
+      ] } },
+      { p: 'C’est un plafond : l’hygrostat arrête l’appareil quand le taux réglé est atteint. Pour comparer deux modèles, regardez les litres retirés par kWh, à température et humidité égales. À 20 °C et 60 % d’humidité, l’Arete Two 20L en retire environ 1,7 par kWh, le Zambezi environ 1. Dans une pièce chauffée, le compresseur est donc nettement plus sobre.' },
+      { h3: 'Faut-il croire les litres par jour annoncés ?' },
+      { p: 'Avec prudence. C’est un maximum, souvent obtenu dans un air chaud et très humide : le Meaco « 20L » retire 20,45 L à 30 °C et 80 % d’humidité, mais 8,5 L à 20 °C et 60 %. Et même dans les conditions du fabricant, l’écart existe : Test Achats a relevé dans ses essais des résultats [inférieurs de 15 % en moyenne](https://www.test-achats.be/maison-energie/deshumidificateur/comment-choisir) à ceux annoncés, et jusqu’à 45 % dans le pire des cas. Gardez une marge si la pièce est très humide.' },
+      { h3: 'Quel déshumidificateur silencieux pour une chambre ?' },
+      { p: 'Le Bosch Dry 2000 annonce 35 dB(A) et un mode nuit, le Dry 4000 38 dB(A). Le De’Longhi DNS65 descend à 34 dB, l’Arete Two à 38 dB et le Zambezi à 41 dB, mais ce sont des minimums, au ralenti. Ces chiffres viennent de marques différentes, sans méthode de mesure commune : un écart de 1 dB ne permet pas de les départager. Le plus sûr est de faire tourner l’appareil en journée, porte fermée, et de le couper au coucher.' },
+      { h3: 'Et pour sécher le linge ?' },
+      { p: 'Les cinq modèles ont un mode linge. Il aide si vous n’avez ni extérieur ni pièce ventilée, mais ce n’est pas une économie : Test Achats a mesuré environ 1 kWh pour sécher 2 kg de linge avec un déshumidificateur, contre 0,56 kWh avec un sèche-linge.' },
+      { h3: 'Réservoir ou évacuation continue ?' },
+      { p: 'Un réservoir de 2,5 à 4,8 L se remplit vite au début, puis l’appareil s’arrête. Si un siphon ou un évier est plus bas que la sortie d’eau, branchez un tuyau : les cinq modèles le permettent. Chez Meaco, il n’est pas fourni.' },
+      { callout: 'Un déshumidificateur ne répare ni une infiltration, ni une remontée d’eau dans les murs, ni une ventilation en panne. S’il doit tourner toute l’année, faites rechercher la cause.', title: 'Ce qu’il ne règle pas' },
+      { p: 'Le choix entre les deux technologies est détaillé dans [compresseur ou dessiccation](/guides/quel-deshumidificateur-choisir). Si l’eau se dépose surtout sur les vitres, lisez [condensation sur les fenêtres](/guides/condensation-fenetre).' }
     ],
     faq: [
-      { q: 'Compresseur ou dessiccation ?', a: 'Compresseur pour une pièce chauffée : il consomme moins. Dessiccation pour une pièce froide : son rendement ne s’effondre pas sous 15 °C, mais il consomme davantage.' },
-      { q: 'Que veut dire « 16 L par jour » ?', a: 'C’est une capacité maximale, souvent mesurée dans un air chaud et très humide. Dans un logement à 20 °C, l’appareil retire nettement moins. Comparez les modèles entre eux, pas avec votre besoin réel.' },
-      { q: 'Quel taux d’humidité viser ?', a: 'Sous 60 %, idéalement entre 30 et 50 % selon l’agence américaine de l’environnement (EPA). Réglez l’appareil dans cette zone pour qu’il s’arrête seul.' },
-      { q: 'Un déshumidificateur remplace-t-il l’aération ?', a: 'Non. Aérer chaque jour renouvelle l’air et évacue l’humidité produite dans le logement. Le déshumidificateur aide quand l’humidité reste trop haute malgré cela.' }
+      { q: 'Un déshumidificateur est-il vraiment efficace ?', a: 'Oui pour faire baisser l’humidité de l’air d’une pièce fermée ou la sécher après un dégât des eaux. Non pour supprimer la cause : une infiltration ou une ventilation en panne ramènera l’humidité dès l’arrêt de l’appareil.' },
+      { q: 'Quels sont les inconvénients d’un déshumidificateur ?', a: 'Le bruit, la consommation électrique, le réservoir à vider et le filtre à nettoyer. Il retire aussi moins d’eau qu’annoncé dans une pièce à 20 °C, car les capacités sont souvent mesurées dans un air plus chaud et plus humide.' },
+      { q: 'Est-ce qu’un déshumidificateur consomme beaucoup d’électricité ?', a: 'En huit heures de marche continue, le Meaco Arete Two 20L (207 W à 20 °C) consomme 1,7 kWh, soit environ 0,33 € au Tarif Bleu d’août 2026. Le DD8L Zambezi, à dessiccation (351 W), en consomme 2,8, soit 0,56 €. L’hygrostat réduit ce total en arrêtant l’appareil au taux réglé.' },
+      { q: 'Compresseur ou dessiccation ?', a: 'Compresseur pour une pièce chauffée : il consomme moins. Dessiccation pour une pièce froide : son rendement ne s’effondre pas sous 15 °C, mais il consomme davantage.' },
+      { q: 'Quel taux d’humidité régler ?', a: 'Autour de 50 %. L’ADEME situe le confort entre 40 et 60 %, et l’agence américaine de l’environnement (EPA) conseille de rester sous 60 %. Plus vous visez bas, plus l’appareil tourne et consomme.' },
+      { q: 'Déshumidificateur électrique ou absorbeur d’humidité ?', a: 'L’absorbeur à recharge ne consomme pas d’électricité, mais ne convient qu’à un petit volume fermé, comme un placard. Pour une pièce entière, il faut un appareil électrique avec hygrostat.' },
+      { q: 'Un déshumidificateur remplace-t-il l’aération ?', a: 'Non. Aérer renouvelle l’air, ce que le déshumidificateur ne fait pas. Coupez-le et ouvrez les fenêtres cinq minutes matin et soir, puis refermez avant de le relancer.' }
     ]
   },
   humidificateur: {
