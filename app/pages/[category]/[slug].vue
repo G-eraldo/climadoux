@@ -24,7 +24,7 @@ const affiliateLinks = Boolean(useRuntimeConfig().public.amazonTag)
 const faq = productFaq(product)
 usePageSeo({
   title: product.seoTitle || (product.name.length > 34 ? product.name : `${product.name} : fiche et limites`),
-  description: `${product.name} (${product.type}) : ${product.bestFor}`.slice(0, 158),
+  description: `${product.name} (${product.type}) : ${product.bestFor}`,
   path,
   breadcrumbs: [[cat.label, `/${cat.slug}`], [product.name, path]],
   jsonLd: [{ '@type': 'FAQPage', mainEntity: faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }]
@@ -69,6 +69,9 @@ usePageSeo({
       <article class="min-w-0">
         <h2 class="text-[1.6rem] font-semibold tracking-[-0.02em]">Que vaut le {{ product.name }} ?</h2>
         <ContentBlocks class="mt-4" :blocks="product.verdict" />
+        <NuxtLink v-if="cat.key === 'chauffage'" to="/guides/consommation-chauffage-d-appoint" class="mt-4 inline-block font-medium underline underline-offset-4">
+          Calculer le coût pour ma durée de chauffe
+        </NuxtLink>
         <!-- Sous lg, l'encadré latéral passe après la FAQ : bouton juste après l'avis. -->
         <div class="mt-6 flex flex-wrap items-center gap-3 lg:hidden" data-link-location="apres_avis">
           <AmazonButton :asin="product.asin" />

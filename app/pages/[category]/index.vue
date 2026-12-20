@@ -49,7 +49,7 @@ usePageSeo({
       <AffiliateDisclosure class="mb-8 max-w-3xl" />
       <section v-if="picks.length" aria-labelledby="en-bref">
         <h2 id="en-bref" class="text-[clamp(1.4rem,2.6vw,1.8rem)] font-semibold tracking-[-0.025em]">En bref : notre choix selon votre cas</h2>
-        <p class="mt-1.5 text-sm text-muted">Choix fondés sur les caractéristiques publiées par les fabricants, pas sur un essai.</p>
+        <p class="mt-1.5 text-sm text-muted">Sélection sur fiches techniques et marchandes, sans essai de notre part.</p>
         <div class="mt-5 grid gap-4 sm:grid-cols-2" :class="picks.length > 3 ? 'lg:grid-cols-4' : 'lg:grid-cols-3'">
           <div v-for="p in picks" :key="p.slug" class="flex flex-col rounded-[var(--radius-card)] bg-surface p-5 shadow-card">
             <p class="text-xs font-semibold uppercase tracking-[0.08em]" :style="{ color: cat.color }">{{ p.label }}</p>
@@ -98,7 +98,7 @@ usePageSeo({
             </tbody>
           </table>
         </div>
-        <p class="mt-3 text-xs text-muted">« — » : donnée non publiée par le fabricant. Les valeurs viennent des fiches officielles citées sur chaque page produit.</p>
+        <p class="mt-3 text-xs text-muted">Le tiret « — » indique une donnée absente de la source consultée. Chaque fiche produit précise sa source et la date de vérification.</p>
       </section>
 
       <section id="choisir" class="mt-20 grid scroll-mt-24 gap-12 lg:grid-cols-[minmax(0,1fr)_18rem]">

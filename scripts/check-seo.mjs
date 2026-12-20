@@ -2,6 +2,7 @@
 // et vérifie : statut 200, un seul H1, title (≤ 65 car.), meta description, canonical, robots indexable,
 // liens Amazon en rel=sponsored. Usage : pnpm build && pnpm check:seo
 import { spawn } from 'node:child_process'
+import { productBySlug } from '../shared/data/products.js'
 
 const PORT = 3999
 const base = `http://localhost:${PORT}`
@@ -32,6 +33,11 @@ try {
     else if (title.length > 65) errors.push(`${path} : title long (${title.length}) « ${title} »`)
     if (h1 !== 1) errors.push(`${path} : ${h1} H1`)
     if (desc.length < 50 || desc.length > 170) errors.push(`${path} : description ${desc.length} car.`)
+    const product = productBySlug(path.split('/').at(-1))
+    if (product && !desc.endsWith(product.bestFor)) errors.push(`${path} : description de fiche incomplète`)
+    if (product?.category === 'chauffage' && !html.includes('href="/guides/consommation-chauffage-d-appoint"')) {
+      errors.push(`${path} : lien vers le calcul du coût manquant`)
+    }
     if (canonical !== base + path) errors.push(`${path} : canonical ${canonical}`)
     const legal = ['/mentions-legales', '/confidentialite'].includes(path)
     if (!legal && !robots.startsWith('index')) errors.push(`${path} : robots ${robots}`)
