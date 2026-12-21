@@ -7,9 +7,10 @@ const props = defineProps({
   lead: { type: String, default: '' },
   path: { type: String, required: true },
   description: { type: String, required: true },
-  noindex: { type: Boolean, default: false }
+  noindex: { type: Boolean, default: false },
+  jsonLd: { type: Array, default: () => [] }
 })
-usePageSeo({ title: props.metaTitle || props.title, description: props.description, path: props.path, noindex: props.noindex, breadcrumbs: [[props.title, props.path]] })
+usePageSeo({ title: props.metaTitle || props.title, description: props.description, path: props.path, noindex: props.noindex, jsonLd: props.jsonLd, breadcrumbs: [[props.title, props.path]] })
 </script>
 <template>
   <div class="mx-auto max-w-3xl px-5 pt-8 sm:px-8">

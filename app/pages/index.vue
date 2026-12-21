@@ -8,7 +8,7 @@ const featuredGuides = [...guides.filter(g => g.featured), guideBySlug('chauffag
 const counts = Object.fromEntries(categories.map(c => [c.key, productsByCategory(c.key).length]))
 
 usePageSeo({
-  title: site.name,
+  title: 'Chauffage, humidité, purification de l’air',
   description: site.description,
   path: '/',
   jsonLd: [
@@ -76,8 +76,8 @@ usePageSeo({
           <h2 class="text-[clamp(1.6rem,3vw,2.2rem)] font-semibold tracking-[-0.03em]">Comment on travaille</h2>
         </div>
         <div>
-          <p class="font-semibold">Les chiffres du fabricant, sourcés</p>
-          <p class="mt-2 text-sm leading-relaxed text-white/70">Puissance, débit, CADR, bruit : chaque valeur renvoie à la fiche officielle et à sa date de vérification.</p>
+          <p class="font-semibold">Des chiffres sourcés et datés</p>
+          <p class="mt-2 text-sm leading-relaxed text-white/70">Puissance, débit, CADR, bruit : chaque fiche indique sa source, fabricant ou marchand, et sa date de vérification.</p>
         </div>
         <div>
           <p class="font-semibold">Pas de faux tests</p>

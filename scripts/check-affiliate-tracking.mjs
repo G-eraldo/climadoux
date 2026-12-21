@@ -217,9 +217,11 @@ try {
   s = await newPage(browser, on.base)
   await s.page.goto(on.base + product, { waitUntil: 'networkidle' })
   await s.page.getByRole('button', { name: 'Accepter' }).click()
-  const other = await s.page.locator('main a[href^="/chauffages-d-appoint/"]:not([rel~="sponsored"])').evaluateAll(l => l.map(a => a.getAttribute('href')).find(h => h !== location.pathname))
+  // Hors .prose-cd : les liens des textes éditoriaux rechargent la page, ce scénario teste la navigation interne.
+  const internal = 'main a[href^="/chauffages-d-appoint/"]:not([rel~="sponsored"]):not(.prose-cd a)'
+  const other = await s.page.locator(internal).evaluateAll(l => l.map(a => a.getAttribute('href')).find(h => h !== location.pathname))
   const n8 = await s.page.evaluate(() => (window.dataLayer || []).filter(a => a[1] === 'page_view').length)
-  await s.page.locator(`main a[href="${other}"]`).first().click()
+  await s.page.locator(`${internal}[href="${other}"]`).first().click()
   await s.page.waitForFunction(n => (window.dataLayer || []).filter(a => a[1] === 'page_view').length > n, n8)
   await s.page.waitForTimeout(500)
   assert.equal(await s.page.evaluate(() => (window.dataLayer || []).filter(a => a[1] === 'page_view').length), n8 + 1, 'exactement une page vue de plus')

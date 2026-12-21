@@ -6,6 +6,7 @@ const SRC = {
   dns65: { label: 'De’Longhi — DNS65, données techniques', url: 'https://www.delonghi.com/fr-fr/p/tasciugo-ariadry-light-dns65-tasciugo-ariadry-light-dehumidifier/DNS65.html?pid=0148112605' },
   aeration: { label: 'Ministère de la Transition écologique — Qualité de l’air intérieur (aérer au moins 10 minutes par jour)', url: 'https://www.ecologie.gouv.fr/politiques-publiques/qualite-lair-interieur' },
   epaMold: { label: 'US EPA — A Brief Guide to Mold, Moisture and Your Home (humidité idéale 30 à 50 %, sous 60 %)', url: 'https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home' },
+  ademe: { label: 'ADEME — Bons gestes de chauffage (confort entre 40 et 60 % d’humidité)', url: 'https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/chauffer/bons-gestes-chauffage-plus-economique' },
   epaHumid: { label: 'US EPA — Use and Care of Home Humidifiers (eau, poussière blanche, nettoyage)', url: 'https://www.epa.gov/indoor-air-quality-iaq/use-and-care-home-humidifiers' },
   epaCleaners: { label: 'US EPA — Guide to Air Cleaners in the Home (CADR, HEPA, charbon actif)', url: 'https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home' },
   aham: { label: 'AHAM Verifide — programme de certification du CADR', url: 'https://ahamverifide.org/' }
@@ -576,19 +577,22 @@ export const guides = [
     kicker: 'Comprendre', short: 'Taux d’humidité idéal',
     title: 'Quel taux d’humidité dans une maison ?',
     description: 'Le taux d’humidité à viser en intérieur, comment le mesurer et que faire quand l’air est trop sec ou trop humide.',
-    publishedAt: '2026-11-27', updatedAt: '2026-12-20',
-    answer: 'Visez entre 30 et 50 % d’humidité relative, et restez sous 60 % : au-delà, moisissures et acariens se développent plus facilement (recommandation de l’EPA). Mesurez avec un hygromètre avant d’acheter un humidificateur ou un déshumidificateur.',
+    publishedAt: '2026-11-27', updatedAt: '2026-12-21',
+    answer: 'Visez entre 40 et 50 % d’humidité relative, et restez sous 60 % : au-delà, moisissures et acariens se développent plus facilement. Mesurez avec un hygromètre avant d’acheter un humidificateur ou un déshumidificateur.',
     products: ['levoit-dual-200s', 'stadler-form-oskar'],
-    sources: [SRC.epaMold, SRC.aeration],
+    sources: [SRC.epaMold, SRC.ademe, SRC.aeration],
     body: [
       { h2: 'Quel taux d’humidité viser ?' },
       { table: { head: ['Humidité relative', 'Ce qui se passe', 'Que faire'], rows: [
         ['Moins de 30 %', 'Air sec : gorge et peau irritées, électricité statique, bois qui travaille', 'Humidifier, sans dépasser 50 %'],
-        ['30 à 50 %', 'Zone recommandée par l’EPA', 'Rien, sinon aérer chaque jour'],
-        ['50 à 60 %', 'Acceptable, à surveiller', 'Aérer, vérifier la ventilation'],
+        ['30 à 40 %', 'Convient selon l’EPA, un peu sec selon l’ADEME', 'Rien si vous ne ressentez pas de gêne'],
+        ['40 à 50 %', 'Convient selon l’EPA et l’ADEME', 'Rien, sinon aérer chaque jour'],
+        ['50 à 60 %', 'Convient selon l’ADEME, à surveiller selon l’EPA', 'Aérer, vérifier la ventilation'],
         ['Plus de 60 %', 'Condensation, moisissures, acariens favorisés', 'Ventiler, chercher la cause, [déshumidifier](/guides/quel-deshumidificateur-choisir) si besoin']
       ] } },
-      { h2: 'Comment mesurer l’humidité ?' },
+      { h2: 'Pourquoi lit-on 30 à 50 % ou 40 à 60 % ?' },
+      { p: 'Les deux repères existent. L’agence américaine de l’environnement ([EPA](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)) cherche surtout à éviter les moisissures : elle conseille 30 à 50 %, et moins de 60 % dans tous les cas. L’[ADEME](https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/chauffer/bons-gestes-chauffage-plus-economique) parle de confort et retient 40 à 60 %. **Entre 40 et 50 %, vous respectez les deux.** Si vos vitres ruissellent, visez le bas de cette plage.' },
+      { h2: 'Comment mesurer l’humidité ?' },
       { p: 'Un hygromètre se place à hauteur d’homme, loin d’une fenêtre, d’un radiateur ou de la salle de bain. Relevez-le à différents moments : l’humidité varie avec la cuisine, les douches, le séchage du linge et le chauffage.' },
       { h2: 'Pourquoi l’air est-il si sec en hiver ?' },
       { p: 'L’air froid extérieur contient peu d’eau. Une fois réchauffé à l’intérieur, son humidité relative chute. C’est pourquoi l’air paraît souvent plus sec quand le chauffage tourne fort.' },
@@ -807,12 +811,13 @@ export const guides = [
 // Pages rubriques (hubs).
 export const hubs = {
   chauffage: {
-    h1: 'Chauffage d’appoint : lequel choisir pour votre pièce',
-    metaTitle: 'Chauffage d’appoint : lequel choisir pour votre pièce',
-    description: 'Soufflant, bain d’huile, convecteur, inertie, infrarouge : six chauffages d’appoint comparés sur leurs caractéristiques officielles, avec leurs limites.',
-    lead: 'Six appareils, cinq technologies. Le bon choix dépend surtout de la durée pendant laquelle vous allez chauffer.',
-    updatedAt: '2026-12-20',
+    h1: 'Chauffage d’appoint : lequel choisir selon votre durée d’usage ?',
+    metaTitle: 'Chauffage d’appoint : lequel choisir selon la durée',
+    description: 'Un quart d’heure le matin ou toute la soirée ? Six chauffages d’appoint électriques comparés selon la durée d’usage, la puissance et les limites.',
+    lead: 'Moins d’une heure : un soufflant céramique. Toute la soirée : un bain d’huile. Tous les jours à heures fixes : un radiateur à inertie programmable.',
+    updatedAt: '2026-12-21',
     picks: [
+      { label: 'Moins d’une heure', slug: 'rowenta-intense-comfort-aqua', why: 'Soufflant céramique, 1 000 ou 2 000 W, 2 kg : chaleur immédiate, qui retombe à l’arrêt.' },
       { label: 'Séjour, toute la soirée', slug: 'delonghi-radia-s-easytronic', why: 'Bain d’huile 2 500 W, thermostat électronique : chaleur douce, stable et silencieuse.' },
       { label: 'Petite pièce, tous les jours', slug: 'taurus-nepal-1500', why: 'Inertie 1 500 W programmable à la semaine, détection de fenêtre ouverte.' }
     ],
@@ -856,11 +861,11 @@ export const hubs = {
     ]
   },
   deshumidificateur: {
-    h1: 'Déshumidificateur électrique : lequel choisir ?',
-    metaTitle: 'Déshumidificateur électrique : comparatif et lequel choisir',
-    description: 'Cinq déshumidificateurs comparés : capacité, surface, bruit, réservoir, compresseur ou dessiccation. Caractéristiques sourcées, appareils non testés.',
+    h1: 'Déshumidificateur : lequel choisir pour votre pièce ?',
+    metaTitle: 'Déshumidificateur : lequel choisir pour chaque pièce ?',
+    description: 'Chambre, séjour, cellier froid ou linge : cinq déshumidificateurs comparés, avec bruit, réservoir et coût pour huit heures.',
     lead: 'Pièce chauffée : un compresseur, plus sobre. Pièce froide (cellier, garage, véranda) : la dessiccation, qui garde son rendement. Ensuite, choisissez la taille selon la surface.',
-    updatedAt: '2026-12-20',
+    updatedAt: '2026-12-21',
     picks: [
       { label: 'Chambre, petite pièce', slug: 'bosch-dry-2000', why: 'Jusqu’à 24 m², 35 à 38 dB(A), ventilation réduite en mode Nuit.' },
       { label: 'Logement chauffé, linge', slug: 'meaco-arete-two-20l', why: '8,5 L par jour annoncés à 20 °C et 60 % d’humidité pour 207 W, réservoir de 4,8 L.' },
@@ -914,17 +919,17 @@ export const hubs = {
     ]
   },
   humidificateur: {
-    h1: 'Humidificateurs d’air',
-    metaTitle: 'Humidificateur d’air : comparatif et guide d’achat',
-    description: 'Ultrasons, évaporation ou vapeur : six humidificateurs comparés sur débit, réservoir, surface et bruit, avec leurs contraintes d’entretien.',
-    lead: 'Air sec du chauffage, gorge irritée au réveil ? Visez 30 à 50 % d’humidité, et choisissez la technologie selon votre eau et votre tolérance à l’entretien.',
-    updatedAt: '2026-12-20',
+    h1: 'Humidificateur d’air : lequel choisir pour votre pièce ?',
+    metaTitle: 'Humidificateur d’air : comparatif de 6 modèles par pièce',
+    description: 'Chambre, eau calcaire ou grand séjour : six humidificateurs comparés sur le réservoir, la surface, le bruit et l’entretien. Appareils non testés.',
+    lead: 'Air sec du chauffage, gorge irritée au réveil ? Visez 40 à 50 % d’humidité, et choisissez la technologie selon votre eau et votre tolérance à l’entretien.',
+    updatedAt: '2026-12-21',
     picks: [
       { label: 'Chambre', slug: 'levoit-dual-200s', why: 'Brume régulée par capteur. Levoit indique 19 dB dans la présentation et 28 dB dans les caractéristiques.' },
       { label: 'Eau calcaire', slug: 'philips-humidificateur-2000-hu2510', why: 'Évaporation, pas de poussière blanche, débit publié de 190 ml/h.' },
       { label: 'Hygiène avant tout', slug: 'boneco-s250', why: 'Vapeur chaude : l’eau est bouillie, aucun filtre. Consomme davantage.' }
     ],
-    selectionNote: 'Fiches marchandes consultées le 27 novembre 2026. Données des Levoit Classic 160, Dual 200S et Philips HU2510/10 revues chez les fabricants le 19 décembre. Appareils non testés par l’éditeur.',
+    selectionNote: 'Fiches marchandes consultées le 27 novembre 2026. Données revues auprès des fabricants pour les Levoit Classic 160, Dual 200S et Philips HU2510/10 le 19 décembre, puis pour l’Oskar et l’OasisMist le 21 décembre. Appareils non testés par l’éditeur.',
     compare: [{ key: 'tech', label: 'Technologie' }, { key: 'tank', label: 'Réservoir' }, { key: 'surface', label: 'Surface annoncée' }, { key: 'noise', label: 'Bruit annoncé' }, { key: 'hygro', label: 'Hygrostat' }],
     body: [
       { p: 'Avant tout, **mesurez** l’humidité avec un hygromètre : si elle est déjà au-dessus de 50 %, un humidificateur n’est pas la solution.' },
@@ -938,7 +943,7 @@ export const hubs = {
       { p: 'Les trois technologies sont comparées en détail dans le [guide complet](/guides/quel-humidificateur-choisir), et les gestes d’hygiène dans [entretenir un humidificateur](/guides/entretenir-humidificateur).' }
     ],
     faq: [
-      { q: 'Quel taux d’humidité viser ?', a: 'Entre 30 et 50 %, et toujours sous 60 % selon l’agence américaine de l’environnement (EPA). Au-delà, moisissures et acariens sont favorisés.' },
+      { q: 'Quel taux d’humidité viser ?', a: 'Entre 40 et 50 %. C’est la zone commune aux deux repères : 30 à 50 % pour l’agence américaine de l’environnement (EPA), 40 à 60 % pour l’ADEME. Au-delà de 60 %, moisissures et acariens sont favorisés.' },
       { q: 'Qu’est-ce que la poussière blanche ?', a: 'Les minéraux de l’eau du robinet, dispersés par les humidificateurs à ultrasons, qui se déposent sur les meubles. Une eau peu minéralisée ou un modèle à évaporation l’évite.' },
       { q: 'Peut-on mettre des huiles essentielles ?', a: 'Uniquement dans le compartiment ou le tampon prévu par le fabricant, jamais dans le réservoir sauf mention explicite de la notice.' },
       { q: 'Un humidificateur dans la chambre d’un bébé ?', a: 'Demandez l’avis d’un professionnel de santé. Si vous en utilisez un, évitez la vapeur chaude à portée de main, et respectez strictement le nettoyage quotidien.' }
@@ -949,13 +954,13 @@ export const hubs = {
     metaTitle: 'Purificateur d’air : comparatif CADR et guide',
     description: 'Six purificateurs d’air HEPA comparés sur leur CADR réel, leur filtre et leur bruit, avec la surface qu’ils peuvent vraiment traiter.',
     lead: 'Pollens, poussière, animaux : un purificateur se choisit d’après son CADR. Nous recalculons la surface conseillée pour que vous compariez sur une même base.',
-    updatedAt: '2026-11-28',
+    updatedAt: '2026-12-21',
     picks: [
       { label: 'Chambre', slug: 'philips-purificateur-900-ac0950', why: 'CADR 250 m³/h, 20,5 dB au ralenti, HEPA + charbon actif.' },
       { label: 'Séjour moyen', slug: 'xiaomi-smart-air-purifier-4-lite', why: 'CADR 360 m³/h, filtre H13 3-en-1, capteurs PM2.5.' },
       { label: 'Grande pièce, pollens', slug: 'xiaomi-smart-air-purifier-4-pro', why: 'CADR 500 m³/h, le plus élevé de la sélection, capteurs PM2.5 et PM10.' }
     ],
-    selectionNote: 'CADR et caractéristiques relevés le 27 novembre 2026. * Surface conseillée calculée par nos soins pour 5 renouvellements d’air par heure sous 2,5 m de plafond.',
+    selectionNote: 'CADR et caractéristiques relevés le 27 novembre 2026, complétés le 21 décembre avec les documents des fabricants. Appareils non testés par l’éditeur. * Surface conseillée calculée par nos soins pour 5 renouvellements d’air par heure sous 2,5 m de plafond.',
     compare: [{ key: 'cadr', label: 'CADR' }, { key: 'surface', label: 'Surface conseillée *' }, { key: 'filter', label: 'Filtre' }, { key: 'noise', label: 'Bruit au ralenti' }],
     body: [
       { p: 'Calculez le **CADR nécessaire** : surface × hauteur sous plafond × 5. Puis choisissez le filtre et le niveau de bruit selon la pièce.' },
@@ -988,7 +993,7 @@ export function productFaq(p) {
     return [
       ...(p.faq || []),
       { q: `Pour quelle surface le ${p.name} est-il prévu ?`, a: `${t.surface} selon le fabricant, avec un réservoir de ${t.tank}.` },
-      { q: `Le ${p.name} s’arrête-t-il au bon taux d’humidité ?`, a: t.hygro === 'Oui' ? 'Oui : il dispose d’un hygrostat ou d’un capteur d’humidité qui régule son fonctionnement.' : 'La fiche ne confirme pas d’hygrostat. Utilisez un hygromètre pour rester entre 30 et 50 % d’humidité.' },
+      { q: `Le ${p.name} s’arrête-t-il au bon taux d’humidité ?`, a: t.hygro === 'Oui' ? 'Oui : il dispose d’un hygrostat ou d’un capteur d’humidité qui régule son fonctionnement.' : 'La fiche ne confirme pas d’hygrostat. Utilisez un hygromètre pour rester entre 40 et 50 % d’humidité.' },
       { q: `Quelle technologie utilise le ${p.name} ?`, a: `${t.tech}. Les modèles à ultrasons peuvent laisser une poussière blanche avec une eau calcaire ; l’évaporation et la vapeur l’évitent.` },
       tested
     ]

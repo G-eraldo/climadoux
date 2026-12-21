@@ -39,7 +39,7 @@ usePageSeo({
         <p class="mt-5 max-w-2xl text-lg leading-relaxed text-ink/75 sm:text-xl">{{ hub.lead }}</p>
         <p class="mt-4 text-sm text-muted">Mis à jour le {{ updated }} par <NuxtLink to="/a-propos" class="underline underline-offset-2 hover:text-ink">{{ site.publisher.name }}</NuxtLink></p>
         <div class="mt-7 flex flex-wrap gap-2">
-          <a href="#selection" class="press rounded-full bg-ink px-5 py-2.5 text-sm font-medium text-white">Voir la sélection</a>
+          <a href="#en-bref" class="press rounded-full bg-ink px-5 py-2.5 text-sm font-medium text-white">Voir notre choix</a>
           <a href="#choisir" class="press rounded-full bg-surface px-5 py-2.5 text-sm font-medium shadow-card">Comment choisir</a>
         </div>
       </div>
@@ -48,7 +48,7 @@ usePageSeo({
     <div class="mx-auto max-w-6xl px-5 sm:px-8">
       <AffiliateDisclosure class="mb-8 max-w-3xl" />
       <section v-if="picks.length" aria-labelledby="en-bref">
-        <h2 id="en-bref" class="text-[clamp(1.4rem,2.6vw,1.8rem)] font-semibold tracking-[-0.025em]">En bref : notre choix selon votre cas</h2>
+        <h2 id="en-bref" class="scroll-mt-24 text-[clamp(1.4rem,2.6vw,1.8rem)] font-semibold tracking-[-0.025em]">En bref : notre choix selon votre cas</h2>
         <p class="mt-1.5 text-sm text-muted">Sélection sur fiches techniques et marchandes, sans essai de notre part.</p>
         <div class="mt-5 grid gap-4 sm:grid-cols-2" :class="picks.length > 3 ? 'lg:grid-cols-4' : 'lg:grid-cols-3'">
           <div v-for="p in picks" :key="p.slug" class="flex flex-col rounded-[var(--radius-card)] bg-surface p-5 shadow-card">

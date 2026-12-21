@@ -23,7 +23,7 @@ const sourceHref = isAmazonSource ? (amazonUrl(product.asin, useRuntimeConfig().
 const affiliateLinks = Boolean(useRuntimeConfig().public.amazonTag)
 const faq = productFaq(product)
 usePageSeo({
-  title: product.seoTitle || (product.name.length > 34 ? product.name : `${product.name} : fiche et limites`),
+  title: product.seoTitle,
   description: `${product.name} (${product.type}) : ${product.bestFor}`,
   path,
   breadcrumbs: [[cat.label, `/${cat.slug}`], [product.name, path]],
@@ -36,7 +36,8 @@ usePageSeo({
     <Crumbs :items="[{ label: cat.label, to: `/${cat.slug}` }, { label: product.name }]" />
 
     <section class="mt-6 grid items-center gap-8 md:grid-cols-[1.05fr_1fr] md:gap-12">
-      <figure class="overflow-hidden rounded-[2rem] bg-surface shadow-card">
+      <!-- Mobile : la réponse avant l’illustration générique. -->
+      <figure class="max-md:order-last overflow-hidden rounded-[2rem] bg-surface shadow-card">
         <div class="aspect-[4/3]"><ProductArt :kind="product.category" :tint="cat.tint" :color="cat.color" /></div>
         <figcaption class="px-5 pb-4 text-xs text-muted">Illustration générique, pas une photo du modèle.</figcaption>
       </figure>

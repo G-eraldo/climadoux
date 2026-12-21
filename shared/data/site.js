@@ -2,7 +2,6 @@
 export const site = {
   name: 'Le Climat Idéal',
   domain: 'leclimatideal.fr',
-  tagline: 'Le bon air, à la bonne température.',
   description: 'Guides d’achat et fiches claires pour choisir un humidificateur, un déshumidificateur, un chauffage d’appoint ou un purificateur d’air adapté à votre pièce.',
   themeColor: '#faf7f2',
   publisher: {
@@ -16,9 +15,9 @@ export const site = {
     phoneHref: '+33767265366'
   },
   host: {
-    name: 'IONOS SARL',
-    address: '7 place de la Gare, BP 70109, 57200 Sarreguemines Cedex, France',
-    phone: '0805 54 21 80'
+    name: 'Vercel Inc.',
+    address: '440 N Barranca Avenue #4133, Covina, CA 91723, États-Unis',
+    email: 'privacy@vercel.com'
   }
 }
 
@@ -43,7 +42,7 @@ export const categories = [
     pillarGuide: 'quel-humidificateur-choisir',
     color: '#2f6fb3',
     tint: '#e4eef9',
-    pitch: 'Air sec du chauffage, nez irrité, bois qui craque : viser 30 à 50 % d’humidité.'
+    pitch: 'Air sec du chauffage, nez irrité, bois qui craque : viser 40 à 50 % d’humidité.'
   },
   {
     key: 'purificateur',
@@ -83,4 +82,4 @@ export const legalLinks = [
 
 // Date affichée (attribut updated-at) des pages institutionnelles, reprise comme lastmod du sitemap.
 // check-content.mjs vérifie que chaque page affiche bien cette date : pas de copie qui diverge.
-export const pageUpdatedAt = { '/a-propos': '2026-12-15', '/methode': '2026-12-15', '/affiliation': '2026-11-29' }
+export const pageUpdatedAt = { '/a-propos': '2026-12-21', '/methode': '2026-12-15', '/affiliation': '2026-11-29' }
