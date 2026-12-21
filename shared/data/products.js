@@ -263,7 +263,7 @@ const raw = [
     strengths: ['Bon CADR pour une pièce de vie', 'Filtre H13 clairement indiqué', 'Capteurs complets'],
     limits: ['Plus bruyant au ralenti que les modèles de chambre', 'Filtre à remplacer assez souvent', 'Dépend de l’appli Xiaomi pour les réglages avancés'],
     verdict: [
-      { p: 'Pour dormir, il y a plus discret : la fiche marchande annonce 33,4 dB au minimum, contre 20,5 dB pour le [Philips 900](/purificateurs-d-air/philips-purificateur-900-ac0950). Il est plus à sa place dans un séjour, où son débit de 360 m³/h fait la différence.' },
+      { p: 'Pour dormir, il y a plus discret : [Xiaomi annonce 33,4 dB(A) en mode nuit](https://www.mi.com/fr/product/xiaomi-smart-air-purifier-4-lite/), contre 20,5 dB pour le [Philips 900](/purificateurs-d-air/philips-purificateur-900-ac0950). Il est plus à sa place dans un séjour, où son débit de 360 m³/h fait la différence.' },
       { p: '[Xiaomi indique 25 à 43 m²](https://www.mi.com/fr/product/xiaomi-smart-air-purifier-4-lite/specs/). Pour cinq renouvellements d’air par heure, comptez plutôt **29 m²**. À 33 W en continu, un mois coûte environ 4,75 €, sans compter le filtre, à changer tous les 6 à 12 mois. Au-delà de 30 m², regardez le [4 Pro](/purificateurs-d-air/xiaomi-smart-air-purifier-4-pro).' }
     ]
   },
@@ -289,14 +289,14 @@ const raw = [
     sourceUrl: 'https://www.mi.com/fr/product/xiaomi-smart-air-purifier-4-pro/specs/', sourceLabel: 'Xiaomi France, Smart Air Purifier 4 Pro, et fiche Amazon.fr consultée le 27 novembre', checkedAt: '2026-12-21',
     type: 'HEPA + charbon, haut débit',
     bestFor: 'Pour un grand séjour, avec un débit d’air purifié de 500 m³/h et un filtre à charbon.',
-    keySpecs: [['CADR', '500 m³/h'], ['Capteurs', 'PM2.5 + PM10'], ['Bruit maxi', '65 dB(A)'], ['Conso.', '50 W']],
-    table: { cadr: '500 m³/h', surface: '≈ 40 m² *', filter: 'HEPA + charbon', noise: '—' },
-    specs: [['Filtration', 'Préfiltre + filtre haute efficacité + charbon actif, ioniseur'], ['CADR particules', '500 m³/h'], ['Surface annoncée', '35 à 60 m² selon Xiaomi (104 m² dans les points clés de la fiche marchande)'], ['Capteurs', 'PM2.5 laser et PM10'], ['Niveau sonore maxi', '65 dB(A) selon Xiaomi'], ['Poids', '6,8 kg'], ['Consommation', '50 W'], ['Connectivité', 'Appli Xiaomi Home'], ['Certification', 'TÜV Allergy Care']],
+    keySpecs: [['CADR', '500 m³/h'], ['Capteurs', 'PM2.5 + PM10'], ['Bruit en mode nuit', '33,7 dB(A)'], ['Conso.', '50 W']],
+    table: { cadr: '500 m³/h', surface: '≈ 40 m² *', filter: 'HEPA + charbon', noise: '33,7 dB(A)' },
+    specs: [['Filtration', 'Préfiltre + filtre haute efficacité + charbon actif, ioniseur'], ['CADR particules', '500 m³/h'], ['Surface annoncée', '35 à 60 m² selon Xiaomi (104 m² dans les points clés de la fiche marchande)'], ['Capteurs', 'PM2.5 laser et PM10'], ['Niveau sonore', '33,7 dB(A) en mode nuit, 65 dB(A) au maximum, selon Xiaomi'], ['Poids', '6,8 kg'], ['Consommation', '50 W'], ['Connectivité', 'Appli Xiaomi Home'], ['Certification', 'TÜV Allergy Care']],
     strengths: ['Débit le plus élevé de la sélection', 'Capteur PM10 en plus du PM2.5', 'Bonne réactivité en mode auto'],
-    limits: ['Bruyant à pleine puissance', 'Classe H13 non précisée sur la fiche française', 'Niveau sonore minimal non publié officiellement'],
+    limits: ['Bruyant à pleine puissance', 'Classe H13 non précisée sur la fiche française', '33,7 dB(A) en mode nuit : plus bruyant que les modèles de chambre'],
     verdict: [
       { p: 'C’est le purificateur de la sélection à prendre pour un grand séjour. [Xiaomi annonce 500 m³/h et 35 à 60 m²](https://www.mi.com/fr/product/xiaomi-smart-air-purifier-4-pro/specs/). Pour cinq renouvellements d’air par heure, retenez **40 m²**.' },
-      { p: 'À fond, il peut atteindre 65 dB(A) : utilisez cette vitesse quand la pièce est vide, puis repassez en automatique. Xiaomi ne publie pas son bruit au ralenti, donc évitez de l’acheter pour dormir à côté. À 50 W en continu, un mois coûte environ 7,20 €. Pour une pièce de 30 m² ou moins, le [4 Lite](/purificateurs-d-air/xiaomi-smart-air-purifier-4-lite) suffit.' }
+      { p: 'À fond, il peut atteindre 65 dB(A) : utilisez cette vitesse quand la pièce est vide, puis repassez en automatique. En mode nuit, [Xiaomi annonce 33,7 dB(A)](https://www.mi.com/fr/product/xiaomi-smart-air-purifier-4-pro/), contre 20,5 dB pour le [Philips 900](/purificateurs-d-air/philips-purificateur-900-ac0950) : ce n’est pas le plus adapté à une chambre. À 50 W en continu, un mois coûte environ 7,20 €. Pour une pièce de 30 m² ou moins, le [4 Lite](/purificateurs-d-air/xiaomi-smart-air-purifier-4-lite) suffit.' }
     ]
   },
   // ——— Déshumidificateurs ———

@@ -32,15 +32,18 @@ usePageSeo({
   <div v-if="cat">
     <header class="relative overflow-hidden">
       <div class="absolute inset-0 -z-10" :style="{ background: `radial-gradient(70% 90% at 85% 0%, ${cat.tint}, transparent 70%)` }" />
-      <div class="mx-auto max-w-6xl px-5 pb-10 pt-8 sm:px-8 md:pt-12">
+      <div class="mx-auto max-w-6xl px-5 pb-10 pt-5 sm:px-8 sm:pt-8 md:pt-12">
         <Crumbs :items="[{ label: cat.label }]" />
-        <p class="mt-8 text-sm font-semibold uppercase tracking-[0.1em]" :style="{ color: cat.color }">{{ cat.short }}</p>
+        <p class="mt-4 text-sm font-semibold uppercase sm:mt-8 tracking-[0.1em]" :style="{ color: cat.color }">{{ cat.short }}</p>
         <h1 class="mt-2 max-w-3xl text-[clamp(2.3rem,5.5vw,4rem)] font-semibold leading-[1.02] tracking-[-0.04em]">{{ hub.h1 }}</h1>
-        <p class="mt-5 max-w-2xl text-lg leading-relaxed text-ink/75 sm:text-xl">{{ hub.lead }}</p>
-        <p class="mt-4 text-sm text-muted">Mis à jour le {{ updated }} par <NuxtLink to="/a-propos" class="underline underline-offset-2 hover:text-ink">{{ site.publisher.name }}</NuxtLink></p>
-        <div class="mt-7 flex flex-wrap gap-2">
-          <a href="#en-bref" class="press rounded-full bg-ink px-5 py-2.5 text-sm font-medium text-white">Voir notre choix</a>
-          <a href="#choisir" class="press rounded-full bg-surface px-5 py-2.5 text-sm font-medium shadow-card">Comment choisir</a>
+        <p class="mt-3 max-w-2xl text-base leading-normal text-ink/75 sm:mt-5 sm:text-xl sm:leading-relaxed">{{ hub.lead }}</p>
+        <!-- Mobile : boutons avant la date, pour rester au-dessus du bandeau de consentement. -->
+        <div class="flex flex-col sm:flex-col-reverse">
+          <div class="mt-4 sm:mt-7 flex flex-wrap gap-2">
+            <a href="#en-bref" class="press rounded-full bg-ink px-5 py-2.5 text-sm font-medium text-white">Voir notre choix</a>
+            <a href="#choisir" class="press rounded-full bg-surface px-5 py-2.5 text-sm font-medium shadow-card">Comment choisir</a>
+          </div>
+          <p class="mt-4 text-sm text-muted">Mis à jour le {{ updated }} par <NuxtLink to="/a-propos" class="underline underline-offset-2 hover:text-ink">{{ site.publisher.name }}</NuxtLink></p>
         </div>
       </div>
     </header>
