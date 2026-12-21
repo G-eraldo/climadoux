@@ -10,6 +10,7 @@ const raw = [
   {
     // updatedAt : dernière modification éditoriale (salle de bain retirée de « En bref » et du verdict, indice IP ajouté le 04/12) ; checkedAt reste la vérification des données.
     slug: 'rowenta-intense-comfort-aqua', updatedAt: '2026-12-19', category: 'chauffage', brand: 'Rowenta', model: 'Intense Comfort Aqua SO9350F0', name: 'Rowenta Intense Comfort Aqua', asin: 'B0FGXXCJHM',
+    seoTitle: 'Rowenta Intense Comfort Aqua : pour chauffer vite le matin',
     type: 'Soufflant céramique',
     bestFor: 'Pour chauffer vite une pièce d’appoint le matin, avec un mode éco à 1 000 W.',
     keySpecs: [['Puissance', '1 000 / 2 000 W'], ['Surface annoncée', '35 m²'], ['Bruit annoncé', '29 dB(A)'], ['Poids', '2 kg']],
@@ -20,7 +21,8 @@ const raw = [
     verdict: [{ p: 'Un soufflant compact pensé pour les besoins ponctuels, comme réchauffer un bureau pendant deux heures. Pour chauffer une pièce toute la soirée, un bain d’huile ou un radiateur à inertie restitue une chaleur plus stable.' }]
   },
   {
-    slug: 'rowenta-mini-excel-eco-safe', updatedAt: '2026-12-19', category: 'chauffage', brand: 'Rowenta', model: 'Mini Excel Eco Safe SO9266F0', name: 'Rowenta Mini Excel Eco Safe', asin: 'B09B7NYDJ7',
+    slug: 'rowenta-mini-excel-eco-safe', updatedAt: '2026-12-21', category: 'chauffage', brand: 'Rowenta', model: 'Mini Excel Eco Safe SO9266F0', name: 'Rowenta Mini Excel Eco Safe', asin: 'B09B7NYDJ7',
+    seoTitle: 'Rowenta Mini Excel Eco Safe : pour un bureau, pas pour dormir',
     type: 'Soufflant céramique compact',
     bestFor: 'Pour un petit bureau ou une chambre d’amis, avec thermostat électronique et mode hors-gel.',
     keySpecs: [['Puissance', '1 000 / 2 000 W'], ['Thermostat', 'Électronique'], ['Bruit annoncé', '50 dB(A) en silencieux'], ['Poids', '1,7 kg']],
@@ -28,10 +30,14 @@ const raw = [
     specs: [['Technologie', 'Soufflant céramique'], ['Puissance', '1 000 W / 2 000 W'], ['Surface annoncée', 'Non indiquée'], ['Thermostat', 'Électronique'], ['Niveau sonore annoncé', '50 dB(A) en position silencieuse'], ['Poids', '1,7 kg'], ['Sécurité', 'Double sécurité surchauffe avec arrêt automatique'], ['Autres', 'Fonction hors-gel, filtre lavable, poignée']],
     strengths: ['Format très compact et léger', 'Thermostat électronique plus précis qu’une molette mécanique', 'Double sécurité contre la surchauffe'],
     limits: ['Plus bruyant que la plupart des soufflants récents, même en silencieux', 'Surface conseillée non communiquée', 'L’« économie jusqu’à 50 % » est une allégation du fabricant, sans protocole publié'],
-    verdict: [{ p: 'Un dépanneur compact et bien sécurisé. Son niveau sonore le réserve plutôt aux pièces où l’on ne dort pas.' }]
+    verdict: [
+      { p: 'Prenez-le pour réchauffer un petit bureau, pas pour dormir à côté : la fiche annonce **50 dB(A) même en position silencieuse**. L’[Intense Comfort Aqua](/chauffages-d-appoint/rowenta-intense-comfort-aqua), autre soufflant céramique Rowenta, est annoncé à partir de 29 dB(A).' },
+      { p: 'Avec 1,7 kg et une poignée, il passe facilement d’une pièce à l’autre. À 2 000 W pendant une heure, il consomme 2 kWh, soit environ 0,40 €. La marque ne donne pas de surface conseillée : réservez-le à une petite pièce et coupez-le en partant.' }
+    ]
   },
   {
     slug: 'rowenta-vectissimo', updatedAt: '2026-12-19', category: 'chauffage', brand: 'Rowenta', model: 'Vectissimo CO3035F1', name: 'Rowenta Vectissimo Turbo', asin: 'B008P6YDN6',
+    seoTitle: 'Rowenta Vectissimo Turbo : convecteur 2 400 W jusqu’à 25 m²',
     type: 'Convecteur avec turbo',
     bestFor: 'Pour chauffer jusqu’à 25 m² avec un mode turbo qui accélère la montée en température.',
     keySpecs: [['Puissance', '1 200 / 2 400 W'], ['Surface annoncée', '25 m²'], ['Thermostat', 'Mécanique'], ['Poids', '4,3 kg']],
@@ -47,6 +53,7 @@ const raw = [
   },
   {
     slug: 'delonghi-radia-s-easytronic', updatedAt: '2026-12-19', category: 'chauffage', brand: 'De’Longhi', model: 'RadiaS Easytronic TRRS1225', name: 'De’Longhi RadiaS Easytronic', asin: 'B0DKC85RYT',
+    seoTitle: 'De’Longhi RadiaS Easytronic : bain d’huile pour la soirée',
     type: 'Bain d’huile',
     bestFor: 'Pour un séjour ou une grande chambre : chaleur douce et durable, thermostat électronique, 12 éléments.',
     keySpecs: [['Puissance', '2 500 W'], ['Volume annoncé', '75 m³ (≈ 30 m²)'], ['Thermostat', 'Électronique'], ['Poids', '15,7 kg']],
@@ -61,7 +68,8 @@ const raw = [
     ]
   },
   {
-    slug: 'taurus-nepal-1500', updatedAt: '2026-12-19', category: 'chauffage', brand: 'Taurus', model: 'Nepal 1500 (TT1503)', name: 'Taurus Nepal 1500', asin: 'B0FV93VKPY',
+    slug: 'taurus-nepal-1500', updatedAt: '2026-12-21', category: 'chauffage', brand: 'Taurus', model: 'Nepal 1500 (TT1503)', name: 'Taurus Nepal 1500', asin: 'B0FV93VKPY',
+    seoTitle: 'Taurus Nepal 1500 : radiateur à inertie programmable',
     type: 'Radiateur à inertie',
     bestFor: 'Pour un bureau occupé à heures fixes, avec programmation hebdomadaire et support mural.',
     keySpecs: [['Puissance', '1 500 W'], ['Surface annoncée', '14 à 16 m²'], ['Programmation', 'Hebdomadaire'], ['Poids', '4,85 kg']],
@@ -69,18 +77,25 @@ const raw = [
     specs: [['Technologie', 'Inertie, corps acier et éléments aluminium'], ['Puissance', '1 500 W, modulation Triac'], ['Surface annoncée', '14 à 16 m²'], ['Thermostat', 'Électronique 5 à 30 °C, écran LCD'], ['Programmation', 'Minuterie 24 h et programmation hebdomadaire (3 programmes)'], ['Modes', 'Confort, Éco, Hors-gel 7 °C, Nuit'], ['Sécurité', 'Surchauffe, anti-basculement, verrouillage enfant, détection de fenêtre ouverte'], ['Protection', 'IP24'], ['Poids', '4,85 kg'], ['Installation', 'Murale ou sur pieds (support et roulettes fournis)']],
     strengths: ['Programmation complète, rare à ce format', 'Sécurités nombreuses dont le verrouillage enfant', 'Utilisable au mur comme sur roulettes'],
     limits: ['Inertie modérée : ni cœur céramique ni fonte', 'Réservé aux petites pièces', 'Les « 30 % d’économie » sont une allégation du fabricant'],
-    verdict: [{ p: 'Le plus « intelligent » de la sélection sans appli : il se programme comme un radiateur fixe. Bon candidat pour une petite chambre ou un bureau chauffé tous les jours.' }]
+    verdict: [
+      { p: 'C’est le modèle à choisir si vous occupez la même petite pièce **à heures fixes**. Il se programme à la semaine, sans appli, et coupe le chauffage s’il détecte une fenêtre ouverte. Il se fixe au mur ou roule sur ses pieds.' },
+      { p: 'Taurus annonce 14 à 16 m² pour 1 500 W. Trois heures à pleine puissance consomment 4,5 kWh, soit environ 0,90 €, et moins dès que le thermostat coupe la résistance. Pour une grande pièce occupée toute la soirée, regardez plutôt le [De’Longhi RadiaS](/chauffages-d-appoint/delonghi-radia-s-easytronic).' }
+    ]
   },
   {
-    slug: 'klarstein-heatpal', updatedAt: '2026-12-19', category: 'chauffage', brand: 'Klarstein', model: 'HeatPal ACO11-90400', name: 'Klarstein HeatPal (marbre)', asin: 'B07JG98GLC',
+    slug: 'klarstein-heatpal', updatedAt: '2026-12-21', category: 'chauffage', brand: 'Klarstein', model: 'HeatPal ACO11-90400', name: 'Klarstein HeatPal (marbre)', asin: 'B07JG98GLC',
+    seoTitle: 'Klarstein HeatPal : chauffage infrarouge en marbre, 1 300 W',
     type: 'Panneau infrarouge',
     bestFor: 'Pour chauffer sans ventilateur devant un canapé. Le marbre restitue la chaleur après l’arrêt.',
     keySpecs: [['Puissance', '1 300 W'], ['Surface annoncée', '30 m²'], ['Technologie', 'Rayonnant + marbre'], ['Poids', '11,3 kg']],
-    table: { type: 'Infrarouge', power: '1 300 W', surface: '30 m²', thermostat: 'Oui' },
+    table: { type: 'Infrarouge', power: '1 300 W', surface: '30 m² (25 m² au plus sur le site britannique de la marque)', thermostat: 'Oui' },
     specs: [['Technologie', 'Panneau rayonnant infrarouge, accumulation dans une plaque de marbre'], ['Puissance', '1 300 W'], ['Surface annoncée', '30 m²'], ['Thermostat', 'Oui'], ['Sécurité', 'Coupure anti-basculement, protection surchauffe, antigel sous 3 °C'], ['Poids', '11,3 kg'], ['Câble', '1,8 m']],
     strengths: ['Silencieux, chaleur rayonnante ressentie rapidement à proximité', 'Coupure anti-basculement', 'Restitue un peu de chaleur après l’arrêt'],
-    limits: ['La surface de 30 m² paraît optimiste pour 1 300 W dans une pièce mal isolée', 'Lourd pour un appareil mobile', 'Les « plus de 90 % de chaleur utilisée » sont une allégation du vendeur'],
-    verdict: [{ p: 'Une alternative élégante au bain d’huile, plus légère en consommation. Mieux vaut le placer près de la zone occupée : le rayonnement chauffe d’abord ce qu’il « voit ».' }]
+    limits: ['Surface de 30 m² sur la fiche marchande, 13 à 25 m² sur le site britannique de Klarstein', 'Lourd pour un appareil mobile', 'Les « plus de 90 % de chaleur utilisée » sont une allégation du vendeur'],
+    verdict: [
+      { p: 'Placez-le face au canapé ou au bureau : le rayonnement chauffe d’abord les personnes et les surfaces qu’il « voit ». Il n’a pas de ventilateur, et la plaque de marbre rend un peu de chaleur après l’arrêt.' },
+      { p: 'La fiche marchande annonce 30 m², mais [Klarstein indique 13 à 25 m²](https://www.klarstein.co.uk/Heaters/HeatPal-Marble-Infrared-Heater.html) pour le HeatPal sur son site britannique, dans une pièce bien isolée. À 1 300 W pendant 90 minutes, comptez 1,95 kWh, soit environ 0,39 €. Pour chauffer tout un séjour, un [bain d’huile](/chauffages-d-appoint/delonghi-radia-s-easytronic) convient mieux.' }
+    ]
   },
 
   // ——— Humidificateurs ———
@@ -140,18 +155,25 @@ const raw = [
     ]
   },
   {
-    slug: 'stadler-form-oskar', category: 'humidificateur', brand: 'Stadler Form', model: 'Oskar O-020', name: 'Stadler Form Oskar', asin: 'B002WGLQS0',
+    slug: 'stadler-form-oskar', updatedAt: '2026-12-21', category: 'humidificateur', brand: 'Stadler Form', model: 'Oskar O-020', name: 'Stadler Form Oskar', asin: 'B002WGLQS0',
+    seoTitle: 'Stadler Form Oskar : évaporation pour un grand séjour',
+    sourceUrl: 'https://cdn.migros.ch/documents/e0967e70a4271f5037b9e510cf9da8ca344d7bea/fiche-de-donnees-du-produit.pdf', sourceLabel: 'brochure Stadler Form Oskar (PDF hébergé par Migros) et fiche Amazon.fr consultée le 27 novembre', checkedAt: '2026-12-21',
     type: 'Évaporation',
     bestFor: 'Pour un séjour jusqu’à 50 m² : évaporation avec hygrostat intégré et mode nuit.',
-    keySpecs: [['Surface annoncée', '50 m²'], ['Réservoir', '3,5 L'], ['Hygrostat', 'Intégré'], ['Puissance', '18 W']],
-    table: { tech: 'Évaporation', tank: '3,5 L', surface: '50 m²', noise: null, hygro: 'Oui' },
-    specs: [['Technologie', 'Évaporation'], ['Réservoir', '3,5 L, remplissage possible en marche'], ['Surface annoncée', '50 m²'], ['Hygrostat', 'Intégré'], ['Puissance', '18 W'], ['Confort', 'Mode nuit, LED à intensité réglable'], ['Entretien', 'Rappel de changement de filtre ; 2 filtres et Hygiene Tabs fournis'], ['Sécurité', 'Arrêt automatique réservoir vide']],
+    keySpecs: [['Surface annoncée', '50 m²'], ['Réservoir', '3,5 L'], ['Hygrostat', 'Intégré'], ['Débit annoncé', '370 g/h max.']],
+    table: { tech: 'Évaporation', tank: '3,5 L', surface: '50 m²', noise: '26–39 dB(A)', hygro: 'Oui' },
+    specs: [['Technologie', 'Évaporation'], ['Réservoir', '3,5 L, remplissage possible en marche'], ['Surface annoncée', '50 m²'], ['Débit annoncé', '370 g/h au maximum'], ['Niveau sonore annoncé', '26 à 39 dB(A)'], ['Hygrostat', 'Intégré'], ['Puissance', '6 à 18 W'], ['Poids', '3,1 kg'], ['Confort', 'Mode nuit, LED à intensité réglable'], ['Entretien', 'Rappel de changement de filtre ; 2 filtres et Hygiene Tabs fournis'], ['Sécurité', 'Arrêt automatique réservoir vide']],
     strengths: ['Hygrostat intégré : il vise un taux plutôt que de tourner en continu', 'Grande surface annoncée pour un évaporatif', 'Pas de poussière blanche'],
-    limits: ['Débit et niveau sonore non communiqués', 'Filtres à racheter', 'Design ancien, modèle commercialisé depuis longtemps'],
-    verdict: [{ p: 'Un évaporatif éprouvé pour les grandes pièces. Faute de débit publié, il est difficile de le comparer précisément aux autres.' }]
+    limits: ['Filtres à racheter', 'Jusqu’à 39 dB(A) à la vitesse rapide', 'Design ancien, modèle commercialisé depuis longtemps'],
+    verdict: [
+      { p: 'Pour un séjour, l’Oskar évapore [jusqu’à 370 g d’eau par heure selon Stadler Form](https://cdn.migros.ch/documents/e0967e70a4271f5037b9e510cf9da8ca344d7bea/fiche-de-donnees-du-produit.pdf), contre 190 ml/h pour le [Philips HU2510](/humidificateurs/philips-humidificateur-2000-hu2510). Son hygrostat l’arrête au taux choisi. L’évaporation ne projette pas de poussière blanche.' },
+      { p: 'Au débit maximal, les 3,5 L durent environ 9 h 30, et vous pouvez remplir le réservoir pendant la marche. À 18 W, huit heures coûtent environ 0,03 €. Le bruit annoncé va de 26 à 39 dB(A) : dans une chambre, gardez la vitesse lente. Prévoyez le remplacement régulier des filtres.' }
+    ]
   },
   {
-    slug: 'levoit-oasismist-lv450s', updatedAt: '2026-12-19', category: 'humidificateur', brand: 'Levoit', model: 'LV450S OasisMist (LUH-O451S-WEU)', name: 'Levoit OasisMist LV450S', asin: 'B0FZK91FS5',
+    slug: 'levoit-oasismist-lv450s', updatedAt: '2026-12-21', category: 'humidificateur', brand: 'Levoit', model: 'LV450S OasisMist (LUH-O451S-WEU)', name: 'Levoit OasisMist LV450S', asin: 'B0FZK91FS5',
+    seoTitle: 'Levoit OasisMist LV450S : brume chaude ou froide pour 40 m²',
+    sourceUrl: 'https://levoit.fr/products/levoit-humidificateur-d-air-oasismist-450s', sourceLabel: 'Levoit France, OasisMist 450S, et fiche Amazon.fr consultée le 27 novembre', checkedAt: '2026-12-21',
     type: 'Ultrasons, brume froide ou chaude',
     bestFor: 'Pour un séjour jusqu’à 40 m², avec réservoir de 4,5 L et débit annoncé de 550 ml/h.',
     keySpecs: [['Débit', '550 ml/h'], ['Surface annoncée', '40 m²'], ['Réservoir', '4,5 L'], ['Bruit annoncé', '26 dB']],
@@ -159,10 +181,14 @@ const raw = [
     specs: [['Technologie', 'Ultrasons, brume froide ou chaude'], ['Débit', '550 ml/h'], ['Réservoir', '4,5 L'], ['Surface annoncée', '40 m²'], ['Autonomie', 'Jusqu’à 45 h (brume froide, débit minimal)'], ['Niveau sonore annoncé', '26 dB'], ['Puissance', '280 W (vraisemblablement en brume chaude)'], ['Connectivité', 'Appli VeSync'], ['Consommables', 'Cartouche de déminéralisation']],
     strengths: ['Débit le plus élevé de la sélection', 'Grand réservoir, peu de remplissages', 'Brume chaude possible'],
     limits: ['Consommation bien plus élevée en brume chaude', 'Cartouche à prévoir', 'Présence d’un capteur d’humidité non confirmée sur la fiche'],
-    verdict: [{ p: 'Pour les grandes pièces très sèches. Les huiles essentielles vont uniquement dans le tampon prévu, jamais dans le réservoir.' }]
+    verdict: [
+      { p: 'C’est le débit le plus élevé de notre sélection : [550 ml/h selon Levoit](https://levoit.fr/products/levoit-humidificateur-d-air-oasismist-450s). À ce rythme, les 4,5 L durent environ 8 heures. Les 45 heures annoncées correspondent à la brume faible.' },
+      { p: 'La brume chaude coûte plus cher : à 280 W, huit heures consomment 2,24 kWh, soit environ 0,45 €. Comme il s’agit d’ultrasons, une eau calcaire peut laisser un dépôt blanc. Levoit réserve les huiles essentielles au tampon prévu, jamais au réservoir. Pour une seule chambre, le [Dual 200S](/humidificateurs/levoit-dual-200s) suffit.' }
+    ]
   },
   {
-    slug: 'boneco-s250', category: 'humidificateur', brand: 'Boneco', model: 'S250 (réf. 44901)', name: 'Boneco S250', asin: 'B077SVZCQT',
+    slug: 'boneco-s250', updatedAt: '2026-12-21', category: 'humidificateur', brand: 'Boneco', model: 'S250 (réf. 44901)', name: 'Boneco S250', asin: 'B077SVZCQT',
+    seoTitle: 'Boneco S250 : humidificateur à vapeur, sans filtre',
     type: 'Vapeur chaude',
     bestFor: 'Pour une humidification hygiénique : l’eau est portée à ébullition, sans filtre ni poussière blanche.',
     keySpecs: [['Débit', '300 g/h'], ['Surface', '≈ 40 m²'], ['Réservoir', '3 L'], ['Puissance', '145 / 285 W']],
@@ -170,82 +196,115 @@ const raw = [
     specs: [['Technologie', 'Vaporisateur (eau portée à ébullition)'], ['Débit', '300 g/h (manuel Boneco)'], ['Réservoir', '3 L'], ['Surface', '≈ 40 m² (430 ft² sur la fiche)'], ['Niveau sonore', 'Moins de 42 dB (manuel Boneco)'], ['Puissance', '145 W / 285 W (manuel Boneco)'], ['Hygrostat', 'Contrôle d’humidité réglable, arrêt automatique'], ['Filtre', 'Aucun'], ['Entretien', 'Détartrage régulier']],
     strengths: ['Vapeur sans bactéries ni poussière blanche', 'Aucun consommable filtrant', 'Régulation de l’humidité'],
     limits: ['Consommation électrique nettement plus élevée qu’un ultrasons', 'Plus bruyant (ébullition)', 'Vapeur chaude : à éloigner des enfants'],
-    verdict: [{ p: 'Le choix « hygiène » : l’ébullition règle la question de l’eau stagnante. En contrepartie, il consomme bien plus et il faut le détartrer.' }],
+    verdict: [
+      { p: 'Choisissez-le si l’hygiène passe avant la consommation : l’eau est portée à ébullition, sans filtre à racheter ni poussière blanche. Le calcaire reste dans l’appareil, qu’il faut donc détartrer régulièrement.' },
+      { p: 'À 300 g/h, les 3 L durent environ 10 heures. À 285 W, huit heures consomment 2,28 kWh, soit environ 0,46 €, contre 0,03 € pour l’[Oskar](/humidificateurs/stadler-form-oskar) à évaporation. La vapeur est chaude : gardez l’appareil hors de portée des enfants. Le manuel annonce moins de 42 dB, ce qui peut gêner un dormeur sensible.' }
+    ],
     sourceUrl: 'https://manualslib.es/manual/704471/Boneco-S250.html?page=4', sourceLabel: 'manuel Boneco S250 et fiche Amazon.fr'
   },
 
   // ——— Purificateurs d'air ———
   {
-    slug: 'levoit-core-300s', category: 'purificateur', brand: 'Levoit', model: 'Core 300S', name: 'Levoit Core 300S', asin: 'B0FDL66FYH',
+    slug: 'levoit-core-300s', updatedAt: '2026-12-21', category: 'purificateur', brand: 'Levoit', model: 'Core 300S', name: 'Levoit Core 300S', asin: 'B0FDL66FYH',
+    seoTitle: 'Levoit Core 300S : 19 m² conseillés, pas 50',
+    sourceUrl: 'https://levoit.fr/products/levoit-purificateur-d-air-core-300s', sourceLabel: 'Levoit France, Core 300S, et fiche Amazon.fr consultée le 27 novembre', checkedAt: '2026-12-21',
     type: 'HEPA connecté',
     bestFor: 'Pour une chambre : capteur PM2.5, mode automatique et pilotage depuis le téléphone.',
     keySpecs: [['CADR', '240 m³/h'], ['Capteur', 'PM2.5 laser'], ['Bruit mini', '22 à 25 dB'], ['Conso. mini', '7 W']],
     table: { cadr: '240 m³/h', surface: '≈ 19 m² *', filter: 'HEPA', noise: '22–25 dB' },
-    specs: [['Filtration', 'HEPA (classe non précisée sur la fiche)'], ['CADR particules', '240 m³/h'], ['Surface annoncée', '50 m² (renouvellement lent, voir guide)'], ['Capteur', 'PM2.5 laser, mode automatique'], ['Niveau sonore', '22 dB (titre) / 25 dB (tableau)'], ['Consommation', '7 W au minimum'], ['Connectivité', 'Appli VeSync, Alexa, Google Assistant'], ['Filtre de rechange', 'Core 300-RF']],
+    specs: [['Filtration', 'HEPA (classe non précisée sur la fiche)'], ['CADR particules', '240 m³/h'], ['Surface annoncée', '50 m² (renouvellement lent, voir guide)'], ['Capteur', 'PM2.5 laser, mode automatique'], ['Niveau sonore', '22 dB (titre) / 25 dB (tableau)'], ['Consommation', '7 W au minimum, 23 W selon Levoit France'], ['Connectivité', 'Appli VeSync, Alexa, Google Assistant'], ['Filtre de rechange', 'Core 300-RF, tous les 6 à 8 mois selon Levoit']],
     strengths: ['Mode automatique piloté par un vrai capteur de particules', 'Très discret au ralenti', 'Écosystème d’appli complet'],
     limits: ['La surface de 50 m² suppose un brassage lent : comptez plutôt une chambre', 'Classe HEPA non précisée', 'Deux valeurs de bruit différentes sur la fiche'],
-    verdict: [{ p: 'Un excellent format de chambre. Pour dimensionner sans se fier aux surfaces commerciales, voir [la règle du CADR](/guides/quel-purificateur-d-air-choisir).' }]
+    verdict: [
+      { p: 'Prévoyez-le pour une chambre. La fiche marchande annonce 50 m², mais [Levoit parle de 20 m² purifiés en 12 minutes](https://levoit.fr/products/levoit-purificateur-d-air-core-300s) avec 240 m³/h. C’est proche des **19 m²** que donne [la règle du CADR](/guides/quel-purificateur-d-air-choisir), avec cinq renouvellements d’air par heure.' },
+      { p: 'Son capteur de particules règle la vitesse et l’appli VeSync permet de le piloter à distance. À 23 W en continu, un mois coûte environ 3,31 €. Levoit conseille de [changer le filtre tous les 6 à 8 mois](https://levoit.fr/products/levoit-filtre-purificateur-d-air-core-300-et-core-300s). Sans appli, le [Coway Airmega 100](/purificateurs-d-air/coway-airmega-100) est une alternative.' }
+    ]
   },
   {
-    slug: 'philips-purificateur-900-ac0950', category: 'purificateur', brand: 'Philips', model: 'Série 900 AC0950/10', name: 'Philips Purificateur 900', asin: 'B0DJPC37LR',
+    slug: 'philips-purificateur-900-ac0950', updatedAt: '2026-12-21', category: 'purificateur', brand: 'Philips', model: 'Série 900 AC0950/10', name: 'Philips Purificateur 900', asin: 'B0DJPC37LR',
+    seoTitle: 'Philips Purificateur 900 : 20 m² conseillés, pas 65',
+    sourceUrl: 'https://www.philips.co.uk/c-p/AC0950_10/pureprotect-mini-900-series', sourceLabel: 'Philips, AC0950/10 (page britannique), et fiche Amazon.fr consultée le 27 novembre', checkedAt: '2026-12-21',
     type: 'HEPA + charbon actif',
     bestFor: 'Pour une chambre ou un bureau : très silencieux au ralenti, filtre HEPA avec couche de charbon actif.',
     keySpecs: [['CADR', '250 m³/h'], ['Bruit mini', '20,5 dB'], ['Filtre', 'HEPA + charbon'], ['Conso. max', '23 W']],
     table: { cadr: '250 m³/h', surface: '≈ 20 m² *', filter: 'HEPA + charbon', noise: '20,5 dB' },
-    specs: [['Filtration', 'HEPA NanoProtect 3 couches + charbon actif'], ['CADR particules', '250 m³/h'], ['Surface annoncée', '65 m²'], ['Niveau sonore mini', '20,5 dB'], ['Consommation maximale', '23 W (21 W dans le tableau)'], ['Connectivité', 'Appli Air+'], ['Filtre de rechange', 'FY0910, environ 12 mois'], ['Certification', 'ECARF']],
-    strengths: ['Le plus silencieux de la sélection au ralenti', 'Charbon actif pour les odeurs', 'Indicateur de remplacement du filtre'],
-    limits: ['Type de capteur non précisé', 'Surface annoncée très optimiste au regard du CADR', 'Filtre à racheter chaque année environ'],
-    verdict: [{ p: 'Un purificateur de chambre discret et bien filtré. Le CADR, pas la surface annoncée, indique sa vraie capacité.' }]
+    specs: [['Filtration', 'HEPA NanoProtect 3 couches + charbon actif'], ['CADR particules', '250 m³/h'], ['Surface annoncée', '65 m²'], ['Capteur', 'PM2.5'], ['Niveau sonore mini', '20,5 dB à 1,5 m (pression acoustique)'], ['Consommation maximale', '23 W (21 W dans le tableau)'], ['Connectivité', 'Appli Air+'], ['Filtre de rechange', 'FY0910, environ 12 mois'], ['Certification', 'ECARF']],
+    strengths: ['Très discret en mode nuit : 20,5 dB annoncés à 1,5 m', 'Charbon actif pour les odeurs', 'Indicateur de remplacement du filtre'],
+    limits: ['Surface annoncée très optimiste au regard du CADR', 'Filtre à racheter chaque année environ'],
+    verdict: [
+      { p: 'Philips annonce 65 m², mais la marque précise aussi qu’il traite [20 m² en moins de 12 minutes](https://www.philips.co.uk/c-p/AC0950_10/pureprotect-mini-900-series) avec 250 m³/h. Pour cinq renouvellements d’air par heure, retenez **20 m²** : une chambre ou un bureau, pas un grand séjour.' },
+      { p: 'En mode nuit, Philips annonce 20,5 dB, mesurés à 1,5 m, et l’écran s’assombrit. À 23 W en continu, un mois coûte environ 3,31 €. Le filtre FY0910 dure jusqu’à un an. Si vous ne voulez pas d’appli, regardez le [Coway Airmega 100](/purificateurs-d-air/coway-airmega-100).' }
+    ]
   },
   {
-    slug: 'coway-airmega-100', category: 'purificateur', brand: 'Coway', model: 'Airmega 100', name: 'Coway Airmega 100', asin: 'B0CRDT4F7F',
+    slug: 'coway-airmega-100', updatedAt: '2026-12-21', category: 'purificateur', brand: 'Coway', model: 'Airmega 100', name: 'Coway Airmega 100', asin: 'B0CRDT4F7F',
+    seoTitle: 'Coway Airmega 100 : purificateur de chambre sans appli',
     type: 'HEPA sans appli',
     bestFor: 'Pour qui ne veut ni appli ni compte : mode auto, anneau lumineux de qualité d’air, très silencieux.',
     keySpecs: [['CADR', '244 m³/h'], ['Bruit mini', '19,8 dB'], ['Filtre', 'HEPA + charbon'], ['Appli', 'Aucune']],
     table: { cadr: '244 m³/h', surface: '≈ 19 m² *', filter: 'HEPA + charbon', noise: '19,8 dB' },
-    specs: [['Filtration', 'Préfiltre + HEPA + filtre désodorisant au charbon actif'], ['CADR particules', '244 m³/h'], ['Surface annoncée', '51 m² (en 30 min) ; 63 m² dans le tableau'], ['Capteur', 'Qualité de l’air (type non précisé), mode auto'], ['Niveau sonore mini', '19,8 dB'], ['Consommation', '25 W'], ['Connectivité', 'Aucune (fonctionne sans Wi-Fi ni compte)'], ['Filtre', 'Environ 12 mois'], ['Certifications', 'ECARF, Quiet Mark']],
+    specs: [['Filtration', 'Préfiltre + HEPA + filtre désodorisant au charbon actif'], ['CADR particules', '244 m³/h'], ['Surface annoncée', '51 m² (en 30 min) ; 63 m² dans le tableau'], ['Capteur', 'Qualité de l’air (PM2.5 selon la fiche américaine de Coway), mode auto'], ['Niveau sonore mini', '19,8 dB'], ['Consommation', '25 W'], ['Connectivité', 'Aucune (fonctionne sans Wi-Fi ni compte)'], ['Filtre', 'Environ 12 mois'], ['Certifications', 'ECARF, Quiet Mark']],
     strengths: ['Aucune appli ni compte à créer', 'Très discret au ralenti', 'Indicateur lumineux lisible'],
-    limits: ['Pas de pilotage à distance', 'Deux surfaces contradictoires sur la fiche', 'Type de capteur non précisé'],
-    verdict: [{ p: 'La simplicité avant tout : on le branche, il tourne en automatique. Idéal pour une chambre ou une personne peu à l’aise avec les applis.' }]
+    limits: ['Pas de pilotage à distance', 'Surfaces contradictoires : 51 ou 63 m² sur la fiche marchande', 'Débit plus faible sur la fiche américaine de Coway'],
+    verdict: [
+      { p: 'Choisissez-le si vous voulez un mode automatique **sans Wi-Fi ni compte**. Un anneau lumineux indique la qualité de l’air. Ses 19,8 dB au ralenti sont la valeur la plus basse annoncée parmi nos purificateurs, mais les marques ne mesurent pas toutes le bruit de la même façon.' },
+      { p: 'La fiche marchande annonce 244 m³/h, soit environ 19 m² avec cinq renouvellements d’air par heure. La [fiche américaine de Coway](https://www.sylvane.com/cdn/shop/files/spec-sheet-coway-airmega-100-hepa-air-purifier.pdf) est plus prudente : 16 m² pour 4,8 renouvellements. Retenez donc une chambre de **16 à 19 m²**. À 25 W en continu, un mois coûte environ 3,60 €, et le filtre se change chaque année. Pour un pilotage à distance, voyez le [Levoit Core 300S](/purificateurs-d-air/levoit-core-300s).' }
+    ]
   },
   {
-    slug: 'xiaomi-smart-air-purifier-4-lite', updatedAt: '2026-12-19', category: 'purificateur', brand: 'Xiaomi', model: 'Smart Air Purifier 4 Lite', name: 'Xiaomi Smart Air Purifier 4 Lite', asin: 'B09QX6JN98',
+    slug: 'xiaomi-smart-air-purifier-4-lite', updatedAt: '2026-12-21', category: 'purificateur', brand: 'Xiaomi', model: 'Smart Air Purifier 4 Lite', name: 'Xiaomi Smart Air Purifier 4 Lite', asin: 'B09QX6JN98',
+    seoTitle: 'Xiaomi Air Purifier 4 Lite : assez silencieux pour dormir ?',
+    sourceUrl: 'https://www.mi.com/fr/product/xiaomi-smart-air-purifier-4-lite/specs/', sourceLabel: 'Xiaomi France, Smart Air Purifier 4 Lite, et fiche Amazon.fr consultée le 27 novembre', checkedAt: '2026-12-21',
     type: 'HEPA H13 + charbon',
     bestFor: 'Pour un séjour, avec un débit d’air purifié de 360 m³/h et un capteur de particules fines.',
     keySpecs: [['CADR', '360 m³/h'], ['Filtre', 'HEPA H13 3-en-1'], ['Bruit', '33,4 à 61 dB'], ['Conso. max', '33 W']],
     table: { cadr: '360 m³/h', surface: '≈ 29 m² *', filter: 'H13 + charbon', noise: '33,4 dB' },
-    specs: [['Filtration', '3-en-1 : préfiltre + HEPA H13 + charbon actif'], ['CADR particules', '360 m³/h'], ['CADR formaldéhyde', '120 m³/h'], ['Surface annoncée', '43 m²'], ['Capteurs', 'PM2.5 laser, température, humidité'], ['Niveau sonore', '33,4 dB (mini) à 61 dB (maxi)'], ['Consommation', '33 W'], ['Connectivité', 'Appli Xiaomi Home, Alexa, Google'], ['Filtre', '6 à 12 mois'], ['Certification', 'TÜV Rheinland Allergy Care']],
+    specs: [['Filtration', '3-en-1 : préfiltre + HEPA H13 + charbon actif'], ['CADR particules', '360 m³/h'], ['CADR formaldéhyde', '120 m³/h'], ['Surface annoncée', '25 à 43 m²'], ['Poids', '4,8 kg'], ['Capteurs', 'PM2.5 laser, température, humidité'], ['Niveau sonore', '33,4 dB (mini) à 61 dB (maxi)'], ['Consommation', '33 W'], ['Connectivité', 'Appli Xiaomi Home, Alexa, Google'], ['Filtre', '6 à 12 mois'], ['Certification', 'TÜV Rheinland Allergy Care']],
     strengths: ['Bon CADR pour une pièce de vie', 'Filtre H13 clairement indiqué', 'Capteurs complets'],
     limits: ['Plus bruyant au ralenti que les modèles de chambre', 'Filtre à remplacer assez souvent', 'Dépend de l’appli Xiaomi pour les réglages avancés'],
-    verdict: [{ p: 'Un bon rapport CADR / encombrement pour un séjour moyen. Pour une chambre, sa veille à 33 dB peut gêner les dormeurs sensibles.' }]
+    verdict: [
+      { p: 'Pour dormir, il y a plus discret : [Xiaomi annonce 33,4 dB(A) en mode nuit](https://www.mi.com/fr/product/xiaomi-smart-air-purifier-4-lite/), contre 20,5 dB pour le [Philips 900](/purificateurs-d-air/philips-purificateur-900-ac0950). Il est plus à sa place dans un séjour, où son débit de 360 m³/h fait la différence.' },
+      { p: '[Xiaomi indique 25 à 43 m²](https://www.mi.com/fr/product/xiaomi-smart-air-purifier-4-lite/specs/). Pour cinq renouvellements d’air par heure, comptez plutôt **29 m²**. À 33 W en continu, un mois coûte environ 4,75 €, sans compter le filtre, à changer tous les 6 à 12 mois. Au-delà de 30 m², regardez le [4 Pro](/purificateurs-d-air/xiaomi-smart-air-purifier-4-pro).' }
+    ]
   },
   {
-    slug: 'winix-zero', category: 'purificateur', brand: 'Winix', model: 'Zero (AZBU330-HWE)', name: 'Winix Zero', asin: 'B07JDQNWLG',
+    slug: 'winix-zero', updatedAt: '2026-12-21', category: 'purificateur', brand: 'Winix', model: 'Zero (AZBU330-HWE)', name: 'Winix Zero', asin: 'B07JDQNWLG',
+    seoTitle: 'Winix Zero : purificateur sans appli pour 31 m²',
+    sourceUrl: 'https://cdn.shopify.com/s/files/1/0037/4456/3266/files/Winix_Zero_Data_Sheet.pdf', sourceLabel: 'fiche technique Winix Zero (PDF, 2021) et fiche Amazon.fr consultée le 27 novembre', checkedAt: '2026-12-21',
     type: 'HEPA H13 + charbon',
     bestFor: 'Pour un grand séjour : CADR de 390 m³/h, filtration H13 avec préfiltre lavable, sans appli.',
-    keySpecs: [['CADR', '390 m³/h'], ['Filtre', 'HEPA H13 + charbon'], ['Bruit mini', '27,4 dB'], ['Conso. max', '70 W']],
+    keySpecs: [['CADR', '390 m³/h'], ['Filtre', 'HEPA H13 + charbon'], ['Bruit mini', '27,4 dB'], ['Conso. max', '55 W']],
     table: { cadr: '390 m³/h', surface: '≈ 31 m² *', filter: 'H13 + charbon', noise: '27,4 dB' },
-    specs: [['Filtration', 'Préfiltre lavable + charbon actif + HEPA H13'], ['CADR particules', '390 m³/h'], ['Surface annoncée', '99 m²'], ['Capteur', 'Qualité de l’air, mode auto'], ['Vitesses', '5 dont veille'], ['Niveau sonore mini', '27,4 dB'], ['Consommation maximale', '70 W'], ['Connectivité', 'Aucune (commande tactile)'], ['Option', 'Module PlasmaWave']],
+    specs: [['Filtration', 'Préfiltre lavable + charbon actif + HEPA H13'], ['CADR particules', '390 m³/h'], ['Surface annoncée', '99 m²'], ['Débit par vitesse', '60 / 120 / 156 / 310 / 390 m³/h'], ['Capteur', 'PM2.5, mode auto'], ['Vitesses', '5 dont veille'], ['Bruit par vitesse', '27,4 / 31,6 / 35,6 / 48,8 / 50,6 dB'], ['Consommation', '3 à 55 W selon Winix ; 70 W sur la fiche marchande'], ['Poids', '7 kg'], ['Connectivité', 'Aucune (commande tactile)'], ['Option', 'Module PlasmaWave']],
     strengths: ['Gros débit pour les grandes pièces', 'Préfiltre lavable qui prolonge le filtre principal', 'Pas d’appli nécessaire'],
-    limits: ['Encombrant et assez lourd', 'Consommation maximale élevée', 'La surface de 99 m² suppose un brassage très lent'],
-    verdict: [{ p: 'Pour un séjour ouvert. Le module PlasmaWave est annoncé sans ozone nocif par Winix ; si vous préférez une filtration purement mécanique, vérifiez dans la notice comment le désactiver.' }]
+    limits: ['Débit réduit à 60 m³/h en mode nuit', 'Encombrant : 60 cm de haut et 7 kg', 'La surface de 99 m² suppose un brassage très lent'],
+    verdict: [
+      { p: 'Les 390 m³/h ne valent qu’à la vitesse maximale, à 50,6 dB. En mode nuit, le bruit descend à 27,4 dB, mais [le débit tombe à 60 m³/h selon Winix](https://cdn.shopify.com/s/files/1/0037/4456/3266/files/Winix_Zero_Data_Sheet.pdf). Pour cinq renouvellements d’air par heure, cela ne couvre plus que 5 m², contre **31 m²** à fond.' },
+      { p: 'Dans un séjour, laissez donc le mode automatique accélérer en journée. À 55 W en continu, un mois coûte environ 7,92 €. Winix ajoute un module PlasmaWave : si vous préférez une filtration purement mécanique, vérifiez dans la notice comment le désactiver.' }
+    ]
   },
   {
-    slug: 'xiaomi-smart-air-purifier-4-pro', updatedAt: '2026-12-19', category: 'purificateur', brand: 'Xiaomi', model: 'Smart Air Purifier 4 Pro (BHR5056EU)', name: 'Xiaomi Smart Air Purifier 4 Pro', asin: 'B09KB7T1VL',
+    slug: 'xiaomi-smart-air-purifier-4-pro', updatedAt: '2026-12-21', category: 'purificateur', brand: 'Xiaomi', model: 'Smart Air Purifier 4 Pro (BHR5056EU)', name: 'Xiaomi Smart Air Purifier 4 Pro', asin: 'B09KB7T1VL',
+    seoTitle: 'Xiaomi Air Purifier 4 Pro : 500 m³/h pour un séjour de 40 m²',
+    sourceUrl: 'https://www.mi.com/fr/product/xiaomi-smart-air-purifier-4-pro/specs/', sourceLabel: 'Xiaomi France, Smart Air Purifier 4 Pro, et fiche Amazon.fr consultée le 27 novembre', checkedAt: '2026-12-21',
     type: 'HEPA + charbon, haut débit',
     bestFor: 'Pour un grand séjour, avec un débit d’air purifié de 500 m³/h et un filtre à charbon.',
-    keySpecs: [['CADR', '500 m³/h'], ['Capteurs', 'PM2.5 + PM10'], ['Bruit maxi', '64 dB'], ['Conso.', '50 W']],
-    table: { cadr: '500 m³/h', surface: '≈ 40 m² *', filter: 'HEPA + charbon', noise: '—' },
-    specs: [['Filtration', 'Préfiltre + filtre haute efficacité + charbon actif, ioniseur'], ['CADR particules', '500 m³/h'], ['Surface annoncée', '60 m² (104 m² dans les points clés)'], ['Capteurs', 'PM2.5 laser et PM10'], ['Niveau sonore maxi', '64 dB'], ['Consommation', '50 W'], ['Connectivité', 'Appli Xiaomi Home'], ['Certification', 'TÜV Allergy Care']],
+    keySpecs: [['CADR', '500 m³/h'], ['Capteurs', 'PM2.5 + PM10'], ['Bruit en mode nuit', '33,7 dB(A)'], ['Conso.', '50 W']],
+    table: { cadr: '500 m³/h', surface: '≈ 40 m² *', filter: 'HEPA + charbon', noise: '33,7 dB(A)' },
+    specs: [['Filtration', 'Préfiltre + filtre haute efficacité + charbon actif, ioniseur'], ['CADR particules', '500 m³/h'], ['Surface annoncée', '35 à 60 m² selon Xiaomi (104 m² dans les points clés de la fiche marchande)'], ['Capteurs', 'PM2.5 laser et PM10'], ['Niveau sonore', '33,7 dB(A) en mode nuit, 65 dB(A) au maximum, selon Xiaomi'], ['Poids', '6,8 kg'], ['Consommation', '50 W'], ['Connectivité', 'Appli Xiaomi Home'], ['Certification', 'TÜV Allergy Care']],
     strengths: ['Débit le plus élevé de la sélection', 'Capteur PM10 en plus du PM2.5', 'Bonne réactivité en mode auto'],
-    limits: ['Bruyant à pleine puissance', 'Classe H13 non précisée sur la fiche française', 'Niveau sonore minimal non publié officiellement'],
-    verdict: [{ p: 'Le choix « grande pièce » : à pleine vitesse pendant un épisode de pollen, puis en auto. Placez-le loin des chambres si vous le faites tourner fort.' }]
+    limits: ['Bruyant à pleine puissance', 'Classe H13 non précisée sur la fiche française', '33,7 dB(A) en mode nuit : plus bruyant que les modèles de chambre'],
+    verdict: [
+      { p: 'C’est le purificateur de la sélection à prendre pour un grand séjour. [Xiaomi annonce 500 m³/h et 35 à 60 m²](https://www.mi.com/fr/product/xiaomi-smart-air-purifier-4-pro/specs/). Pour cinq renouvellements d’air par heure, retenez **40 m²**.' },
+      { p: 'À fond, il peut atteindre 65 dB(A) : utilisez cette vitesse quand la pièce est vide, puis repassez en automatique. En mode nuit, [Xiaomi annonce 33,7 dB(A)](https://www.mi.com/fr/product/xiaomi-smart-air-purifier-4-pro/), contre 20,5 dB pour le [Philips 900](/purificateurs-d-air/philips-purificateur-900-ac0950) : ce n’est pas le plus adapté à une chambre. À 50 W en continu, un mois coûte environ 7,20 €. Pour une pièce de 30 m² ou moins, le [4 Lite](/purificateurs-d-air/xiaomi-smart-air-purifier-4-lite) suffit.' }
+    ]
   },
   // ——— Déshumidificateurs ———
   // * Technologie non écrite par le fabricant ou le vendeur, déduite de la classe de capacité et de poids.
   {
     slug: 'meaco-dd8l-zambezi', updatedAt: '2026-12-20', category: 'deshumidificateur', brand: 'Meaco', model: 'DD8L Zambezi', name: 'Meaco DD8L Zambezi', asin: 'B085D5NZ3T',
     sourceUrl: 'https://eu.meaco.com/fr/collections/deshumidificateurs-pour-le-sechage-du-linge/products/meaco-dd8l-zambezi-luftentfeuchter?variant=37806404731046', sourceLabel: 'Meaco Europe, DD8L Zambezi par vitesse', checkedAt: '2026-12-19',
+    seoTitle: 'Meaco DD8L Zambezi : déshumidifier une pièce froide dès 1 °C',
     type: 'Dessiccation',
     bestFor: 'Pour une pièce froide ou peu chauffée (cellier, chambre d’amis, véranda) : fonctionne dès 1 °C et sèche bien le linge.',
     keySpecs: [['Extraction à 20 °C, 60 % HR', '8,3 L/j en vitesse 3'], ['Fonctionne', 'de 1 à 37 °C'], ['Puissance en vitesse 3', '661 W à 20 °C, 60 % HR'], ['Bruit annoncé', 'dès 41 dB']],
@@ -261,6 +320,7 @@ const raw = [
   {
     slug: 'delonghi-tasciugo-ariadry-light-dns65', category: 'deshumidificateur', brand: 'De’Longhi', model: 'Tasciugo AriaDry Light DNS65', name: 'De’Longhi Tasciugo AriaDry Light DNS65', asin: 'B07HGC612Y',
     sourceUrl: 'https://www.delonghi.com/fr-fr/p/tasciugo-ariadry-light-dns65-tasciugo-ariadry-light-dehumidifier/DNS65.html?pid=0148112605', sourceLabel: 'De’Longhi France, DNS65, données techniques', checkedAt: '2026-12-19',
+    seoTitle: 'De’Longhi DNS65 : sécher le linge dans une pièce fraîche',
     type: 'Dessiccation à la zéolite',
     bestFor: 'Pour sécher du linge en pièce fraîche, avec mode buanderie et puissance de 520 W.',
     keySpecs: [['Extraction', '6 L/24 h à 30 °C, 80 % HR'], ['Puissance', '520 W'], ['Bruit annoncé', '34 dB(A)'], ['Mode linge', 'Oui']],
