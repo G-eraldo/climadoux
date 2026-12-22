@@ -3,8 +3,8 @@ import { site, categories } from '#shared/data/site.js'
 import { guides, guideBySlug } from '#shared/data/guides.js'
 import { productsByCategory } from '#shared/data/products.js'
 
-// Le guide salle de bain est ajouté ici : `featured` dans ses données forcerait une fausse date de mise à jour.
-const featuredGuides = [...guides.filter(g => g.featured), guideBySlug('chauffage-d-appoint-salle-de-bain')]
+// Ces guides sont ajoutés ici : `featured` dans leurs données forcerait une fausse date de mise à jour.
+const featuredGuides = [...guides.filter(g => g.featured), guideBySlug('chauffage-d-appoint-salle-de-bain'), guideBySlug('deshumidificateur-silencieux')]
 const counts = Object.fromEntries(categories.map(c => [c.key, productsByCategory(c.key).length]))
 
 usePageSeo({
@@ -61,7 +61,7 @@ usePageSeo({
       <div class="mt-8 grid gap-5 sm:grid-cols-2">
         <NuxtLink
           v-for="g in featuredGuides" :key="g.slug" :to="`/guides/${g.slug}`"
-          class="press group rounded-[var(--radius-card)] bg-surface p-6 shadow-card transition-shadow duration-200 hover:shadow-lift"
+          class="press group rounded-[var(--radius-card)] bg-surface p-6 sm:last:odd:col-span-2 shadow-card transition-shadow duration-200 hover:shadow-lift"
         >
           <p class="text-xs font-semibold uppercase tracking-[0.08em] text-muted">{{ g.kicker }}</p>
           <h3 class="mt-2 text-xl font-semibold leading-snug tracking-[-0.02em]">{{ g.title }}</h3>
