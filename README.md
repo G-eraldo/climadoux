@@ -1,6 +1,6 @@
 # Le Climat Idéal
 
-Site d’affiliation Amazon consacré aux humidificateurs, chauffages d’appoint électriques et purificateurs d’air. Nuxt 4 (SSR) + Tailwind CSS 4, contenus dans le code, déployé sur Dokploy.
+Site d’affiliation Amazon consacré aux humidificateurs, chauffages d’appoint électriques et purificateurs d’air. Nuxt 4 (SSR) + Tailwind CSS 4, contenus dans le code, déployé sur Vercel.
 
 ## Démarrer
 
@@ -26,7 +26,7 @@ pnpm check:seo       # démarre le serveur compilé et contrôle toutes les page
 
 Règles éditoriales (formation SEO) : une intention par page, réponse courte en tête, chiffres sourcés et datés, aucune note ni test inventé, aucun prix affiché, affiliation signalée, liens `rel="sponsored"`.
 
-## Variables d’environnement (Dokploy)
+## Variables d’environnement (Vercel)
 
 ```text
 NUXT_PUBLIC_SITE_URL=https://leclimatideal.fr
@@ -65,12 +65,11 @@ Recette automatique : `pnpm check:tracking` (Playwright, 15 contrôles, exécut�
 
 Cas non standard, non couvert : si le navigateur refuse à la fois l’écriture du refus et la suppression de l’ancien accord, cet accord reste et GA4 revient au rechargement.
 
-## Déploiement Dokploy
+## Déploiement Vercel
 
-1. Créer un dépôt GitHub et pousser `main`.
-2. Dans Dokploy : nouvelle application, source GitHub, build type **Dockerfile**, port **3000**.
-3. Renseigner les variables ci-dessus (d’abord `SITE_LIVE=false` sur le domaine provisoire).
-4. Ajouter le domaine `leclimatideal.fr` (+ `www` en redirection), HTTPS Let’s Encrypt.
-5. Passer `NUXT_PUBLIC_SITE_LIVE=true`, redéployer, puis déclarer le site et `/sitemap.xml` dans Google Search Console et Bing Webmaster Tools.
+1. Le projet Vercel `climadoux` est relié au dépôt GitHub : `main` part en production, chaque PR reçoit une prévisualisation.
+2. Renseigner les variables ci-dessus dans les réglages du projet, puis redéployer pour les appliquer.
+3. Domaine `leclimatideal.fr`, avec `www` en redirection. Le DNS est géré chez OVH et pointe vers Vercel.
+4. Avec `NUXT_PUBLIC_SITE_LIVE=true`, déclarer le site et `/sitemap.xml` dans Google Search Console et Bing Webmaster Tools.
 
 Saison haute : novembre à février (chauffage, air sec). Publier et indexer immédiatement.
