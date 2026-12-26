@@ -23,7 +23,7 @@
 ## Pour mettre en ligne (à faire par l’éditeur)
 - [x] Domaine `leclimatideal.fr` acheté (28/11/2026).
 - [ ] Créer un identifiant de suivi Amazon dédié (Partenaires → Gérer les identifiants de suivi), ex. `leclimatideal-21`, et ajouter le site dans la liste des sites du compte.
-- [x] Créer le dépôt GitHub, connecter Dokploy (voir README), variables d’environnement. Site en ligne, vérifié le 23/12/2026.
+- [x] Créer le dépôt GitHub, connecter Vercel (voir README), variables d’environnement. Site en ligne, vérifié le 23/12/2026.
 - [x] Passer `NUXT_PUBLIC_SITE_LIVE=true`, Search Console + sitemap (44 URL, accueil indexé, vérifié le 23/12/2026).
 
 ## Prochains contenus (après vérification SERP)
