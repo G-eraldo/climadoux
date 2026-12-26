@@ -83,13 +83,13 @@ const raw = [
     ]
   },
   {
-    slug: 'klarstein-heatpal', updatedAt: '2026-12-21', category: 'chauffage', brand: 'Klarstein', model: 'HeatPal ACO11-90400', name: 'Klarstein HeatPal (marbre)', asin: 'B07JG98GLC',
+    slug: 'klarstein-heatpal', updatedAt: '2026-12-26', category: 'chauffage', brand: 'Klarstein', model: 'HeatPal ACO11-90400', name: 'Klarstein HeatPal (marbre)', asin: 'B07JG98GLC',
     seoTitle: 'Klarstein HeatPal : chauffage infrarouge en marbre, 1 300 W',
     type: 'Panneau infrarouge',
     bestFor: 'Pour chauffer sans ventilateur devant un canapé. Le marbre restitue la chaleur après l’arrêt.',
-    keySpecs: [['Puissance', '1 300 W'], ['Surface annoncée', '30 m²'], ['Technologie', 'Rayonnant + marbre'], ['Poids', '11,3 kg']],
+    keySpecs: [['Puissance', '1 300 W'], ['Surface annoncée', '13 à 30 m² selon la source'], ['Technologie', 'Rayonnant + marbre'], ['Poids', '11,3 kg']],
     table: { type: 'Infrarouge', power: '1 300 W', surface: '30 m² (25 m² au plus sur le site britannique de la marque)', thermostat: 'Oui' },
-    specs: [['Technologie', 'Panneau rayonnant infrarouge, accumulation dans une plaque de marbre'], ['Puissance', '1 300 W'], ['Surface annoncée', '30 m²'], ['Thermostat', 'Oui'], ['Sécurité', 'Coupure anti-basculement, protection surchauffe, antigel sous 3 °C'], ['Poids', '11,3 kg'], ['Câble', '1,8 m']],
+    specs: [['Technologie', 'Panneau rayonnant infrarouge, accumulation dans une plaque de marbre'], ['Puissance', '1 300 W'], ['Surface annoncée', '30 m² sur la fiche marchande ; 13 à 25 m² sur le site britannique de Klarstein'], ['Thermostat', 'Oui'], ['Sécurité', 'Coupure anti-basculement, protection surchauffe, antigel sous 3 °C'], ['Poids', '11,3 kg'], ['Câble', '1,8 m']],
     strengths: ['Silencieux, chaleur rayonnante ressentie rapidement à proximité', 'Coupure anti-basculement', 'Restitue un peu de chaleur après l’arrêt'],
     limits: ['Surface de 30 m² sur la fiche marchande, 13 à 25 m² sur le site britannique de Klarstein', 'Lourd pour un appareil mobile', 'Les « plus de 90 % de chaleur utilisée » sont une allégation du vendeur'],
     verdict: [
