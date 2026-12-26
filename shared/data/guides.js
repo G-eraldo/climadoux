@@ -9,7 +9,8 @@ const SRC = {
   ademe: { label: 'ADEME — Bons gestes de chauffage (confort entre 40 et 60 % d’humidité)', url: 'https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/chauffer/bons-gestes-chauffage-plus-economique' },
   epaHumid: { label: 'US EPA — Use and Care of Home Humidifiers (eau, poussière blanche, nettoyage)', url: 'https://www.epa.gov/indoor-air-quality-iaq/use-and-care-home-humidifiers' },
   epaCleaners: { label: 'US EPA — Guide to Air Cleaners in the Home (CADR, HEPA, charbon actif)', url: 'https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home' },
-  aham: { label: 'AHAM Verifide — programme de certification du CADR', url: 'https://ahamverifide.org/' }
+  aham: { label: 'AHAM Verifide — programme de certification du CADR', url: 'https://ahamverifide.org/' },
+  ceremaAtmo: { label: 'Cerema / ATMO Grand Est — Qualité de l’air intérieur de bâtiments biosourcés, rapport PROJ-EN-346 ind. 2, p. 12 (16 juin 2020, seuil > 70 %)', url: 'https://www.grand-est.developpement-durable.gouv.fr/IMG/pdf/20200616_gite_alsacien.pdf' }
 }
 
 export const guides = [
@@ -575,31 +576,59 @@ export const guides = [
   {
     slug: 'taux-humidite-ideal-maison', category: 'humidificateur', featured: true,
     kicker: 'Comprendre', short: 'Taux d’humidité idéal',
-    title: 'Quel taux d’humidité dans une maison ?',
-    description: 'Le taux d’humidité à viser en intérieur, comment le mesurer et que faire quand l’air est trop sec ou trop humide.',
-    publishedAt: '2026-11-27', updatedAt: '2026-12-21',
-    answer: 'Visez entre 40 et 50 % d’humidité relative, et restez sous 60 % : au-delà, moisissures et acariens se développent plus facilement. Mesurez avec un hygromètre avant d’acheter un humidificateur ou un déshumidificateur.',
-    products: ['levoit-dual-200s', 'stadler-form-oskar'],
-    sources: [SRC.epaMold, SRC.ademe, SRC.aeration],
+    title: 'Quel taux d’humidité dans une maison et une chambre ?',
+    metaTitle: 'Taux d’humidité idéal : maison et chambre',
+    description: 'Taux d’humidité idéal en maison et chambre (40 à 50 %), seuil de 70 %, humidificateur ou déshumidificateur : repères sourcés, comparatif documenté, non testé.',
+    publishedAt: '2026-11-27', updatedAt: '2026-12-26',
+    answer: 'Dans une maison comme dans une chambre, visez entre 40 et 50 % d’humidité relative, et restez sous 60 % selon l’EPA : au-delà de 70 %, le risque de moisissures augmente nettement. Mesurez d’abord avec un hygromètre, aérez au moins 10 minutes par jour et écartez toute infiltration avant d’équiper. Comparatif documenté : produit non testé par la rédaction.',
+    products: ['levoit-dual-200s', 'stadler-form-oskar', 'bosch-dry-2000', 'meaco-arete-two-20l', 'meaco-dd8l-zambezi'],
+    sources: [SRC.epaMold, SRC.ademe, SRC.aeration, SRC.ceremaAtmo, SRC.bosch, SRC.arete, SRC.zambezi, SRC.dns65],
     body: [
-      { h2: 'Quel taux d’humidité viser ?' },
+      { h2: 'Quel taux d’humidité viser ?' },
       { table: { head: ['Humidité relative', 'Ce qui se passe', 'Que faire'], rows: [
-        ['Moins de 30 %', 'Air sec : gorge et peau irritées, électricité statique, bois qui travaille', 'Humidifier, sans dépasser 50 %'],
-        ['30 à 40 %', 'Convient selon l’EPA, un peu sec selon l’ADEME', 'Rien si vous ne ressentez pas de gêne'],
+        ['Moins de 30 %', 'Air sec : inconfort possible (peau, gorge, électricité statique, boiseries)', 'Vérifier les mesures, envisager un humidificateur sans dépasser 50 %'],
+        ['30 à 40 %', 'Convient selon l’EPA, un peu sec selon l’ADEME', 'Rien si vous ne ressentez aucune gêne'],
         ['40 à 50 %', 'Convient selon l’EPA et l’ADEME', 'Rien, sinon aérer chaque jour'],
-        ['50 à 60 %', 'Convient selon l’ADEME, à surveiller selon l’EPA', 'Aérer, vérifier la ventilation'],
-        ['Plus de 60 %', 'Condensation, moisissures, acariens favorisés', 'Ventiler, chercher la cause, [déshumidifier](/guides/quel-deshumidificateur-choisir) si besoin']
+        ['50 à 60 %', 'Convient selon l’ADEME, à surveiller selon l’EPA', 'Aérer et contrôler la ventilation'],
+        ['60 à 70 %', 'Au-dessus du plafond conseillé par l’EPA', 'Chercher la source de vapeur, ventiler, contrôler les parois froides'],
+        ['Plus de 70 %', 'Excès d’humidité pouvant favoriser les moisissures (Cerema / ATMO Grand Est)', 'Traiter d’abord la cause et la ventilation ; voir si un [déshumidificateur](/guides/quel-deshumidificateur-choisir) peut dépanner']
       ] } },
       { h2: 'Pourquoi lit-on 30 à 50 % ou 40 à 60 % ?' },
-      { p: 'Les deux repères existent. L’agence américaine de l’environnement ([EPA](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)) cherche surtout à éviter les moisissures : elle conseille 30 à 50 %, et moins de 60 % dans tous les cas. L’[ADEME](https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/chauffer/bons-gestes-chauffage-plus-economique) parle de confort et retient 40 à 60 %. **Entre 40 et 50 %, vous respectez les deux.** Si vos vitres ruissellent, visez le bas de cette plage.' },
+      { p: 'Les deux repères coexistent. L’agence américaine de l’environnement ([EPA](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home), page mise à jour le 18 février 2026) recommande de rester sous **60 %** d’humidité relative, idéalement entre **30 et 50 %**, pour limiter le risque de moisissures. L’[ADEME](https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/chauffer/bons-gestes-chauffage-plus-economique) retient **40 à 60 %** comme plage de confort. **Entre 40 et 50 %, vous respectez les deux repères**, y compris dans une chambre.' },
+      { h2: 'Que signifie un taux supérieur à 70 % ?' },
+      { p: 'Un rapport du [Cerema et d’ATMO Grand Est](https://www.grand-est.developpement-durable.gouv.fr/IMG/pdf/20200616_gite_alsacien.pdf) (16 juin 2020, p. 12, hébergé par la DREAL Grand Est) rappelle qu’une humidité relative **supérieure à 70 %** peut favoriser le développement de moisissures. Au-delà de ce seuil, l’objectif n’est pas d’acheter un appareil au hasard, mais de comprendre d’où vient l’eau dans l’air.' },
+      { ul: [
+        '**Une hausse ponctuelle** (douche, cuisson, linge étendu) doit redescendre après aération ou extraction. Un pic de 15 minutes après une douche ne suffit pas à diagnostiquer un logement humide.',
+        '**Un taux durablement au-dessus de 70 %** dans une pièce aérée signale souvent un défaut de ventilation, un pont thermique (mur froid) ou une entrée d’eau (infiltration, fuite, remontée capillaire).',
+        '**Dans une chambre**, la respiration nocturne et une porte fermée font monter l’humidité relative : relevez le taux le matin avant d’ouvrir, puis après 10 minutes d’aération.'
+      ] },
+      { p: 'Sur la question des effets respiratoires ou allergiques, référez-vous aux recommandations des autorités sanitaires et à un professionnel de santé. Ce guide se limite aux repères d’hygrométrie et aux limites techniques des appareils.' },
       { h2: 'Comment mesurer l’humidité ?' },
-      { p: 'Un hygromètre se place à hauteur d’homme, loin d’une fenêtre, d’un radiateur ou de la salle de bain. Relevez-le à différents moments : l’humidité varie avec la cuisine, les douches, le séchage du linge et le chauffage.' },
-      { h2: 'Pourquoi l’air est-il si sec en hiver ?' },
-      { p: 'L’air froid extérieur contient peu d’eau. Une fois réchauffé à l’intérieur, son humidité relative chute. C’est pourquoi l’air paraît souvent plus sec quand le chauffage tourne fort.' },
-      { h2: 'Faut-il aérer même en hiver ?' },
-      { p: 'Les pouvoirs publics recommandent d’ouvrir les fenêtres en grand **au moins 10 minutes par jour**, été comme hiver. Aérer n’assèche pas la maison durablement en hiver, mais renouvelle l’air et évacue l’humidité produite à l’intérieur.' },
-      { callout: 'Si le taux dépasse régulièrement 60 %, cherchez d’abord la source de vapeur et vérifiez la ventilation. En cas de [buée persistante](/guides/condensation-fenetre), voyez quand [un déshumidificateur](/deshumidificateurs) peut aider.', title: 'Excès d’humidité' },
-      { callout: 'Les deux appareils ci-dessous ajoutent de l’eau à l’air. Envisagez-les uniquement si plusieurs mesures confirment un air sec, sous 30 %. Le [guide de choix](/guides/quel-humidificateur-choisir) compare les technologies et l’entretien.', title: 'Air sec' }
+      { p: 'Placez un hygromètre à hauteur d’homme, loin d’une fenêtre, d’un radiateur, d’une bouche de VMC et de la salle de bain. Dans une chambre, évitez la table de chevet collée à un mur extérieur. Faites plusieurs relevés sur plusieurs jours : l’humidité relative varie avec la température intérieure, les douches, la cuisine, le séchage du linge et le chauffage.' },
+      { h2: 'Pourquoi l’air est-il si sec en hiver ?' },
+      { p: 'L’air froid extérieur contient peu de vapeur d’eau. Une fois réchauffé à l’intérieur, son humidité relative chute. C’est pourquoi un logement chauffé paraît souvent plus sec en hiver, même sans changement d’aération.' },
+      { h2: 'Faut-il aérer même en hiver ?' },
+      { p: 'Le [ministère de la Transition écologique](https://www.ecologie.gouv.fr/politiques-publiques/qualite-lair-interieur) (page mise à jour le 24 avril 2025) recommande d’ouvrir les fenêtres en grand **au moins 10 minutes par jour**, été comme hiver, et davantage lors d’activités générant de la vapeur. Aérer renouvelle l’air et évacue l’humidité produite à l’intérieur.' },
+      { h2: 'Trop humide : quand un déshumidificateur se justifie' },
+      { p: 'Un déshumidificateur devient pertinent lorsque le taux reste au-dessus de 60 % malgré une aération quotidienne et une VMC en état de marche — par exemple pour sécher du linge en hiver, assécher une pièce peu ventilée ou réduire une [condensation persistante sur les vitres](/guides/condensation-fenetre). **Il ne règle ni une infiltration, ni une fuite, ni une VMC en panne** : si un mur reste mouillé ou si l’air stagne, il faut traiter la cause avant de brancher un appareil.' },
+      { p: 'Le point piège sur les fiches techniques est l’écart entre la **capacité commerciale** (souvent mesurée à 30 °C et 80 % d’humidité relative) et l’**extraction réelle** à température domestique. À 20 °C et 60 % d’humidité, un appareil vendu comme « 20 L » extrait nettement moins d’eau par jour. Comparez toujours les débits à température et humidité égales, selon les données fabricants datées ci-dessous.' },
+      { table: { head: ['Modèle', 'Technologie', 'Extraction annoncée (fabricant)', 'Pièce / plage', 'Bruit annoncé', 'Relevé'], rows: [
+        ['[Meaco Arete Two 20L](/deshumidificateurs/meaco-arete-two-20l)', 'Compresseur', '20,45 L/j (30 °C, 80 % HR) ; 8,5 L/j (20 °C, 60 % HR) ; 3,35 L/j (10 °C, 60 % HR)', '5 à 35 °C (selon doc. Meaco, absent de la page FR lue le 21/12 ; m² non publiés)', 'dès 38 dB', '19/12/2026'],
+        ['[Bosch Dry 2000](/deshumidificateurs/bosch-dry-2000)', 'Compresseur', '12 L/j (30 °C, 80 % HR) ; 7 L/j (27 °C, 60 % HR) ; 20 °C non précisé', 'Jusqu’à 24 m², 5 à 35 °C', '35–38 dB(A)', '19/12/2026'],
+        ['[Bosch Dry 4000](/deshumidificateurs/bosch-dry-4000)', 'Compresseur', '16 L/j (30 °C, 80 % HR) ; 9,5 L/j (27 °C, 60 % HR) ; 20 °C non précisé', 'Jusqu’à 33 m², 5 à 35 °C', '38–40 dB(A)', '19/12/2026'],
+        ['[Meaco DD8L Zambezi](/deshumidificateurs/meaco-dd8l-zambezi)', 'Dessiccation', '3,9 / 8 / 8,3 L/j (20 °C, 60 % HR, vitesses 1 à 3)', 'Jusqu’à 42 m², 1 à 37 °C', 'dès 41 dB', '19/12/2026'],
+        ['[De’Longhi DNS65](/deshumidificateurs/delonghi-tasciugo-ariadry-light-dns65)', 'Dessiccation (selon titre Amazon ; non précisé sur la page FR)', '6 L/24 h (30 °C, 80 % HR) ; plage T° non publiée', 'Non publiée sur la page FR', '34 dB(A)', '19/12/2026']
+      ] } },
+      { p: 'Pour approfondir sans refaire le choix ici : parcourez la sélection [déshumidificateurs](/deshumidificateurs), le comparatif technique [compresseur ou dessiccation](/guides/quel-deshumidificateur-choisir) (utile pour choisir entre pièce chauffée et pièce froide) et le guide [déshumidificateur silencieux pour une chambre](/guides/deshumidificateur-silencieux). Comparatif documenté : produit non testé par la rédaction. Ces chiffres proviennent uniquement des fiches et notices fabricants.' },
+      { h2: 'Humidificateur ou déshumidificateur ?' },
+      { p: 'Les deux appareils ont des rôles opposés. Choisissez uniquement après plusieurs mesures à l’hygromètre, pas au ressenti.' },
+      { table: { head: ['Situation mesurée', 'Famille adaptée', 'À retenir'], rows: [
+        ['Sous 30 % durablement (souvent en hiver, pièce chauffée)', 'Humidificateur', 'Ajouter de l’eau sans dépasser 50 % ; voir le [guide d’achat](/guides/quel-humidificateur-choisir) et l’[entretien](/guides/entretenir-humidificateur)'],
+        ['Entre 40 et 50 %', 'Aucun appareil', 'Maintenir l’aération quotidienne (10 minutes minimum)'],
+        ['Au-dessus de 60 % malgré aération (et surtout > 70 %)', 'Déshumidificateur (en appoint)', 'Vérifier d’abord ventilation et infiltrations ; comparer à température réelle']
+      ] } },
+      { callout: 'Si le taux dépasse régulièrement 60 % (et à plus forte raison 70 %), cherchez d’abord la source de vapeur, vérifiez la VMC et écartez toute infiltration. En cas de [buée persistante aux vitres](/guides/condensation-fenetre), voyez les gestes prioritaires avant d’acheter.', title: 'Excès d’humidité' },
+      { callout: 'Pour un air durablement sous 30 %, le [Levoit Dual 200S](/humidificateurs/levoit-dual-200s) (ultrasons, 3 L, 10 à 27 m², relevé du 19/12/2026) cible une chambre avec capteur intégré, et le [Stadler Form Oskar](/humidificateurs/stadler-form-oskar) (évaporation, 3,5 L, jusqu’à 50 m², 370 g/h max., relevé du 21/12/2026) vise un séjour. Ne les utilisez que si les mesures confirment un air sec.', title: 'Air sec' }
     ]
   },
   {
