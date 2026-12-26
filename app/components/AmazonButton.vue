@@ -1,5 +1,6 @@
 <script setup>
 import { amazonUrl } from '~/composables/usePageSeo.js'
+import { products } from '#shared/data/products.js'
 const props = defineProps({
   asin: { type: String, required: true },
   label: { type: String, default: 'Voir le prix sur Amazon' },
@@ -7,12 +8,14 @@ const props = defineProps({
 })
 const config = useRuntimeConfig()
 const href = amazonUrl(props.asin, config.public.amazonTag)
+const unavailable = products.some(p => p.asin === props.asin && p.unavailable)
 const isDev = import.meta.dev
 </script>
 
 <template>
+  <span v-if="unavailable" class="inline-flex items-center justify-center rounded-full border border-line px-4 py-2.5 text-sm font-medium text-muted">Indisponible sur Amazon</span>
   <a
-    v-if="href" :href="href" target="_blank" rel="sponsored nofollow noopener"
+    v-else-if="href" :href="href" target="_blank" rel="sponsored nofollow noopener"
     class="press inline-flex items-center justify-center gap-2 rounded-full bg-ink font-medium text-white shadow-card hover:bg-ink/85"
     :class="size === 'lg' ? 'px-6 py-3.5 text-[1rem]' : size === 'sm' ? 'px-4 py-3 text-sm' : 'px-4 py-2.5 text-sm'"
   >

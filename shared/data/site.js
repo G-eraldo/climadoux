@@ -21,6 +21,14 @@ export const site = {
   }
 }
 
+// Éditeur du site, pour le JSON-LD.
+export const publisherLd = {
+  '@type': 'Organization',
+  name: 'La Fabrique du Code',
+  url: 'https://lafabriqueducode.fr/',
+  sameAs: ['https://lafabriqueducode.fr/']
+}
+
 // key = valeur de `category` dans les produits/guides ; slug = segment d'URL.
 export const categories = [
   {
@@ -82,4 +90,4 @@ export const legalLinks = [
 
 // Date affichée (attribut updated-at) des pages institutionnelles, reprise comme lastmod du sitemap.
 // check-content.mjs vérifie que chaque page affiche bien cette date : pas de copie qui diverge.
-export const pageUpdatedAt = { '/a-propos': '2026-12-21', '/methode': '2026-12-15', '/affiliation': '2026-11-29' }
+export const pageUpdatedAt = { '/a-propos': '2026-12-26', '/methode': '2026-12-15', '/affiliation': '2026-11-29' }

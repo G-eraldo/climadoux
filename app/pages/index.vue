@@ -1,5 +1,5 @@
 <script setup>
-import { site, categories } from '#shared/data/site.js'
+import { site, categories, publisherLd } from '#shared/data/site.js'
 import { guides, guideBySlug } from '#shared/data/guides.js'
 import { productsByCategory } from '#shared/data/products.js'
 
@@ -12,7 +12,7 @@ usePageSeo({
   description: site.description,
   path: '/',
   jsonLd: [
-    { '@type': 'WebSite', name: site.name, url: `https://${site.domain}/`, inLanguage: 'fr-FR' },
+    { '@type': 'WebSite', name: site.name, url: `https://${site.domain}/`, inLanguage: 'fr-FR', publisher: publisherLd },
     { '@type': 'Organization', name: site.name, url: `https://${site.domain}/`, logo: `https://${site.domain}/logo.png`, founder: { '@type': 'Person', name: site.publisher.name } }
   ]
 })

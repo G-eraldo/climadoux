@@ -16,6 +16,10 @@ for (const p of products) {
   if (!p.strengths?.length || !p.limits?.length) errors.push(`${p.slug} : points forts/limites manquants`)
 }
 for (const g of guides) for (const s of g.products || []) if (!slugs.has(s)) errors.push(`guide ${g.slug} : produit inconnu ${s}`)
+const unavailable = new Set(products.filter(p => p.unavailable).map(p => p.slug))
+for (const { slug, products: list } of [...guides, ...Object.entries(hubs).map(([slug, h]) => ({ slug, products: (h.picks || []).map(p => p.slug) }))]) {
+  for (const s of list || []) if (unavailable.has(s)) errors.push(`${slug} : met en avant ${s}, indisponible sur Amazon`)
+}
 for (const c of categories) {
   if (!hubs[c.key]) errors.push(`hub manquant : ${c.key}`)
   if (c.pillarGuide && !guides.some(g => g.slug === c.pillarGuide)) errors.push(`guide pilier introuvable : ${c.pillarGuide}`)
