@@ -580,7 +580,7 @@ export const guides = [
     metaTitle: 'Taux d’humidité idéal : maison et chambre',
     description: 'Taux d’humidité idéal en maison et chambre (40 à 50 %), seuil de 70 %, humidificateur ou déshumidificateur : repères sourcés, comparatif documenté, non testé.',
     publishedAt: '2026-11-27', updatedAt: '2026-12-26',
-    answer: 'Dans une maison comme dans une chambre, visez entre 40 et 50 % d’humidité relative, et restez sous 60 % selon l’EPA : au-delà de 70 %, le risque de moisissures augmente nettement. Mesurez d’abord avec un hygromètre, aérez au moins 10 minutes par jour et écartez toute infiltration avant d’équiper. Comparatif documenté : produit non testé par la rédaction.',
+    answer: 'Dans une maison comme dans une chambre, visez entre 40 et 50 % d’humidité relative, et restez sous 60 % selon l’EPA : au-delà de 70 %, l’excès d’humidité peut favoriser les moisissures. Mesurez d’abord avec un hygromètre, aérez au moins 10 minutes par jour et écartez toute infiltration avant d’équiper.',
     products: ['levoit-dual-200s', 'stadler-form-oskar', 'bosch-dry-2000', 'meaco-arete-two-20l', 'meaco-dd8l-zambezi'],
     sources: [SRC.epaMold, SRC.ademe, SRC.aeration, SRC.ceremaAtmo, SRC.bosch, SRC.arete, SRC.zambezi, SRC.dns65],
     body: [
@@ -613,18 +613,20 @@ export const guides = [
       { p: 'Un déshumidificateur devient pertinent lorsque le taux reste au-dessus de 60 % malgré une aération quotidienne et une VMC en état de marche — par exemple pour sécher du linge en hiver, assécher une pièce peu ventilée ou réduire une [condensation persistante sur les vitres](/guides/condensation-fenetre). **Il ne règle ni une infiltration, ni une fuite, ni une VMC en panne** : si un mur reste mouillé ou si l’air stagne, il faut traiter la cause avant de brancher un appareil.' },
       { p: 'Le point piège sur les fiches techniques est l’écart entre la **capacité commerciale** (souvent mesurée à 30 °C et 80 % d’humidité relative) et l’**extraction réelle** à température domestique. À 20 °C et 60 % d’humidité, un appareil vendu comme « 20 L » extrait nettement moins d’eau par jour. Comparez toujours les débits à température et humidité égales, selon les données fabricants datées ci-dessous.' },
       { table: { head: ['Modèle', 'Technologie', 'Extraction annoncée (fabricant)', 'Pièce / plage', 'Bruit annoncé', 'Relevé'], rows: [
-        ['[Meaco Arete Two 20L](/deshumidificateurs/meaco-arete-two-20l)', 'Compresseur', '20,45 L/j (30 °C, 80 % HR) ; 8,5 L/j (20 °C, 60 % HR) ; 3,35 L/j (10 °C, 60 % HR)', '5 à 35 °C (selon doc. Meaco, absent de la page FR lue le 21/12 ; m² non publiés)', 'dès 38 dB', '19/12/2026'],
+        ['[Meaco Arete Two 20L](/deshumidificateurs/meaco-arete-two-20l)', 'Compresseur', '20,45 L/j (30 °C, 80 % HR) ; 8,5 L/j (20 °C, 60 % HR) ; 3,35 L/j (10 °C, 60 % HR)', '5 à 35 °C, surface non publiée', 'dès 38 dB', '19/12/2026'],
         ['[Bosch Dry 2000](/deshumidificateurs/bosch-dry-2000)', 'Compresseur', '12 L/j (30 °C, 80 % HR) ; 7 L/j (27 °C, 60 % HR) ; 20 °C non précisé', 'Jusqu’à 24 m², 5 à 35 °C', '35–38 dB(A)', '19/12/2026'],
         ['[Bosch Dry 4000](/deshumidificateurs/bosch-dry-4000)', 'Compresseur', '16 L/j (30 °C, 80 % HR) ; 9,5 L/j (27 °C, 60 % HR) ; 20 °C non précisé', 'Jusqu’à 33 m², 5 à 35 °C', '38–40 dB(A)', '19/12/2026'],
         ['[Meaco DD8L Zambezi](/deshumidificateurs/meaco-dd8l-zambezi)', 'Dessiccation', '3,9 / 8 / 8,3 L/j (20 °C, 60 % HR, vitesses 1 à 3)', 'Jusqu’à 42 m², 1 à 37 °C', 'dès 41 dB', '19/12/2026'],
-        ['[De’Longhi DNS65](/deshumidificateurs/delonghi-tasciugo-ariadry-light-dns65)', 'Dessiccation (selon titre Amazon ; non précisé sur la page FR)', '6 L/24 h (30 °C, 80 % HR) ; plage T° non publiée', 'Non publiée sur la page FR', '34 dB(A)', '19/12/2026']
+        ['[De’Longhi DNS65](/deshumidificateurs/delonghi-tasciugo-ariadry-light-dns65)', 'Dessiccation', '6 L/j (30 °C, 80 % HR)', 'Non publiées', '34 dB(A)', '19/12/2026']
       ] } },
-      { p: 'Pour approfondir sans refaire le choix ici : parcourez la sélection [déshumidificateurs](/deshumidificateurs), le comparatif technique [compresseur ou dessiccation](/guides/quel-deshumidificateur-choisir) (utile pour choisir entre pièce chauffée et pièce froide) et le guide [déshumidificateur silencieux pour une chambre](/guides/deshumidificateur-silencieux). Comparatif documenté : produit non testé par la rédaction. Ces chiffres proviennent uniquement des fiches et notices fabricants.' },
+      { p: 'Pour approfondir sans refaire le choix ici : parcourez la sélection [déshumidificateurs](/deshumidificateurs), le comparatif technique [compresseur ou dessiccation](/guides/quel-deshumidificateur-choisir) (utile pour choisir entre pièce chauffée et pièce froide) et le guide [déshumidificateur silencieux pour une chambre](/guides/deshumidificateur-silencieux). Appareils non testés. Ces chiffres proviennent des fiches et notices des fabricants.' },
       { h2: 'Humidificateur ou déshumidificateur ?' },
       { p: 'Les deux appareils ont des rôles opposés. Choisissez uniquement après plusieurs mesures à l’hygromètre, pas au ressenti.' },
       { table: { head: ['Situation mesurée', 'Famille adaptée', 'À retenir'], rows: [
         ['Sous 30 % durablement (souvent en hiver, pièce chauffée)', 'Humidificateur', 'Ajouter de l’eau sans dépasser 50 % ; voir le [guide d’achat](/guides/quel-humidificateur-choisir) et l’[entretien](/guides/entretenir-humidificateur)'],
+        ['Entre 30 et 40 %', 'Aucun appareil sans gêne ressentie', 'Refaire des mesures sur plusieurs jours ; en cas de gêne, un humidificateur réglé à 50 % au plus'],
         ['Entre 40 et 50 %', 'Aucun appareil', 'Maintenir l’aération quotidienne (10 minutes minimum)'],
+        ['Entre 50 et 60 %', 'Aucun appareil dans la plupart des cas', 'Aérer, vérifier la ventilation et surveiller le taux'],
         ['Au-dessus de 60 % malgré aération (et surtout > 70 %)', 'Déshumidificateur (en appoint)', 'Vérifier d’abord ventilation et infiltrations ; comparer à température réelle']
       ] } },
       { callout: 'Si le taux dépasse régulièrement 60 % (et à plus forte raison 70 %), cherchez d’abord la source de vapeur, vérifiez la VMC et écartez toute infiltration. En cas de [buée persistante aux vitres](/guides/condensation-fenetre), voyez les gestes prioritaires avant d’acheter.', title: 'Excès d’humidité' },
