@@ -20,7 +20,7 @@ const path = `/${cat.slug}/${product.slug}`
 const isAmazonSource = product.sourceUrl.startsWith('https://www.amazon.fr/')
 const sourceHref = isAmazonSource ? (amazonUrl(product.asin, useRuntimeConfig().public.amazonTag) || product.sourceUrl) : product.sourceUrl
 // Libellé affiché seulement quand le lien est réellement un lien partenaire (tag configuré).
-const affiliateLinks = Boolean(useRuntimeConfig().public.amazonTag)
+const affiliateLinks = Boolean(useRuntimeConfig().public.amazonTag) && !product.unavailable
 const faq = productFaq(product)
 usePageSeo({
   title: product.seoTitle,
@@ -60,7 +60,7 @@ usePageSeo({
         <AffiliateDisclosure class="mt-6" />
         <div class="mt-7 flex flex-wrap items-center gap-4">
           <AmazonButton :asin="product.asin" size="lg" />
-          <p class="text-xs leading-snug text-muted">Lien partenaire Amazon.<br>Prix et disponibilité sur la page du marchand.</p>
+          <p v-if="!product.unavailable" class="text-xs leading-snug text-muted">Lien partenaire Amazon.<br>Prix et disponibilité sur la page du marchand.</p>
         </div>
         <p class="mt-5 text-xs text-muted">Fiche rédigée par <NuxtLink to="/a-propos" class="underline underline-offset-2 hover:text-ink">{{ site.publisher.name }}</NuxtLink> · données vérifiées le {{ checked }}</p>
       </div>

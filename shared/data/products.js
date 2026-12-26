@@ -187,7 +187,8 @@ const raw = [
     ]
   },
   {
-    slug: 'boneco-s250', updatedAt: '2026-12-21', category: 'humidificateur', brand: 'Boneco', model: 'S250 (réf. 44901)', name: 'Boneco S250', asin: 'B077SVZCQT',
+    slug: 'boneco-s250', updatedAt: '2026-12-26', unavailable: true, // retire le bouton Amazon ; à enlever au retour en stock
+    category: 'humidificateur', brand: 'Boneco', model: 'S250 (réf. 44901)', name: 'Boneco S250', asin: 'B077SVZCQT',
     seoTitle: 'Boneco S250 : humidificateur à vapeur, sans filtre',
     type: 'Vapeur chaude',
     bestFor: 'Pour une humidification hygiénique : l’eau est portée à ébullition, sans filtre ni poussière blanche.',
@@ -197,6 +198,7 @@ const raw = [
     strengths: ['Vapeur sans bactéries ni poussière blanche', 'Aucun consommable filtrant', 'Régulation de l’humidité'],
     limits: ['Consommation électrique nettement plus élevée qu’un ultrasons', 'Plus bruyant (ébullition)', 'Vapeur chaude : à éloigner des enfants'],
     verdict: [
+      { p: '**Indisponible sur Amazon au 26 décembre 2026.** Pour un séjour, le [Stadler Form Oskar](/humidificateurs/stadler-form-oskar) humidifie aussi sans poussière blanche. Il fonctionne par évaporation, sans faire bouillir l’eau, et ses filtres sont à remplacer.' },
       { p: 'Choisissez-le si l’hygiène passe avant la consommation : l’eau est portée à ébullition, sans filtre à racheter ni poussière blanche. Le calcaire reste dans l’appareil, qu’il faut donc détartrer régulièrement.' },
       { p: 'À 300 g/h, les 3 L durent environ 10 heures. À 285 W, huit heures consomment 2,28 kWh, soit environ 0,46 €, contre 0,03 € pour l’[Oskar](/humidificateurs/stadler-form-oskar) à évaporation. La vapeur est chaude : gardez l’appareil hors de portée des enfants. Le manuel annonce moins de 42 dB, ce qui peut gêner un dormeur sensible.' }
     ],

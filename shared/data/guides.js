@@ -545,7 +545,7 @@ export const guides = [
     description: 'Ultrasons, évaporation ou vapeur : les vraies différences, le débit à viser selon la pièce et les points d’entretien à anticiper.',
     publishedAt: '2026-11-27', updatedAt: '2026-12-26',
     answer: 'Pour une chambre, un humidificateur à ultrasons avec capteur d’humidité est simple et silencieux, à condition d’utiliser une eau peu calcaire. Si votre eau est dure, préférez l’évaporation (pas de poussière blanche). La vapeur chaude est la plus hygiénique mais consomme nettement plus.',
-    products: ['levoit-dual-200s', 'philips-humidificateur-2000-hu2510', 'boneco-s250'],
+    products: ['levoit-dual-200s', 'philips-humidificateur-2000-hu2510', 'stadler-form-oskar'],
     sources: [SRC.epaHumid, SRC.epaMold],
     body: [
       { h2: 'Avez-vous vraiment besoin d’humidifier ?' },
@@ -638,9 +638,9 @@ export const guides = [
     kicker: 'Entretien', short: 'Entretien',
     title: 'Entretenir un humidificateur : le bon rythme',
     description: 'Vider, rincer, détartrer : les gestes simples pour qu’un humidificateur reste hygiénique, et l’eau à utiliser.',
-    publishedAt: '2026-11-27', updatedAt: '2026-12-04',
+    publishedAt: '2026-11-27', updatedAt: '2026-12-26',
     answer: 'Chaque jour : videz, séchez et remplissez le réservoir. Tous les trois jours : nettoyez-le selon la notice. Utilisez une eau peu minéralisée pour limiter tartre et poussière blanche.',
-    products: ['philips-humidificateur-2000-hu2510', 'boneco-s250'],
+    products: ['philips-humidificateur-2000-hu2510', 'stadler-form-oskar'],
     sources: [SRC.epaHumid],
     body: [
       { h2: 'À quel rythme nettoyer un humidificateur ?' },
@@ -954,13 +954,13 @@ export const hubs = {
     metaTitle: 'Humidificateur d’air : comparatif de 6 modèles par pièce',
     description: 'Chambre, eau calcaire ou grand séjour : six humidificateurs comparés sur le réservoir, la surface, le bruit et l’entretien. Appareils non testés.',
     lead: 'Air sec du chauffage, gorge irritée au réveil ? Visez 40 à 50 % d’humidité, et choisissez la technologie selon votre eau et votre tolérance à l’entretien.',
-    updatedAt: '2026-12-21',
+    updatedAt: '2026-12-26',
     picks: [
       { label: 'Chambre', slug: 'levoit-dual-200s', why: 'Brume régulée par capteur. Levoit indique 19 dB dans la présentation et 28 dB dans les caractéristiques.' },
       { label: 'Eau calcaire', slug: 'philips-humidificateur-2000-hu2510', why: 'Évaporation, pas de poussière blanche, débit publié de 190 ml/h.' },
-      { label: 'Hygiène avant tout', slug: 'boneco-s250', why: 'Vapeur chaude : l’eau est bouillie, aucun filtre. Consomme davantage.' }
+      { label: 'Grand séjour', slug: 'stadler-form-oskar', why: 'Évaporation avec hygrostat, jusqu’à 50 m² et 370 g/h annoncés. Filtres à remplacer.' }
     ],
-    selectionNote: 'Fiches marchandes consultées le 27 novembre 2026. Données revues auprès des fabricants pour les Levoit Classic 160, Dual 200S et Philips HU2510/10 le 19 décembre, puis pour l’Oskar et l’OasisMist le 21 décembre. Appareils non testés par l’éditeur.',
+    selectionNote: 'Fiches marchandes consultées le 27 novembre 2026. Données revues auprès des fabricants pour les Levoit Classic 160, Dual 200S et Philips HU2510/10 le 19 décembre, puis pour l’Oskar et l’OasisMist le 21 décembre. Boneco S250 indisponible sur Amazon au 26 décembre. Appareils non testés par l’éditeur.',
     compare: [{ key: 'tech', label: 'Technologie' }, { key: 'tank', label: 'Réservoir' }, { key: 'surface', label: 'Surface annoncée' }, { key: 'noise', label: 'Bruit annoncé' }, { key: 'hygro', label: 'Hygrostat' }],
     body: [
       { p: 'Avant tout, **mesurez** l’humidité avec un hygromètre : si elle est déjà au-dessus de 50 %, un humidificateur n’est pas la solution.' },
